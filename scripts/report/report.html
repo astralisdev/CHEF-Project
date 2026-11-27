@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Relazione – Fast food americani</title>
+<style>
+  @page { size: A4; margin: 20mm 20mm 22mm 20mm; }
+  :root { --ink:#1d1d1f; --muted:#5f6368; --accent:#b3261e; --rule:#d9d9d9; --soft:#f4f4f4; }
+  body { font-family: "Charter", "Georgia", serif; color: var(--ink); font-size: 10.8pt; line-height: 1.5; margin: 0; background: #fff; }
+  h1, h2, h3, .sans { font-family: "Helvetica Neue", Arial, sans-serif; }
+  h1 { font-size: 22pt; line-height: 1.2; margin: 0 0 6pt; }
+  h2 { font-size: 14pt; margin: 18pt 0 6pt; break-after: avoid; }
+  h3 { font-size: 11.5pt; margin: 12pt 0 4pt; break-after: avoid; }
+  p { margin: 0 0 7pt; text-align: justify; }
+  .cover { border-bottom: 1px solid var(--rule); padding-bottom: 10pt; margin-bottom: 12pt; }
+  .meta { color: var(--muted); font-size: 10pt; }
+  .questions { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; margin: 10pt 0; }
+  .q { background: var(--soft); border-radius: 6pt; padding: 8pt 10pt; font-size: 10pt; }
+  .q b { font-family: "Helvetica Neue", Arial, sans-serif; display: block; margin-bottom: 2pt; }
+  table { border-collapse: collapse; width: 100%; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 9pt; margin: 6pt 0 10pt; break-inside: avoid; }
+  th, td { border-bottom: 1px solid var(--rule); padding: 2pt 5pt; text-align: left; }
+  th { background: var(--soft); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.win td { font-weight: bold; }
+  figure { margin: 8pt 0 12pt; break-inside: avoid; text-align: center; }
+  figure img { max-width: 100%; }
+  figure.half img { max-width: 72%; }
+  figcaption { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 8.8pt; color: var(--muted); margin-top: 3pt; }
+  .two { display: flex; gap: 10pt; align-items: flex-start; }
+  .two > * { flex: 1 1 0; min-width: 0; }
+  .box { border: 1px solid var(--rule); border-radius: 6pt; padding: 7pt 10pt; margin: 8pt 0; break-inside: avoid; font-size: 10pt; }
+  .kpi { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8pt; margin: 8pt 0 10pt; }
+  .kpi div { background: var(--soft); border-radius: 6pt; padding: 6pt; text-align: center; font-family: "Helvetica Neue", Arial, sans-serif; }
+  .kpi strong { display: block; font-size: 16pt; }
+  .kpi span { font-size: 8.5pt; color: var(--muted); }
+  code { font-family: Menlo, monospace; font-size: 8.8pt; background: var(--soft); padding: 0 2pt; border-radius: 2pt; }
+  ul { margin: 0 0 7pt; padding-left: 16pt; }
+  li { margin-bottom: 2pt; }
+  .pagebreak { break-before: page; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <h1>Fast food americani: quali prodotti sono ipercalorici e quale catena è la più calorica?</h1>
+  <div class="meta sans">Relazione di progetto · Machine Learning con Python (pandas, scikit-learn) · Dataset unito di 1324 prodotti, 11 catene USA</div>
+</div>
+
+<div class="questions">
+  <div class="q"><b>Domanda 1 – classificazione</b>Senza conoscere grassi totali, carboidrati e proteine, possiamo prevedere se un prodotto ha <b style="display:inline">almeno 600 kcal</b> a partire da sodio, grassi saturi, zuccheri, fibre, catena e nome?</div>
+  <div class="q"><b>Domanda 2 – analisi descrittiva</b>Quale catena di fast food americana ha i <b style="display:inline">piatti principali più calorici</b> (hamburger, panini, wrap, pollo, piatti messicani)?</div>
+</div>
+
+<h2>1. Dati e integrazione delle fonti</h2>
+<p>Nessun dataset pubblico contiene, da solo, tutte le catene. Abbiamo quindi unito tre fonti, una per ogni gruppo di catene, in un unico file <code>data/fastfood_world.csv</code> prodotto dallo script <code>scripts/build_world_dataset.py</code>. I file originali restano invariati in <code>data/raw/</code>.</p>
+<table>
+  <tr><th>Fonte</th><th>Catene</th><th class="n">Prodotti</th><th>Particolarità</th></tr>
+  <tr><td>mcdonalds_us (Kaggle)</td><td>McDonald's</td><td class="n">260</td><td>unica fonte con il peso della porzione e la categoria</td></tr>
+  <tr><td>multichain_us (Kaggle)</td><td>Burger King, KFC, Taco Bell, Wendy's, Pizza Hut</td><td class="n">791</td><td>valori "sporchi" (<code>&lt;1</code>, spazi invisibili), bevande in fl oz</td></tr>
+  <tr><td>tidytuesday_us (TidyTuesday 2018)</td><td>Subway, Arby's, Sonic, Dairy Queen, Chick-fil-A</td><td class="n">273</td><td>quasi solo piatti principali (niente bevande)</td></tr>
+</table>
+<p>L'integrazione ha richiesto tre passaggi: (1) uno <b>schema comune</b> con l'unità di misura nel nome della colonna (<code>sodium_mg</code>, <code>sugar_g</code>…); (2) la <b>conversione delle unità</b> (1 fl oz = 29,57 ml) e dei valori testuali (<code>"&lt;1"</code> → metà della soglia, cioè 0,5); (3) la regola <b>una sola fonte per ogni catena</b>, per evitare duplicati. Inizialmente il progetto includeva anche l'India e si era tentata l'Europa, ma per gli altri Paesi non esistono dati completi e confrontabili per le stesse catene: il dataset finale è quindi <b>solo USA</b>.</p>
+
+<h3>1.1 Campioni, variabili e tipi</h3>
+<p>Il dataset unito contiene <b>1324 campioni</b> (un campione = un prodotto del menu) e <b>16 variabili</b>: 11 numeriche continue, 4 categoriche nominali e 1 di testo libero. Distinguiamo il tipo con cui pandas salva il dato (<code>float64</code>, <code>str</code>) dal <b>tipo statistico</b>, che decide quali operazioni hanno senso: media e deviazione standard per le continue, frequenze e One-Hot Encoding per le categoriche.</p>
+<table>
+  <tr><th>Variabile</th><th>Tipo statistico</th><th>Unità</th><th class="n">Non nulli</th><th>Ruolo nel modello</th></tr>
+  <tr><td><code>chain</code></td><td>categorica nominale (11 valori)</td><td>–</td><td class="n">1324</td><td>feature (One-Hot)</td></tr>
+  <tr><td><code>country</code>, <code>source</code></td><td>categorica nominale</td><td>–</td><td class="n">1324</td><td>eliminate: costante / ripete <code>chain</code></td></tr>
+  <tr><td><code>category</code></td><td>categorica nominale</td><td>–</td><td class="n">260</td><td>eliminata: &gt;40% mancanti</td></tr>
+  <tr><td><code>item</code></td><td>testo libero (1286 nomi diversi)</td><td>–</td><td class="n">1324</td><td>usata per 5 indicatori 0/1</td></tr>
+  <tr><td><code>serving_g</code></td><td>numerica continua</td><td>g</td><td class="n">485</td><td>eliminata: &gt;40% mancanti</td></tr>
+  <tr><td><code>calories</code></td><td>numerica continua</td><td>kcal</td><td class="n">1324</td><td>origine del <b>target</b></td></tr>
+  <tr><td><code>total_fat_g</code>, <code>carbs_g</code>, <code>protein_g</code></td><td>numerica continua</td><td>g</td><td class="n">1270</td><td>eliminate: leakage (§ 2.3)</td></tr>
+  <tr><td><code>sat_fat_g</code>, <code>trans_fat_g</code>, <code>fiber_g</code>, <code>sugar_g</code></td><td>numerica continua</td><td>g</td><td class="n">1268–1324</td><td>feature</td></tr>
+  <tr><td><code>cholesterol_mg</code>, <code>sodium_mg</code></td><td>numerica continua</td><td>mg</td><td class="n">1324</td><td>feature</td></tr>
+  <tr><td><code>is_high_calorie</code> (creata)</td><td>binaria 0/1</td><td>–</td><td class="n">1324</td><td><b>target</b>: 1 se <code>calories</code> ≥ 600</td></tr>
+</table>
+
+<h3>Pulizia automatica delle colonne</h3>
+<ul>
+  <li><code>category</code> (80% mancanti) e <code>serving_g</code> (63% mancanti) sono eliminate: superano la soglia del 40% perché solo McDonald's le riporta.</li>
+  <li><code>country</code> è costante ("USA") e non porta informazione.</li>
+  <li>Dal nome del prodotto ricaviamo cinque indicatori con parole chiave: <code>is_big</code>, <code>has_bacon</code>, <code>is_chicken</code>, <code>is_salad</code>, <code>is_drink</code>.</li>
+</ul>
+
+<h2>2. Domanda 1: classificazione ipercalorica</h2>
+<h3>2.1 Target e sbilanciamento</h3>
+<div class="two">
+  <div>
+    <p>Il target <code>is_high_calorie</code> vale 1 se il prodotto ha almeno 600 kcal. Le classi sono <b>sbilanciate</b>: solo il 16,7% dei prodotti è ipercalorico. Un modello "pigro" che risponde sempre "non ipercalorico" otterrebbe già l'83,4% di accuracy sul test set: è questa la <b>baseline</b> da battere.</p>
+    <p>Per questo usiamo <code>class_weight="balanced"</code> (gli errori sulla classe rara pesano di più) e scegliamo gli iperparametri in base all'<b>F1-score</b> anziché all'accuracy.</p>
+  </div>
+  <figure><img src="../../consegna/figure/target.png" alt="Distribuzione del target"><figcaption>Figura 1 – Distribuzione del target (1103 contro 221).</figcaption></figure>
+</div>
+
+<h3>2.2 Le variabili rispetto al target</h3>
+<figure><img src="../../consegna/figure/variabili_target.png" alt="Boxplot delle feature per classe"><figcaption>Figura 2 – Ogni feature nutrizionale nelle due classi (verde &lt; 600 kcal, rosso ≥ 600 kcal; outlier nascosti).</figcaption></figure>
+<p>Grassi saturi, sodio e colesterolo hanno scatole quasi separate: le mediane dei prodotti ipercalorici sono 4-6 volte più alte (sodio: 1500 mg contro 260 mg; grassi saturi: 12 g contro 3 g). Anche le fibre separano abbastanza (3 g contro 1 g), mentre gli <b>zuccheri</b> da soli separano poco (9 g contro 6 g), perché molti prodotti zuccherati sono "leggeri" (bibite, coni gelato). Per le feature binarie confrontiamo la quota di ipercalorici: con "double/big/large…" nel nome (<code>is_big</code>) sale dal 13% al 36%, con "bacon" dal 16% al 33%, mentre tra le bevande (<code>is_drink</code>) scende al 4%.</p>
+
+<h3>2.3 Il problema del data leakage</h3>
+<div class="box">Le calorie si calcolano quasi esattamente con la formula di Atwater: <b>kcal ≈ 9·grassi + 4·carboidrati + 4·proteine</b>. Sul nostro dataset questa formula, senza alcun Machine Learning, classifica correttamente il <b>99,3%</b> dei prodotti (correlazione 0,993 con le calorie reali). Tenere queste tre colonne significherebbe "dare la risposta" al modello: è <b>target leakage</b>. Le eliminiamo, rendendo il problema più difficile ma significativo.</div>
+<p>Le feature finali sono 21: sei nutrienti (grassi saturi e trans, colesterolo, sodio, fibre, zuccheri), i cinque indicatori testuali e dieci colonne <i>one-hot</i> per la catena. Con <code>drop_first</code> la catena di riferimento è Arby's: un coefficiente <code>chain_KFC</code> va letto come "rispetto ad Arby's".</p>
+
+<h3>2.4 Serve normalizzare?</h3>
+<div class="two">
+  <div>
+    <p>Sì. Sul train set la deviazione standard del sodio (661 mg) è circa <b>1200 volte</b> quella dei grassi trans (0,54 g): con le scale originali quasi tutte le feature sono schiacciate contro lo zero (figura 3, a sinistra). Per la regressione logistica è un problema perché (1) la <b>regolarizzazione</b> penalizza la grandezza dei coefficienti e, senza scalare, colpirebbe le feature in modo diverso solo per l'unità di misura; (2) l'ottimizzazione converge peggio; (3) i coefficienti non sarebbero confrontabili.</p>
+    <p>Usiamo <b>StandardScaler</b> (media 0, deviazione standard 1), adattato <b>solo sul train</b>. Lo preferiamo al Min-Max perché è meno sensibile ai pochi prodotti enormi. Un modello ad albero non ne avrebbe bisogno.</p>
+  </div>
+  <figure><img src="../../consegna/figure/normalizzazione.png" alt="Prima e dopo la standardizzazione"><figcaption>Figura 3 – Feature continue prima e dopo StandardScaler (train set).</figcaption></figure>
+</div>
+
+<h3>2.5 Modello e metodo</h3>
+<ul>
+  <li><b>Split stratificato 60/20/20</b> (train 794, validation 265, test 265): ogni parte mantiene circa il 16,7% di ipercalorici.</li>
+  <li><b>StandardScaler</b> su tutte le feature (§ 2.4), così ogni coefficiente indica l'effetto di +1 deviazione standard.</li>
+  <li><b>Regressione logistica</b> con <b>GridSearchCV</b> (3 fold) su <code>C</code> e <code>l1_ratio</code> (solver <code>saga</code>). Migliore configurazione: <code>C = 1</code>, <code>l1_ratio = 0</code>, cioè penalità L2 (Ridge); F1 in cross-validation 0,815.</li>
+</ul>
+
+<h3>2.6 Risultati sul test set</h3>
+<div class="kpi">
+  <div><strong>93,2%</strong><span>accuracy (baseline 83,4%)</span></div>
+  <div><strong>0,979</strong><span>AUC ROC</span></div>
+  <div><strong>91%</strong><span>recall ipercalorici (40 su 44)</span></div>
+  <div><strong>74%</strong><span>precision ipercalorici</span></div>
+</div>
+<div class="two">
+  <figure><img src="../../consegna/figure/confusione_test.png" alt="Matrice di confusione"><figcaption>Figura 4 – Matrice di confusione normalizzata (test set).</figcaption></figure>
+  <figure><img src="../../consegna/figure/roc.png" alt="Curva ROC"><figcaption>Figura 5 – Curva ROC, AUC = 0,979.</figcaption></figure>
+</div>
+<p>Il modello migliora la baseline di <b>9,8 punti percentuali</b>. Il compromesso scelto privilegia il <b>recall</b>: trova 40 dei 44 prodotti ipercalorici, al prezzo di 14 falsi allarmi (precision 74%). Per un'applicazione che avvisa il consumatore è un compromesso ragionevole: è peggio non segnalare un prodotto da 900 kcal che segnalarne per errore uno da 550. Il test set è piccolo (265 prodotti, 44 positivi): con il <b>bootstrap</b> (1000 ricampionamenti) gli intervalli di confidenza al 95% sono accuracy 89,8–95,8%, recall 82–98% e AUC 0,962–0,991.</p>
+
+<h3>2.7 Il dataset è abbastanza grande?</h3>
+<div class="two">
+  <figure><img src="../../consegna/figure/curva_apprendimento.png" alt="Curva di apprendimento"><figcaption>Figura 6 – Curva di apprendimento (AUC, cross-validation a 5 fold su train+validation).</figcaption></figure>
+  <div>
+    <p>1324 campioni sono un numero tipico per i dataset didattici (molti dataset UCI ne hanno qualche centinaio). Lo verifichiamo con una <b>curva di apprendimento</b>: addestrando lo stesso modello su porzioni crescenti dei dati, l'AUC di validazione passa da 0,951 (84 prodotti) a 0,985 (847 prodotti), ma nella seconda metà della curva guadagna solo <b>+0,004</b> e si avvicina a quella di training (0,990).</p>
+    <p>Conclusione: per questo modello il numero di righe è <b>sufficiente</b>. Più prodotti dello stesso tipo aiuterebbero poco; aiuterebbero di più <b>informazioni nuove</b>, come il peso della porzione. Il punto debole della dimensione è piuttosto la <b>precisione delle stime</b> sul test (44 positivi), come mostrano gli intervalli di confidenza.</p>
+  </div>
+</div>
+
+<h3>2.8 Interpretazione dei coefficienti</h3>
+<div class="two">
+  <figure><img src="../../consegna/figure/coefficienti.png" alt="Coefficienti del modello"><figcaption>Figura 7 – Coefficienti standardizzati (rosso: verso ipercalorico).</figcaption></figure>
+  <div>
+    <p>Poiché le feature sono standardizzate, il coefficiente indica quanto cambia il logit per un aumento di una deviazione standard. I fattori più forti sono:</p>
+    <ul>
+      <li><b>grassi saturi</b> +2,46 (odds × 11,7);</li>
+      <li><b>sodio</b> +2,29 (odds × 9,8);</li>
+      <li><b>zuccheri</b> +1,89 (odds × 6,6);</li>
+      <li><b>fibre</b> +1,53: probabilmente perché più fibre indicano porzioni più grandi (pane, tortilla).</li>
+    </ul>
+    <p>Le catene hanno quasi tutte coefficienti negativi rispetto ad Arby's (Chick-fil-A −1,00, McDonald's −0,69): <b>a parità di nutrienti</b>, i loro prodotti superano meno spesso la soglia. Gli indicatori testuali pesano poco, perché l'informazione è già nei nutrienti.</p>
+  </div>
+</div>
+
+<h3>2.9 Verifica con metodi statistici</h3>
+<p>Per confermare quali variabili contano usiamo due metodi indipendenti dai coefficienti. (1) <b>Test statistici</b> sui dati: <b>Mann-Whitney U</b> per le variabili continue (non richiede dati con distribuzione normale; i nostri sono molto asimmetrici) e <b>chi-quadrato</b> per quelle categoriche e binarie, con correzione di <b>Bonferroni</b> per i test multipli. Con oltre 1300 campioni quasi tutto risulta significativo, quindi guardiamo la <b>dimensione dell'effetto</b> (rank-biserial <i>r</i>, V di Cramér). (2) <b>Permutation importance</b> sul test set: quanto cala l'AUC se mescoliamo i valori di una feature.</p>
+<div class="two">
+  <table>
+    <tr><th>Variabile</th><th class="n">|coef.|</th><th class="n">Perm. imp.</th><th class="n">Effetto</th></tr>
+    <tr class="win"><td>sat_fat_g</td><td class="n">2,46 (1°)</td><td class="n">0,113 (1°)</td><td class="n">r = 0,83 (1°)</td></tr>
+    <tr class="win"><td>sodium_mg</td><td class="n">2,29 (2°)</td><td class="n">0,091 (2°)</td><td class="n">r = 0,83 (2°)</td></tr>
+    <tr><td>fiber_g</td><td class="n">1,53 (4°)</td><td class="n">0,034 (3°)</td><td class="n">r = 0,55 (4°)</td></tr>
+    <tr><td>sugar_g</td><td class="n">1,89 (3°)</td><td class="n">0,033 (4°)</td><td class="n">r = 0,18 (8°)</td></tr>
+    <tr><td>cholesterol_mg</td><td class="n">0,06 (10°)</td><td class="n">0,000 (11°)</td><td class="n">r = 0,73 (3°)</td></tr>
+    <tr><td>chain</td><td class="n">–</td><td class="n">–</td><td class="n">V = 0,33</td></tr>
+    <tr><td>is_drink / is_big</td><td class="n">0,10 / 0,00</td><td class="n">≈ 0</td><td class="n">V = 0,23 / 0,21</td></tr>
+  </table>
+  <figure><img src="../../consegna/figure/permutation_importance.png" alt="Permutation importance"><figcaption>Figura 8 – Permutation importance sul test set.</figcaption></figure>
+</div>
+<p><b>Grassi saturi e sodio sono al primo e secondo posto con tutti e tre i metodi</b>: è la conclusione più solida. Il <b>colesterolo</b> è molto diverso tra le classi (r = 0,73) ma nel modello pesa quasi zero, perché è correlato con grassi saturi e sodio: la sua informazione è ridondante. Gli <b>zuccheri</b>, al contrario, da soli separano poco ma nel modello contano: a parità di grassi e sodio, più zuccheri significano più calorie (dessert e frullati grandi). La catena è la variabile categorica più associata al target; <code>is_salad</code> non è significativa dopo Bonferroni.</p>
+
+<h2>3. Domanda 2: quale catena è la più calorica?</h2>
+<h3>3.1 Una variabile confondente: la fonte</h3>
+<p>Un primo confronto "su tutti i prodotti" sarebbe ingannevole. Le fonti non contengono gli stessi tipi di prodotto: TidyTuesday include quasi solo piatti principali, mentre per McDonald's e KFC più della metà delle righe sono bevande (52% e 53%). Una catena con molte bibite light risulterebbe "meno calorica" non per ciò che cucina, ma per come è stata raccolta la sua fonte. La fonte è quindi una <b>variabile confondente</b>: influenza sia la catena (ogni catena ha una sola fonte) sia le calorie misurate.</p>
+
+<h3>3.2 Primo correttivo: solo cibi</h3>
+<p>Escludiamo bevande (436) e condimenti (32): restano 856 cibi. Confrontiamo le catene con tre misure: la <b>mediana</b> (robusta agli estremi), la <b>quota di prodotti ≥ 600 kcal</b> e la <b>media</b>. Sonic vince su tutte e tre (mediana 570 kcal, 49% ipercalorici), ma i cibi includono ancora contorni e dessert solo per alcune fonti.</p>
+<figure><img style="max-width:84%" src="../../consegna/figure/q2_cibi.png" alt="Confronto sui cibi"><figcaption>Figura 9 – Confronto sui soli cibi (bevande e condimenti esclusi).</figcaption></figure>
+
+<h3>3.3 Confronto più equo: solo piatti principali</h3>
+<p>Riconosciamo i piatti principali con espressioni regolari sul nome (burger, sandwich, wrap, chicken, taco, burrito…) ed escludiamo contorni, dessert, insalate, salse e colazioni. Pizza Hut è esclusa perché la sua fonte contiene solo pizze, non confrontabili. Restano <b>364 piatti principali</b> di 10 catene.</p>
+<div class="two">
+  <table>
+    <tr><th>Catena</th><th class="n">Piatti</th><th class="n">Mediana kcal</th><th class="n">% ≥ 600</th></tr>
+    <tr class="win"><td>Subway</td><td class="n">50</td><td class="n">735</td><td class="n">66%</td></tr>
+    <tr><td>Sonic</td><td class="n">45</td><td class="n">640</td><td class="n">58%</td></tr>
+    <tr><td>Burger King</td><td class="n">35</td><td class="n">630</td><td class="n">54%</td></tr>
+    <tr><td>Arby's</td><td class="n">34</td><td class="n">570</td><td class="n">47%</td></tr>
+    <tr><td>Dairy Queen</td><td class="n">18</td><td class="n">525</td><td class="n">39%</td></tr>
+    <tr><td>McDonald's</td><td class="n">44</td><td class="n">475</td><td class="n">27%</td></tr>
+    <tr><td>Taco Bell</td><td class="n">49</td><td class="n">370</td><td class="n">10%</td></tr>
+    <tr><td>Wendy's</td><td class="n">25</td><td class="n">370</td><td class="n">20%</td></tr>
+    <tr><td>Chick-fil-A</td><td class="n">25</td><td class="n">350</td><td class="n">12%</td></tr>
+    <tr><td>KFC</td><td class="n">39</td><td class="n">290</td><td class="n">10%</td></tr>
+  </table>
+  <div><p style="font-size:10pt"><b>Risposta:</b> sui piatti principali vince <b>Subway</b> su tutte e tre le misure (mediana 735 kcal, media 682 kcal, 66% dei piatti ≥ 600 kcal). Il risultato però <b>non è robusto</b>: con tutti i cibi vinceva Sonic, quindi la classifica dipende da quali prodotti confrontiamo. Inoltre Subway elenca molti panini <i>Footlong</i> (30 cm), che hanno porzioni doppie: confrontiamo "piatti" e non "grammi". La figura 10 mostra che le prime posizioni sono occupate soprattutto da catene della fonte TidyTuesday (rosso), segno che l'effetto della fonte non è stato eliminato del tutto.</p></div>
+</div>
+<figure class="half"><img src="../../consegna/figure/q2_piatti.png" alt="Piatti principali per catena"><figcaption>Figura 10 – Calorie mediane dei piatti principali; il colore indica la fonte.</figcaption></figure>
+
+
+<h2>4. Limiti</h2>
+<ul>
+  <li><b>Fonti eterogenee</b>: anni diversi (2017–2020), menu cambiati nel tempo, una sola fonte per catena. Non possiamo separare l'effetto "catena" dall'effetto "fonte".</li>
+  <li><b>Niente peso della porzione</b> per 10 catene su 11: non possiamo confrontare le calorie per 100 g, che sarebbe la misura più corretta.</li>
+  <li><b>Parole chiave imperfette</b>: le regex che riconoscono bevande e piatti principali sbagliano alcuni casi (es. "Chicken Nuggets 4 pezzi" conta come piatto principale).</li>
+  <li><b>Test set piccolo</b> (44 positivi): le metriche hanno intervalli di confidenza ampi (recall 82–98%). La curva di apprendimento indica però che più righe dello stesso tipo migliorerebbero poco il modello.</li>
+  <li><b>Imputazione con la mediana</b> calcolata su tutto il dataset prima dello split: riguarda pochi valori (circa il 4% per i nutrienti), ma a rigore andrebbe calcolata solo sul train.</li>
+  <li><b>Solo USA</b>: i risultati non si estendono ai menu europei o indiani, che hanno ricette e porzioni diverse.</li>
+</ul>
+
+<h2>5. Conclusioni</h2>
+<p><b>Domanda 1.</b> Sì: anche senza i macronutrienti che "contengono" la risposta, una regressione logistica regolarizzata riconosce i prodotti ipercalorici con il 93,2% di accuracy e AUC 0,979, ben sopra la baseline dell'83,4%. I segnali principali sono grassi saturi e sodio, confermati da coefficienti, test di Mann-Whitney e permutation importance; seguono zuccheri e fibre. La normalizzazione era necessaria (scale diverse fino a 1200 volte) e la curva di apprendimento mostra che la dimensione del dataset è adeguata al modello.</p>
+<p><b>Domanda 2.</b> Confrontando solo i piatti principali, la catena più calorica è <b>Subway</b>, seguita da Sonic e Burger King. Tuttavia il vincitore cambia a seconda dei prodotti inclusi (Sonic con tutti i cibi) e dipende dalle fonti. La conclusione onesta è che Subway, Sonic e Burger King formano il gruppo dei più calorici per piatto, mentre KFC, Chick-fil-A e Taco Bell hanno piatti in media più leggeri.</p>
+<p>La lezione metodologica più importante è che <b>unire più fonti</b> aumenta i dati ma introduce confondenti: prima di confrontare gruppi bisogna chiedersi se contengono gli stessi tipi di oggetti.</p>
+
+</body>
+</html>

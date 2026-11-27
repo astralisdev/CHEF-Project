@@ -1,0 +1,10 @@
+# File di sistema macOS
+.DS_Store
+# Librerie JS (si reinstallano con: cd scripts/deck && npm install)
+node_modules/
+# Cache Python e Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# Guida all'interrogazione: materiale personale, non pubblico
+scripts/guida/

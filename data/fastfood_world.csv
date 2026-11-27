@@ -1,0 +1,1325 @@
+chain,country,source,item,category,serving_g,calories,total_fat_g,sat_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,carbs_g,fiber_g,sugar_g,protein_g
+McDonald's,USA,mcdonalds_us,Egg McMuffin,Breakfast,136.0,300.0,13.0,5.0,0.0,260.0,750.0,31.0,4.0,3.0,17.0
+McDonald's,USA,mcdonalds_us,Egg White Delight,Breakfast,135.0,250.0,8.0,3.0,0.0,25.0,770.0,30.0,4.0,3.0,18.0
+McDonald's,USA,mcdonalds_us,Sausage McMuffin,Breakfast,111.0,370.0,23.0,8.0,0.0,45.0,780.0,29.0,4.0,2.0,14.0
+McDonald's,USA,mcdonalds_us,Sausage McMuffin with Egg,Breakfast,161.0,450.0,28.0,10.0,0.0,285.0,860.0,30.0,4.0,2.0,21.0
+McDonald's,USA,mcdonalds_us,Sausage McMuffin with Egg Whites,Breakfast,161.0,400.0,23.0,8.0,0.0,50.0,880.0,30.0,4.0,2.0,21.0
+McDonald's,USA,mcdonalds_us,Steak & Egg McMuffin,Breakfast,185.0,430.0,23.0,9.0,1.0,300.0,960.0,31.0,4.0,3.0,26.0
+McDonald's,USA,mcdonalds_us,"Bacon, Egg & Cheese Biscuit (Regular Biscuit)",Breakfast,150.0,460.0,26.0,13.0,0.0,250.0,1300.0,38.0,2.0,3.0,19.0
+McDonald's,USA,mcdonalds_us,"Bacon, Egg & Cheese Biscuit (Large Biscuit)",Breakfast,164.0,520.0,30.0,14.0,0.0,250.0,1410.0,43.0,3.0,4.0,19.0
+McDonald's,USA,mcdonalds_us,"Bacon, Egg & Cheese Biscuit with Egg Whites (Regular Biscuit)",Breakfast,153.0,410.0,20.0,11.0,0.0,35.0,1300.0,36.0,2.0,3.0,20.0
+McDonald's,USA,mcdonalds_us,"Bacon, Egg & Cheese Biscuit with Egg Whites (Large Biscuit)",Breakfast,167.0,470.0,25.0,12.0,0.0,35.0,1420.0,42.0,3.0,4.0,20.0
+McDonald's,USA,mcdonalds_us,Sausage Biscuit (Regular Biscuit),Breakfast,117.0,430.0,27.0,12.0,0.0,30.0,1080.0,34.0,2.0,2.0,11.0
+McDonald's,USA,mcdonalds_us,Sausage Biscuit (Large Biscuit),Breakfast,131.0,480.0,31.0,13.0,0.0,30.0,1190.0,39.0,3.0,3.0,11.0
+McDonald's,USA,mcdonalds_us,Sausage Biscuit with Egg (Regular Biscuit),Breakfast,163.0,510.0,33.0,14.0,0.0,250.0,1170.0,36.0,2.0,2.0,18.0
+McDonald's,USA,mcdonalds_us,Sausage Biscuit with Egg (Large Biscuit),Breakfast,177.0,570.0,37.0,15.0,0.0,250.0,1280.0,42.0,3.0,3.0,18.0
+McDonald's,USA,mcdonalds_us,Sausage Biscuit with Egg Whites (Regular Biscuit),Breakfast,167.0,460.0,27.0,12.0,0.0,35.0,1180.0,34.0,2.0,3.0,18.0
+McDonald's,USA,mcdonalds_us,Sausage Biscuit with Egg Whites (Large Biscuit),Breakfast,181.0,520.0,32.0,13.0,0.0,35.0,1290.0,40.0,3.0,3.0,18.0
+McDonald's,USA,mcdonalds_us,Southern Style Chicken Biscuit (Regular Biscuit),Breakfast,143.0,410.0,20.0,8.0,0.0,30.0,1180.0,41.0,2.0,3.0,17.0
+McDonald's,USA,mcdonalds_us,Southern Style Chicken Biscuit (Large Biscuit),Breakfast,157.0,470.0,24.0,9.0,0.0,30.0,1290.0,46.0,3.0,4.0,17.0
+McDonald's,USA,mcdonalds_us,Steak & Egg Biscuit (Regular Biscuit),Breakfast,201.0,540.0,32.0,16.0,1.0,280.0,1470.0,38.0,2.0,3.0,25.0
+McDonald's,USA,mcdonalds_us,"Bacon, Egg & Cheese McGriddles",Breakfast,174.0,460.0,21.0,9.0,0.0,250.0,1250.0,48.0,2.0,15.0,19.0
+McDonald's,USA,mcdonalds_us,"Bacon, Egg & Cheese McGriddles with Egg Whites",Breakfast,178.0,400.0,15.0,7.0,0.0,35.0,1250.0,47.0,2.0,16.0,20.0
+McDonald's,USA,mcdonalds_us,Sausage McGriddles,Breakfast,141.0,420.0,22.0,8.0,0.0,35.0,1030.0,44.0,2.0,15.0,11.0
+McDonald's,USA,mcdonalds_us,"Sausage, Egg & Cheese McGriddles",Breakfast,201.0,550.0,31.0,12.0,0.0,265.0,1320.0,48.0,2.0,15.0,20.0
+McDonald's,USA,mcdonalds_us,"Sausage, Egg & Cheese McGriddles with Egg Whites",Breakfast,205.0,500.0,26.0,10.0,0.0,50.0,1320.0,46.0,2.0,15.0,21.0
+McDonald's,USA,mcdonalds_us,"Bacon, Egg & Cheese Bagel",Breakfast,197.0,620.0,31.0,11.0,0.5,275.0,1480.0,57.0,3.0,7.0,30.0
+McDonald's,USA,mcdonalds_us,"Bacon, Egg & Cheese Bagel with Egg Whites",Breakfast,201.0,570.0,25.0,9.0,0.5,60.0,1480.0,55.0,3.0,8.0,30.0
+McDonald's,USA,mcdonalds_us,"Steak, Egg & Cheese Bagel",Breakfast,241.0,670.0,35.0,13.0,1.5,295.0,1510.0,56.0,3.0,7.0,33.0
+McDonald's,USA,mcdonalds_us,Big Breakfast (Regular Biscuit),Breakfast,269.0,740.0,48.0,17.0,0.0,555.0,1560.0,51.0,3.0,3.0,28.0
+McDonald's,USA,mcdonalds_us,Big Breakfast (Large Biscuit),Breakfast,283.0,800.0,52.0,18.0,0.0,555.0,1680.0,56.0,4.0,3.0,28.0
+McDonald's,USA,mcdonalds_us,Big Breakfast with Egg Whites (Regular Biscuit),Breakfast,272.0,640.0,37.0,14.0,0.0,35.0,1590.0,50.0,3.0,3.0,26.0
+McDonald's,USA,mcdonalds_us,Big Breakfast with Egg Whites (Large Biscuit),Breakfast,286.0,690.0,41.0,14.0,0.0,35.0,1700.0,55.0,4.0,4.0,26.0
+McDonald's,USA,mcdonalds_us,Big Breakfast with Hotcakes (Regular Biscuit),Breakfast,420.0,1090.0,56.0,19.0,0.0,575.0,2150.0,111.0,6.0,17.0,36.0
+McDonald's,USA,mcdonalds_us,Big Breakfast with Hotcakes (Large Biscuit),Breakfast,434.0,1150.0,60.0,20.0,0.0,575.0,2260.0,116.0,7.0,17.0,36.0
+McDonald's,USA,mcdonalds_us,Big Breakfast with Hotcakes and Egg Whites (Regular Biscuit),Breakfast,423.0,990.0,46.0,16.0,0.0,55.0,2170.0,110.0,6.0,17.0,35.0
+McDonald's,USA,mcdonalds_us,Big Breakfast with Hotcakes and Egg Whites (Large Biscuit),Breakfast,437.0,1050.0,50.0,16.0,0.0,55.0,2290.0,115.0,7.0,18.0,35.0
+McDonald's,USA,mcdonalds_us,Hotcakes,Breakfast,151.0,350.0,9.0,2.0,0.0,20.0,590.0,60.0,3.0,14.0,8.0
+McDonald's,USA,mcdonalds_us,Hotcakes and Sausage,Breakfast,192.0,520.0,24.0,7.0,0.0,50.0,930.0,61.0,3.0,14.0,15.0
+McDonald's,USA,mcdonalds_us,Sausage Burrito,Breakfast,111.0,300.0,16.0,7.0,0.0,115.0,790.0,26.0,1.0,2.0,12.0
+McDonald's,USA,mcdonalds_us,Hash Brown,Breakfast,56.0,150.0,9.0,1.5,0.0,0.0,310.0,15.0,2.0,0.0,1.0
+McDonald's,USA,mcdonalds_us,Cinnamon Melts,Breakfast,114.0,460.0,19.0,9.0,0.0,15.0,370.0,66.0,3.0,32.0,6.0
+McDonald's,USA,mcdonalds_us,Fruit & Maple Oatmeal,Breakfast,251.0,290.0,4.0,1.5,0.0,5.0,160.0,58.0,5.0,32.0,5.0
+McDonald's,USA,mcdonalds_us,Fruit & Maple Oatmeal without Brown Sugar,Breakfast,251.0,260.0,4.0,1.5,0.0,5.0,115.0,49.0,5.0,18.0,5.0
+McDonald's,USA,mcdonalds_us,Big Mac,Beef & Pork,211.0,530.0,27.0,10.0,1.0,85.0,960.0,47.0,3.0,9.0,24.0
+McDonald's,USA,mcdonalds_us,Quarter Pounder with Cheese,Beef & Pork,202.0,520.0,26.0,12.0,1.5,95.0,1100.0,41.0,3.0,10.0,30.0
+McDonald's,USA,mcdonalds_us,Quarter Pounder with Bacon & Cheese,Beef & Pork,227.0,600.0,29.0,13.0,1.5,105.0,1440.0,48.0,3.0,12.0,37.0
+McDonald's,USA,mcdonalds_us,Quarter Pounder with Bacon Habanero Ranch,Beef & Pork,235.0,610.0,31.0,13.0,1.5,105.0,1180.0,46.0,3.0,10.0,37.0
+McDonald's,USA,mcdonalds_us,Quarter Pounder Deluxe,Beef & Pork,244.0,540.0,27.0,11.0,1.5,85.0,960.0,45.0,3.0,9.0,29.0
+McDonald's,USA,mcdonalds_us,Double Quarter Pounder with Cheese,Beef & Pork,283.0,750.0,43.0,19.0,2.5,160.0,1280.0,42.0,3.0,10.0,48.0
+McDonald's,USA,mcdonalds_us,Hamburger,Beef & Pork,98.0,240.0,8.0,3.0,0.0,30.0,480.0,32.0,1.0,6.0,12.0
+McDonald's,USA,mcdonalds_us,Cheeseburger,Beef & Pork,113.0,290.0,11.0,5.0,0.5,45.0,680.0,33.0,2.0,7.0,15.0
+McDonald's,USA,mcdonalds_us,Double Cheeseburger,Beef & Pork,161.0,430.0,21.0,10.0,1.0,90.0,1040.0,35.0,2.0,7.0,24.0
+McDonald's,USA,mcdonalds_us,Bacon Clubhouse Burger,Beef & Pork,270.0,720.0,40.0,15.0,1.5,115.0,1470.0,51.0,4.0,14.0,39.0
+McDonald's,USA,mcdonalds_us,McDouble,Beef & Pork,147.0,380.0,17.0,8.0,1.0,75.0,840.0,34.0,2.0,7.0,22.0
+McDonald's,USA,mcdonalds_us,Bacon McDouble,Beef & Pork,161.0,440.0,22.0,10.0,1.0,90.0,1110.0,35.0,2.0,7.0,27.0
+McDonald's,USA,mcdonalds_us,Daily Double,Beef & Pork,190.0,430.0,22.0,9.0,1.0,80.0,760.0,34.0,2.0,7.0,22.0
+McDonald's,USA,mcdonalds_us,Jalapeño Double,Beef & Pork,159.0,430.0,23.0,9.0,1.0,80.0,1030.0,35.0,2.0,6.0,22.0
+McDonald's,USA,mcdonalds_us,McRib,Beef & Pork,208.0,500.0,26.0,10.0,0.0,70.0,980.0,44.0,3.0,11.0,22.0
+McDonald's,USA,mcdonalds_us,Premium Crispy Chicken Classic Sandwich,Chicken & Fish,213.0,510.0,22.0,3.5,0.0,45.0,990.0,55.0,3.0,10.0,24.0
+McDonald's,USA,mcdonalds_us,Premium Grilled Chicken Classic Sandwich,Chicken & Fish,200.0,350.0,9.0,2.0,0.0,65.0,820.0,42.0,3.0,8.0,28.0
+McDonald's,USA,mcdonalds_us,Premium Crispy Chicken Club Sandwich,Chicken & Fish,249.0,670.0,33.0,9.0,0.0,85.0,1410.0,58.0,3.0,11.0,36.0
+McDonald's,USA,mcdonalds_us,Premium Grilled Chicken Club Sandwich,Chicken & Fish,235.0,510.0,20.0,7.0,0.0,105.0,1250.0,44.0,3.0,9.0,40.0
+McDonald's,USA,mcdonalds_us,Premium Crispy Chicken Ranch BLT Sandwich,Chicken & Fish,230.0,610.0,28.0,6.0,0.0,70.0,1400.0,57.0,3.0,11.0,32.0
+McDonald's,USA,mcdonalds_us,Premium Grilled Chicken Ranch BLT Sandwich,Chicken & Fish,217.0,450.0,15.0,4.5,0.0,90.0,1230.0,43.0,3.0,9.0,36.0
+McDonald's,USA,mcdonalds_us,Bacon Clubhouse Crispy Chicken Sandwich,Chicken & Fish,284.0,750.0,38.0,10.0,0.5,90.0,1720.0,65.0,4.0,16.0,36.0
+McDonald's,USA,mcdonalds_us,Bacon Clubhouse Grilled Chicken Sandwich,Chicken & Fish,270.0,590.0,25.0,8.0,0.0,110.0,1560.0,51.0,4.0,14.0,40.0
+McDonald's,USA,mcdonalds_us,Southern Style Crispy Chicken Sandwich,Chicken & Fish,160.0,430.0,19.0,3.0,0.0,45.0,910.0,43.0,2.0,7.0,21.0
+McDonald's,USA,mcdonalds_us,McChicken,Chicken & Fish,143.0,360.0,16.0,3.0,0.0,35.0,800.0,40.0,2.0,5.0,14.0
+McDonald's,USA,mcdonalds_us,Bacon Cheddar McChicken,Chicken & Fish,171.0,480.0,24.0,7.0,0.0,65.0,1260.0,43.0,2.0,6.0,22.0
+McDonald's,USA,mcdonalds_us,Bacon Buffalo Ranch McChicken,Chicken & Fish,161.0,430.0,21.0,5.0,0.0,50.0,1260.0,41.0,2.0,6.0,20.0
+McDonald's,USA,mcdonalds_us,Buffalo Ranch McChicken,Chicken & Fish,148.0,360.0,16.0,3.0,0.0,35.0,990.0,40.0,2.0,5.0,14.0
+McDonald's,USA,mcdonalds_us,Premium McWrap Chicken & Bacon (Crispy Chicken),Chicken & Fish,316.0,630.0,32.0,9.0,0.5,80.0,1540.0,56.0,3.0,7.0,32.0
+McDonald's,USA,mcdonalds_us,Premium McWrap Chicken & Bacon (Grilled Chicken),Chicken & Fish,302.0,480.0,19.0,7.0,0.0,95.0,1370.0,42.0,3.0,6.0,36.0
+McDonald's,USA,mcdonalds_us,Premium McWrap Chicken & Ranch (Crispy Chicken),Chicken & Fish,310.0,610.0,31.0,8.0,0.5,65.0,1340.0,56.0,3.0,8.0,27.0
+McDonald's,USA,mcdonalds_us,Premium McWrap Chicken & Ranch (Grilled Chicken),Chicken & Fish,297.0,450.0,18.0,6.0,0.5,80.0,1170.0,42.0,3.0,6.0,30.0
+McDonald's,USA,mcdonalds_us,Premium McWrap Southwest Chicken (Crispy Chicken),Chicken & Fish,314.0,670.0,33.0,8.0,0.5,60.0,1480.0,68.0,5.0,12.0,27.0
+McDonald's,USA,mcdonalds_us,Premium McWrap Southwest Chicken (Grilled Chicken),Chicken & Fish,318.0,520.0,20.0,6.0,0.0,80.0,1320.0,55.0,5.0,10.0,31.0
+McDonald's,USA,mcdonalds_us,Premium McWrap Chicken Sweet Chili (Crispy Chicken),Chicken & Fish,304.0,540.0,23.0,4.5,0.0,50.0,1260.0,61.0,3.0,14.0,23.0
+McDonald's,USA,mcdonalds_us,Premium McWrap Chicken Sweet Chili (Grilled Chicken),Chicken & Fish,291.0,380.0,10.0,3.0,0.0,65.0,1090.0,47.0,3.0,12.0,27.0
+McDonald's,USA,mcdonalds_us,Chicken McNuggets (4 piece),Chicken & Fish,65.0,190.0,12.0,2.0,0.0,25.0,360.0,12.0,1.0,0.0,9.0
+McDonald's,USA,mcdonalds_us,Chicken McNuggets (6 piece),Chicken & Fish,97.0,280.0,18.0,3.0,0.0,40.0,540.0,18.0,1.0,0.0,13.0
+McDonald's,USA,mcdonalds_us,Chicken McNuggets (10 piece),Chicken & Fish,162.0,470.0,30.0,5.0,0.0,65.0,900.0,30.0,2.0,0.0,22.0
+McDonald's,USA,mcdonalds_us,Chicken McNuggets (20 piece),Chicken & Fish,323.0,940.0,59.0,10.0,0.0,135.0,1800.0,59.0,3.0,0.0,44.0
+McDonald's,USA,mcdonalds_us,Chicken McNuggets (40 piece),Chicken & Fish,646.0,1880.0,118.0,20.0,1.0,265.0,3600.0,118.0,6.0,1.0,87.0
+McDonald's,USA,mcdonalds_us,Filet-O-Fish,Chicken & Fish,142.0,390.0,19.0,4.0,0.0,40.0,590.0,39.0,2.0,5.0,15.0
+McDonald's,USA,mcdonalds_us,Premium Bacon Ranch Salad (without Chicken),Salads,223.0,140.0,7.0,3.5,0.0,25.0,300.0,10.0,3.0,4.0,9.0
+McDonald's,USA,mcdonalds_us,Premium Bacon Ranch Salad with Crispy Chicken,Salads,255.0,380.0,21.0,6.0,0.0,70.0,860.0,22.0,2.0,5.0,25.0
+McDonald's,USA,mcdonalds_us,Premium Bacon Ranch Salad with Grilled Chicken,Salads,241.0,220.0,8.0,4.0,0.0,85.0,690.0,8.0,2.0,4.0,29.0
+McDonald's,USA,mcdonalds_us,Premium Southwest Salad (without Chicken),Salads,230.0,140.0,4.5,2.0,0.0,10.0,150.0,20.0,6.0,6.0,6.0
+McDonald's,USA,mcdonalds_us,Premium Southwest Salad with Crispy Chicken,Salads,348.0,450.0,22.0,4.5,0.0,50.0,850.0,42.0,7.0,12.0,23.0
+McDonald's,USA,mcdonalds_us,Premium Southwest Salad with Grilled Chicken,Salads,335.0,290.0,8.0,2.5,0.0,70.0,680.0,28.0,7.0,10.0,27.0
+McDonald's,USA,mcdonalds_us,Chipotle BBQ Snack Wrap (Crispy Chicken),Snacks & Sides,130.0,340.0,15.0,4.5,0.0,30.0,780.0,37.0,1.0,8.0,14.0
+McDonald's,USA,mcdonalds_us,Chipotle BBQ Snack Wrap (Grilled Chicken),Snacks & Sides,123.0,260.0,8.0,3.5,0.0,40.0,700.0,30.0,1.0,7.0,16.0
+McDonald's,USA,mcdonalds_us,Honey Mustard Snack Wrap (Crispy Chicken),Snacks & Sides,123.0,330.0,15.0,4.5,0.0,35.0,730.0,34.0,1.0,3.0,14.0
+McDonald's,USA,mcdonalds_us,Honey Mustard Snack Wrap (Grilled Chicken),Snacks & Sides,116.0,250.0,8.0,3.5,0.0,45.0,650.0,27.0,1.0,2.0,16.0
+McDonald's,USA,mcdonalds_us,Ranch Snack Wrap (Crispy Chicken),Snacks & Sides,128.0,360.0,20.0,5.0,0.0,40.0,810.0,32.0,1.0,3.0,15.0
+McDonald's,USA,mcdonalds_us,Ranch Snack Wrap (Grilled Chicken),Snacks & Sides,121.0,280.0,13.0,4.5,0.0,45.0,720.0,25.0,1.0,2.0,16.0
+McDonald's,USA,mcdonalds_us,Small French Fries,Snacks & Sides,75.0,230.0,11.0,1.5,0.0,0.0,130.0,30.0,2.0,0.0,2.0
+McDonald's,USA,mcdonalds_us,Medium French Fries,Snacks & Sides,111.0,340.0,16.0,2.5,0.0,0.0,190.0,44.0,4.0,0.0,4.0
+McDonald's,USA,mcdonalds_us,Large French Fries,Snacks & Sides,168.0,510.0,24.0,3.5,0.0,0.0,290.0,67.0,5.0,0.0,6.0
+McDonald's,USA,mcdonalds_us,Kids French Fries,Snacks & Sides,38.0,110.0,5.0,1.0,0.0,0.0,65.0,15.0,1.0,0.0,1.0
+McDonald's,USA,mcdonalds_us,Side Salad,Snacks & Sides,87.0,20.0,0.0,0.0,0.0,0.0,10.0,4.0,1.0,2.0,1.0
+McDonald's,USA,mcdonalds_us,Apple Slices,Snacks & Sides,34.0,15.0,0.0,0.0,0.0,0.0,0.0,4.0,0.0,3.0,0.0
+McDonald's,USA,mcdonalds_us,Fruit 'n Yogurt Parfait,Snacks & Sides,149.0,150.0,2.0,1.0,0.0,5.0,70.0,30.0,1.0,23.0,4.0
+McDonald's,USA,mcdonalds_us,Baked Apple Pie,Desserts,77.0,250.0,13.0,7.0,0.0,0.0,170.0,32.0,4.0,13.0,2.0
+McDonald's,USA,mcdonalds_us,Chocolate Chip Cookie,Desserts,33.0,160.0,8.0,3.5,0.0,10.0,90.0,21.0,1.0,15.0,2.0
+McDonald's,USA,mcdonalds_us,Oatmeal Raisin Cookie,Desserts,33.0,150.0,6.0,2.5,0.0,10.0,135.0,22.0,1.0,13.0,2.0
+McDonald's,USA,mcdonalds_us,Kids Ice Cream Cone,Desserts,29.0,45.0,1.5,1.0,0.0,5.0,20.0,7.0,0.0,6.0,1.0
+McDonald's,USA,mcdonalds_us,Hot Fudge Sundae,Desserts,179.0,330.0,9.0,7.0,0.0,25.0,170.0,53.0,1.0,48.0,8.0
+McDonald's,USA,mcdonalds_us,Hot Caramel Sundae,Desserts,182.0,340.0,8.0,5.0,0.0,30.0,150.0,60.0,0.0,43.0,7.0
+McDonald's,USA,mcdonalds_us,Strawberry Sundae,Desserts,178.0,280.0,6.0,4.0,0.0,25.0,85.0,49.0,0.0,45.0,6.0
+McDonald's,USA,mcdonalds_us,Coca-Cola Classic (Small),Beverages,473.2,140.0,0.0,0.0,0.0,0.0,0.0,39.0,0.0,39.0,0.0
+McDonald's,USA,mcdonalds_us,Coca-Cola Classic (Medium),Beverages,621.0,200.0,0.0,0.0,0.0,0.0,5.0,55.0,0.0,55.0,0.0
+McDonald's,USA,mcdonalds_us,Coca-Cola Classic (Large),Beverages,887.2,280.0,0.0,0.0,0.0,0.0,5.0,76.0,0.0,76.0,0.0
+McDonald's,USA,mcdonalds_us,Coca-Cola Classic (Child),Beverages,354.9,100.0,0.0,0.0,0.0,0.0,0.0,28.0,0.0,28.0,0.0
+McDonald's,USA,mcdonalds_us,Diet Coke (Small),Beverages,473.2,0.0,0.0,0.0,0.0,0.0,10.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Diet Coke (Medium),Beverages,621.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Diet Coke (Large),Beverages,887.2,0.0,0.0,0.0,0.0,0.0,35.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Diet Coke (Child),Beverages,354.9,0.0,0.0,0.0,0.0,0.0,15.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Dr Pepper (Small),Beverages,473.2,140.0,0.0,0.0,0.0,0.0,45.0,37.0,0.0,35.0,0.0
+McDonald's,USA,mcdonalds_us,Dr Pepper (Medium),Beverages,621.0,190.0,0.0,0.0,0.0,0.0,65.0,53.0,0.0,51.0,0.0
+McDonald's,USA,mcdonalds_us,Dr Pepper (Large),Beverages,887.2,270.0,0.0,0.0,0.0,0.0,90.0,72.0,0.0,70.0,0.0
+McDonald's,USA,mcdonalds_us,Dr Pepper (Child),Beverages,354.9,100.0,0.0,0.0,0.0,0.0,30.0,27.0,0.0,26.0,0.0
+McDonald's,USA,mcdonalds_us,Diet Dr Pepper (Small),Beverages,473.2,0.0,0.0,0.0,0.0,0.0,70.0,0.0,0.0,0.0,2.0
+McDonald's,USA,mcdonalds_us,Diet Dr Pepper (Medium),Beverages,621.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,3.0
+McDonald's,USA,mcdonalds_us,Diet Dr Pepper (Large),Beverages,887.2,0.0,0.0,0.0,0.0,0.0,140.0,0.0,0.0,0.0,4.0
+McDonald's,USA,mcdonalds_us,Diet Dr Pepper (Child),Beverages,354.9,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,1.0
+McDonald's,USA,mcdonalds_us,Sprite (Small),Beverages,473.2,140.0,0.0,0.0,0.0,0.0,30.0,37.0,0.0,37.0,0.0
+McDonald's,USA,mcdonalds_us,Sprite (Medium),Beverages,621.0,200.0,0.0,0.0,0.0,0.0,45.0,54.0,0.0,54.0,0.0
+McDonald's,USA,mcdonalds_us,Sprite (Large),Beverages,887.2,280.0,0.0,0.0,0.0,0.0,60.0,74.0,0.0,74.0,0.0
+McDonald's,USA,mcdonalds_us,Sprite (Child),Beverages,354.9,100.0,0.0,0.0,0.0,0.0,25.0,27.0,0.0,27.0,0.0
+McDonald's,USA,mcdonalds_us,1% Low Fat Milk Jug,Beverages,236.0,100.0,2.5,1.5,0.0,10.0,125.0,12.0,0.0,12.0,8.0
+McDonald's,USA,mcdonalds_us,Fat Free Chocolate Milk Jug,Beverages,236.0,130.0,0.0,0.0,0.0,5.0,135.0,23.0,1.0,22.0,9.0
+McDonald's,USA,mcdonalds_us,Minute Maid 100% Apple Juice Box,Beverages,177.0,80.0,0.0,0.0,0.0,0.0,15.0,21.0,0.0,19.0,0.0
+McDonald's,USA,mcdonalds_us,Minute Maid Orange Juice (Small),Beverages,354.9,150.0,0.0,0.0,0.0,0.0,0.0,34.0,0.0,30.0,2.0
+McDonald's,USA,mcdonalds_us,Minute Maid Orange Juice (Medium),Beverages,473.2,190.0,0.0,0.0,0.0,0.0,0.0,44.0,0.0,39.0,3.0
+McDonald's,USA,mcdonalds_us,Minute Maid Orange Juice (Large),Beverages,650.6,280.0,0.0,0.0,0.0,0.0,5.0,65.0,0.0,58.0,4.0
+McDonald's,USA,mcdonalds_us,Dasani Water Bottle,Beverages,499.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Iced Tea (Small),Coffee & Tea,473.2,0.0,0.0,0.0,0.0,0.0,10.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Iced Tea (Medium),Coffee & Tea,621.0,0.0,0.0,0.0,0.0,0.0,10.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Iced Tea (Large),Coffee & Tea,887.2,0.0,0.0,0.0,0.0,0.0,15.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Iced Tea (Child),Coffee & Tea,354.9,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Sweet Tea (Small),Coffee & Tea,473.2,150.0,0.0,0.0,0.0,0.0,10.0,36.0,0.0,36.0,1.0
+McDonald's,USA,mcdonalds_us,Sweet Tea (Medium),Coffee & Tea,621.0,180.0,0.0,0.0,0.0,0.0,10.0,45.0,0.0,45.0,1.0
+McDonald's,USA,mcdonalds_us,Sweet Tea (Large),Coffee & Tea,887.2,220.0,0.0,0.0,0.0,0.0,10.0,54.0,0.0,54.0,1.0
+McDonald's,USA,mcdonalds_us,Sweet Tea (Child),Coffee & Tea,354.9,110.0,0.0,0.0,0.0,0.0,5.0,27.0,0.0,27.0,0.0
+McDonald's,USA,mcdonalds_us,Coffee (Small),Coffee & Tea,354.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Coffee (Medium),Coffee & Tea,473.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Coffee (Large),Coffee & Tea,473.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+McDonald's,USA,mcdonalds_us,Latte (Small),Coffee & Tea,354.9,170.0,9.0,5.0,0.0,25.0,115.0,15.0,1.0,12.0,9.0
+McDonald's,USA,mcdonalds_us,Latte (Medium),Coffee & Tea,473.2,210.0,10.0,6.0,0.0,30.0,140.0,18.0,1.0,15.0,11.0
+McDonald's,USA,mcdonalds_us,Latte (Large),Coffee & Tea,591.5,280.0,14.0,8.0,0.0,40.0,180.0,24.0,1.0,20.0,15.0
+McDonald's,USA,mcdonalds_us,Caramel Latte (Small),Coffee & Tea,354.9,270.0,9.0,5.0,0.0,25.0,115.0,40.0,1.0,38.0,9.0
+McDonald's,USA,mcdonalds_us,Caramel Latte (Medium),Coffee & Tea,473.2,340.0,10.0,6.0,0.0,30.0,140.0,50.0,1.0,48.0,11.0
+McDonald's,USA,mcdonalds_us,Caramel Latte (Large),Coffee & Tea,591.5,430.0,14.0,8.0,0.0,40.0,180.0,62.0,1.0,59.0,15.0
+McDonald's,USA,mcdonalds_us,Hazelnut Latte (Small),Coffee & Tea,354.9,270.0,9.0,5.0,0.0,25.0,115.0,40.0,1.0,38.0,9.0
+McDonald's,USA,mcdonalds_us,Hazelnut Latte (Medium),Coffee & Tea,473.2,330.0,10.0,6.0,0.0,30.0,140.0,50.0,1.0,47.0,11.0
+McDonald's,USA,mcdonalds_us,Hazelnut Latte (Large),Coffee & Tea,591.5,430.0,14.0,8.0,0.0,40.0,180.0,62.0,1.0,58.0,15.0
+McDonald's,USA,mcdonalds_us,French Vanilla Latte (Small),Coffee & Tea,354.9,260.0,9.0,5.0,0.0,25.0,115.0,38.0,1.0,36.0,9.0
+McDonald's,USA,mcdonalds_us,French Vanilla Latte (Medium),Coffee & Tea,473.2,330.0,10.0,6.0,0.0,30.0,140.0,48.0,1.0,45.0,11.0
+McDonald's,USA,mcdonalds_us,French Vanilla Latte (Large),Coffee & Tea,591.5,420.0,14.0,8.0,0.0,40.0,190.0,60.0,1.0,56.0,15.0
+McDonald's,USA,mcdonalds_us,Latte with Sugar Free French Vanilla Syrup (Small),Coffee & Tea,354.9,210.0,9.0,5.0,0.0,25.0,150.0,24.0,1.0,12.0,9.0
+McDonald's,USA,mcdonalds_us,Latte with Sugar Free French Vanilla Syrup (Medium),Coffee & Tea,473.2,260.0,10.0,6.0,0.0,30.0,190.0,29.0,1.0,15.0,12.0
+McDonald's,USA,mcdonalds_us,Latte with Sugar Free French Vanilla Syrup (Large),Coffee & Tea,591.5,330.0,14.0,8.0,0.0,40.0,240.0,37.0,2.0,20.0,15.0
+McDonald's,USA,mcdonalds_us,Nonfat Latte (Small),Coffee & Tea,354.9,100.0,0.0,0.0,0.0,5.0,110.0,15.0,1.0,13.0,10.0
+McDonald's,USA,mcdonalds_us,Nonfat Latte (Medium),Coffee & Tea,473.2,130.0,0.0,0.0,0.0,5.0,135.0,19.0,1.0,16.0,12.0
+McDonald's,USA,mcdonalds_us,Nonfat Latte (Large),Coffee & Tea,591.5,170.0,0.5,0.0,0.0,10.0,180.0,25.0,1.0,21.0,16.0
+McDonald's,USA,mcdonalds_us,Nonfat Caramel Latte (Small),Coffee & Tea,354.9,200.0,0.0,0.0,0.0,5.0,110.0,41.0,1.0,39.0,10.0
+McDonald's,USA,mcdonalds_us,Nonfat Caramel Latte (Medium),Coffee & Tea,473.2,250.0,0.0,0.0,0.0,5.0,135.0,51.0,1.0,48.0,12.0
+McDonald's,USA,mcdonalds_us,Nonfat Caramel Latte (Large),Coffee & Tea,591.5,310.0,0.5,0.0,0.0,10.0,180.0,63.0,1.0,59.0,16.0
+McDonald's,USA,mcdonalds_us,Nonfat Hazelnut Latte (Small),Coffee & Tea,354.9,200.0,0.0,0.0,0.0,5.0,110.0,40.0,1.0,38.0,10.0
+McDonald's,USA,mcdonalds_us,Nonfat Hazelnut Latte (Medium),Coffee & Tea,473.2,250.0,0.0,0.0,0.0,5.0,135.0,51.0,1.0,48.0,12.0
+McDonald's,USA,mcdonalds_us,Nonfat Hazelnut Latte (Large),Coffee & Tea,591.5,310.0,0.5,0.0,0.0,10.0,180.0,63.0,1.0,59.0,16.0
+McDonald's,USA,mcdonalds_us,Nonfat French Vanilla Latte (Small),Coffee & Tea,354.9,190.0,0.0,0.0,0.0,5.0,115.0,39.0,1.0,37.0,10.0
+McDonald's,USA,mcdonalds_us,Nonfat French Vanilla Latte (Medium),Coffee & Tea,473.2,240.0,0.0,0.0,0.0,5.0,140.0,49.0,1.0,46.0,12.0
+McDonald's,USA,mcdonalds_us,Nonfat French Vanilla Latte (Large),Coffee & Tea,591.5,300.0,0.5,0.0,0.0,10.0,180.0,60.0,1.0,56.0,16.0
+McDonald's,USA,mcdonalds_us,Nonfat Latte with Sugar Free French Vanilla Syrup (Small),Coffee & Tea,354.9,140.0,0.0,0.0,0.0,5.0,150.0,24.0,1.0,13.0,10.0
+McDonald's,USA,mcdonalds_us,Nonfat Latte with Sugar Free French Vanilla Syrup (Medium),Coffee & Tea,473.2,170.0,0.0,0.0,0.0,5.0,180.0,30.0,1.0,16.0,12.0
+McDonald's,USA,mcdonalds_us,Nonfat Latte with Sugar Free French Vanilla Syrup (Large),Coffee & Tea,591.5,220.0,0.5,0.0,0.0,10.0,240.0,38.0,2.0,21.0,16.0
+McDonald's,USA,mcdonalds_us,Mocha (Small),Coffee & Tea,354.9,340.0,11.0,7.0,0.0,35.0,150.0,49.0,2.0,42.0,10.0
+McDonald's,USA,mcdonalds_us,Mocha (Medium),Coffee & Tea,473.2,410.0,14.0,8.0,0.0,40.0,190.0,60.0,2.0,53.0,13.0
+McDonald's,USA,mcdonalds_us,Mocha (Large),Coffee & Tea,591.5,500.0,17.0,10.0,0.5,50.0,240.0,72.0,2.0,63.0,16.0
+McDonald's,USA,mcdonalds_us,Mocha with Nonfat Milk (Small),Coffee & Tea,354.9,270.0,3.5,2.0,0.0,15.0,150.0,49.0,2.0,43.0,11.0
+McDonald's,USA,mcdonalds_us,Mocha with Nonfat Milk (Medium),Coffee & Tea,473.2,330.0,3.5,2.0,0.0,15.0,190.0,60.0,2.0,53.0,13.0
+McDonald's,USA,mcdonalds_us,Mocha with Nonfat Milk (Large),Coffee & Tea,591.5,390.0,4.0,2.5,0.0,20.0,240.0,73.0,2.0,64.0,17.0
+McDonald's,USA,mcdonalds_us,Caramel Mocha (Small),Coffee & Tea,354.9,320.0,11.0,7.0,0.0,35.0,170.0,45.0,1.0,40.0,10.0
+McDonald's,USA,mcdonalds_us,Caramel Mocha (Medium),Coffee & Tea,473.2,390.0,14.0,8.0,0.5,40.0,220.0,55.0,1.0,50.0,12.0
+McDonald's,USA,mcdonalds_us,Caramel Mocha (Large),Coffee & Tea,591.5,480.0,17.0,10.0,0.5,50.0,270.0,66.0,1.0,60.0,16.0
+McDonald's,USA,mcdonalds_us,Nonfat Caramel Mocha (Small),Coffee & Tea,354.9,250.0,3.5,2.0,0.0,15.0,170.0,45.0,1.0,41.0,10.0
+McDonald's,USA,mcdonalds_us,Nonfat Caramel Mocha (Medium),Coffee & Tea,473.2,310.0,3.5,2.0,0.0,15.0,210.0,56.0,1.0,51.0,13.0
+McDonald's,USA,mcdonalds_us,Nonfat Caramel Mocha (Large),Coffee & Tea,591.5,370.0,3.5,2.5,0.0,20.0,270.0,67.0,1.0,61.0,17.0
+McDonald's,USA,mcdonalds_us,Hot Chocolate (Small),Coffee & Tea,354.9,360.0,13.0,8.0,0.0,40.0,180.0,50.0,1.0,45.0,11.0
+McDonald's,USA,mcdonalds_us,Hot Chocolate (Medium),Coffee & Tea,473.2,440.0,16.0,9.0,0.5,50.0,220.0,61.0,1.0,56.0,14.0
+McDonald's,USA,mcdonalds_us,Hot Chocolate (Large),Coffee & Tea,591.5,540.0,20.0,12.0,0.5,60.0,280.0,73.0,1.0,68.0,17.0
+McDonald's,USA,mcdonalds_us,Hot Chocolate with Nonfat Milk (Small),Coffee & Tea,354.9,280.0,3.5,2.0,0.0,15.0,180.0,50.0,1.0,46.0,12.0
+McDonald's,USA,mcdonalds_us,Hot Chocolate with Nonfat Milk (Medium),Coffee & Tea,473.2,340.0,3.5,2.0,0.0,15.0,220.0,61.0,1.0,57.0,14.0
+McDonald's,USA,mcdonalds_us,Hot Chocolate with Nonfat Milk (Large),Coffee & Tea,591.5,400.0,3.5,2.5,0.0,20.0,280.0,74.0,1.0,69.0,19.0
+McDonald's,USA,mcdonalds_us,Regular Iced Coffee (Small),Coffee & Tea,473.2,140.0,4.5,3.0,0.0,15.0,35.0,23.0,0.0,22.0,1.0
+McDonald's,USA,mcdonalds_us,Regular Iced Coffee (Medium),Coffee & Tea,650.6,190.0,7.0,4.5,0.0,25.0,50.0,31.0,0.0,30.0,1.0
+McDonald's,USA,mcdonalds_us,Regular Iced Coffee (Large),Coffee & Tea,946.4,270.0,9.0,6.0,0.0,35.0,75.0,47.0,0.0,45.0,2.0
+McDonald's,USA,mcdonalds_us,Caramel Iced Coffee (Small),Coffee & Tea,473.2,130.0,4.5,3.0,0.0,15.0,35.0,22.0,0.0,21.0,1.0
+McDonald's,USA,mcdonalds_us,Caramel Iced Coffee (Medium),Coffee & Tea,650.6,180.0,7.0,4.5,0.0,25.0,50.0,29.0,0.0,28.0,1.0
+McDonald's,USA,mcdonalds_us,Caramel Iced Coffee (Large),Coffee & Tea,946.4,260.0,9.0,6.0,0.0,35.0,65.0,43.0,0.0,42.0,2.0
+McDonald's,USA,mcdonalds_us,Hazelnut Iced Coffee (Small),Coffee & Tea,473.2,130.0,4.5,3.0,0.0,15.0,35.0,21.0,0.0,20.0,1.0
+McDonald's,USA,mcdonalds_us,Hazelnut Iced Coffee (Medium),Coffee & Tea,650.6,180.0,7.0,4.5,0.0,25.0,50.0,29.0,0.0,28.0,1.0
+McDonald's,USA,mcdonalds_us,Hazelnut Iced Coffee (Large),Coffee & Tea,946.4,250.0,9.0,6.0,0.0,35.0,75.0,43.0,0.0,41.0,2.0
+McDonald's,USA,mcdonalds_us,French Vanilla Iced Coffee (Small),Coffee & Tea,473.2,120.0,4.5,3.0,0.0,15.0,40.0,20.0,0.0,19.0,1.0
+McDonald's,USA,mcdonalds_us,French Vanilla Iced Coffee (Medium),Coffee & Tea,650.6,170.0,7.0,4.5,0.0,25.0,55.0,27.0,0.0,26.0,1.0
+McDonald's,USA,mcdonalds_us,French Vanilla Iced Coffee (Large),Coffee & Tea,946.4,240.0,9.0,6.0,0.0,35.0,80.0,41.0,0.0,39.0,2.0
+McDonald's,USA,mcdonalds_us,Iced Coffee with Sugar Free French Vanilla Syrup (Small),Coffee & Tea,473.2,80.0,4.5,3.0,0.0,15.0,65.0,9.0,0.0,1.0,1.0
+McDonald's,USA,mcdonalds_us,Iced Coffee with Sugar Free French Vanilla Syrup (Medium),Coffee & Tea,650.6,120.0,7.0,4.5,0.0,25.0,90.0,12.0,0.0,2.0,1.0
+McDonald's,USA,mcdonalds_us,Iced Coffee with Sugar Free French Vanilla Syrup (Large),Coffee & Tea,946.4,160.0,9.0,6.0,0.0,35.0,135.0,18.0,0.0,2.0,2.0
+McDonald's,USA,mcdonalds_us,Iced Mocha (Small),Coffee & Tea,354.9,290.0,11.0,7.0,0.0,35.0,125.0,41.0,1.0,34.0,8.0
+McDonald's,USA,mcdonalds_us,Iced Mocha (Medium),Coffee & Tea,473.2,350.0,13.0,8.0,0.0,40.0,150.0,50.0,1.0,43.0,9.0
+McDonald's,USA,mcdonalds_us,Iced Mocha (Large),Coffee & Tea,650.6,480.0,16.0,10.0,0.5,50.0,220.0,70.0,2.0,62.0,14.0
+McDonald's,USA,mcdonalds_us,Iced Mocha with Nonfat Milk (Small),Coffee & Tea,354.9,240.0,5.0,3.0,0.0,20.0,125.0,41.0,1.0,35.0,8.0
+McDonald's,USA,mcdonalds_us,Iced Mocha with Nonfat Milk (Medium),Coffee & Tea,473.2,290.0,5.0,3.5,0.0,20.0,150.0,50.0,1.0,43.0,10.0
+McDonald's,USA,mcdonalds_us,Iced Mocha with Nonfat Milk (Large),Coffee & Tea,650.6,390.0,6.0,3.5,0.0,25.0,220.0,71.0,2.0,62.0,14.0
+McDonald's,USA,mcdonalds_us,Iced Caramel Mocha (Small),Coffee & Tea,354.9,280.0,11.0,7.0,0.0,35.0,140.0,38.0,0.0,33.0,8.0
+McDonald's,USA,mcdonalds_us,Iced Caramel Mocha (Medium),Coffee & Tea,473.2,340.0,13.0,7.0,0.0,40.0,170.0,46.0,1.0,41.0,9.0
+McDonald's,USA,mcdonalds_us,Iced Caramel Mocha (Large),Coffee & Tea,650.6,460.0,16.0,10.0,0.5,50.0,250.0,65.0,1.0,59.0,13.0
+McDonald's,USA,mcdonalds_us,Iced Nonfat Caramel Mocha (Small),Coffee & Tea,354.9,230.0,5.0,3.0,0.0,20.0,140.0,38.0,0.0,33.0,8.0
+McDonald's,USA,mcdonalds_us,Iced Nonfat Caramel Mocha (Medium),Coffee & Tea,473.2,270.0,5.0,3.0,0.0,20.0,170.0,47.0,1.0,41.0,10.0
+McDonald's,USA,mcdonalds_us,Iced Nonfat Caramel Mocha (Large),Coffee & Tea,650.6,370.0,6.0,3.5,0.0,25.0,250.0,65.0,1.0,59.0,14.0
+McDonald's,USA,mcdonalds_us,Frappé Mocha (Small),Coffee & Tea,354.9,450.0,18.0,12.0,1.0,65.0,125.0,65.0,1.0,57.0,7.0
+McDonald's,USA,mcdonalds_us,Frappé Mocha (Medium),Coffee & Tea,473.2,550.0,22.0,14.0,1.0,75.0,160.0,80.0,1.0,71.0,9.0
+McDonald's,USA,mcdonalds_us,Frappé Mocha (Large),Coffee & Tea,650.6,670.0,26.0,17.0,1.0,90.0,190.0,98.0,1.0,88.0,11.0
+McDonald's,USA,mcdonalds_us,Frappé Caramel (Small),Coffee & Tea,354.9,450.0,19.0,12.0,1.0,65.0,125.0,64.0,0.0,57.0,7.0
+McDonald's,USA,mcdonalds_us,Frappé Caramel (Medium),Coffee & Tea,473.2,550.0,23.0,15.0,1.0,80.0,160.0,79.0,0.0,71.0,9.0
+McDonald's,USA,mcdonalds_us,Frappé Caramel (Large),Coffee & Tea,650.6,670.0,27.0,17.0,1.5,95.0,190.0,96.0,0.0,88.0,11.0
+McDonald's,USA,mcdonalds_us,Frappé Chocolate Chip (Small),Coffee & Tea,354.9,530.0,23.0,14.0,1.0,65.0,135.0,76.0,1.0,67.0,8.0
+McDonald's,USA,mcdonalds_us,Frappé Chocolate Chip (Medium),Coffee & Tea,473.2,630.0,26.0,17.0,1.0,80.0,160.0,91.0,1.0,81.0,9.0
+McDonald's,USA,mcdonalds_us,Frappé Chocolate Chip (Large),Coffee & Tea,650.6,760.0,31.0,20.0,1.5,95.0,200.0,111.0,1.0,99.0,12.0
+McDonald's,USA,mcdonalds_us,Blueberry Pomegranate Smoothie (Small),Smoothies & Shakes,354.9,220.0,0.5,0.0,0.0,5.0,40.0,50.0,3.0,44.0,2.0
+McDonald's,USA,mcdonalds_us,Blueberry Pomegranate Smoothie (Medium),Smoothies & Shakes,473.2,260.0,1.0,0.0,0.0,5.0,50.0,62.0,4.0,54.0,3.0
+McDonald's,USA,mcdonalds_us,Blueberry Pomegranate Smoothie (Large),Smoothies & Shakes,650.6,340.0,1.0,0.5,0.0,5.0,65.0,79.0,5.0,70.0,4.0
+McDonald's,USA,mcdonalds_us,Strawberry Banana Smoothie (Small),Smoothies & Shakes,354.9,210.0,0.5,0.0,0.0,5.0,50.0,47.0,3.0,44.0,3.0
+McDonald's,USA,mcdonalds_us,Strawberry Banana Smoothie (Medium),Smoothies & Shakes,473.2,250.0,1.0,0.0,0.0,5.0,60.0,58.0,3.0,54.0,4.0
+McDonald's,USA,mcdonalds_us,Strawberry Banana Smoothie (Large),Smoothies & Shakes,650.6,330.0,1.0,0.5,0.0,5.0,80.0,74.0,4.0,70.0,5.0
+McDonald's,USA,mcdonalds_us,Mango Pineapple Smoothie (Small),Smoothies & Shakes,354.9,210.0,0.5,0.0,0.0,5.0,40.0,50.0,1.0,46.0,2.0
+McDonald's,USA,mcdonalds_us,Mango Pineapple Smoothie (Medium),Smoothies & Shakes,473.2,260.0,1.0,0.0,0.0,5.0,45.0,61.0,1.0,56.0,3.0
+McDonald's,USA,mcdonalds_us,Mango Pineapple Smoothie (Large),Smoothies & Shakes,650.6,340.0,1.0,0.5,0.0,5.0,60.0,78.0,2.0,72.0,4.0
+McDonald's,USA,mcdonalds_us,Vanilla Shake (Small),Smoothies & Shakes,354.9,530.0,15.0,10.0,1.0,60.0,160.0,86.0,0.0,63.0,11.0
+McDonald's,USA,mcdonalds_us,Vanilla Shake (Medium),Smoothies & Shakes,473.2,660.0,19.0,12.0,1.0,75.0,200.0,109.0,0.0,81.0,14.0
+McDonald's,USA,mcdonalds_us,Vanilla Shake (Large),Smoothies & Shakes,650.6,820.0,23.0,15.0,1.0,90.0,260.0,135.0,0.0,101.0,18.0
+McDonald's,USA,mcdonalds_us,Strawberry Shake (Small),Smoothies & Shakes,354.9,550.0,16.0,10.0,1.0,60.0,160.0,90.0,0.0,79.0,12.0
+McDonald's,USA,mcdonalds_us,Strawberry Shake (Medium),Smoothies & Shakes,473.2,690.0,20.0,13.0,1.0,75.0,210.0,114.0,0.0,100.0,15.0
+McDonald's,USA,mcdonalds_us,Strawberry Shake (Large),Smoothies & Shakes,650.6,850.0,24.0,15.0,1.0,90.0,260.0,140.0,0.0,123.0,18.0
+McDonald's,USA,mcdonalds_us,Chocolate Shake (Small),Smoothies & Shakes,354.9,560.0,16.0,10.0,1.0,60.0,240.0,91.0,1.0,77.0,12.0
+McDonald's,USA,mcdonalds_us,Chocolate Shake (Medium),Smoothies & Shakes,473.2,700.0,20.0,12.0,1.0,75.0,300.0,114.0,2.0,97.0,15.0
+McDonald's,USA,mcdonalds_us,Chocolate Shake (Large),Smoothies & Shakes,650.6,850.0,23.0,15.0,1.0,85.0,380.0,141.0,2.0,120.0,19.0
+McDonald's,USA,mcdonalds_us,Shamrock Shake (Medium),Smoothies & Shakes,473.2,660.0,19.0,12.0,1.0,75.0,210.0,109.0,0.0,93.0,14.0
+McDonald's,USA,mcdonalds_us,Shamrock Shake (Large),Smoothies & Shakes,650.6,820.0,23.0,15.0,1.0,90.0,260.0,135.0,0.0,115.0,18.0
+McDonald's,USA,mcdonalds_us,McFlurry with M&M’s Candies (Small),Smoothies & Shakes,310.0,650.0,23.0,14.0,0.5,50.0,180.0,96.0,1.0,89.0,13.0
+McDonald's,USA,mcdonalds_us,McFlurry with M&M’s Candies (Medium),Smoothies & Shakes,460.0,930.0,33.0,20.0,1.0,75.0,260.0,139.0,2.0,128.0,20.0
+McDonald's,USA,mcdonalds_us,McFlurry with M&M’s Candies (Snack),Smoothies & Shakes,207.0,430.0,15.0,10.0,0.0,35.0,120.0,64.0,1.0,59.0,9.0
+McDonald's,USA,mcdonalds_us,McFlurry with Oreo Cookies (Small),Smoothies & Shakes,285.0,510.0,17.0,9.0,0.5,45.0,280.0,80.0,1.0,64.0,12.0
+McDonald's,USA,mcdonalds_us,McFlurry with Oreo Cookies (Medium),Smoothies & Shakes,381.0,690.0,23.0,12.0,1.0,55.0,380.0,106.0,1.0,85.0,15.0
+McDonald's,USA,mcdonalds_us,McFlurry with Oreo Cookies (Snack),Smoothies & Shakes,190.0,340.0,11.0,6.0,0.0,30.0,190.0,53.0,1.0,43.0,8.0
+McDonald's,USA,mcdonalds_us,McFlurry with Reese's Peanut Butter Cups (Medium),Smoothies & Shakes,403.0,810.0,32.0,15.0,1.0,60.0,400.0,114.0,2.0,103.0,21.0
+McDonald's,USA,mcdonalds_us,McFlurry with Reese's Peanut Butter Cups (Snack),Smoothies & Shakes,202.0,410.0,16.0,8.0,0.0,30.0,200.0,57.0,1.0,51.0,10.0
+Burger King,USA,multichain_us,Whopper Sandwich,,,660.0,40.0,12.0,1.5,90.0,980.0,49.0,2.0,11.0,28.0
+Burger King,USA,multichain_us,Whopper Sandwich with Cheese,,,740.0,46.0,16.0,2.0,115.0,1340.0,50.0,2.0,11.0,32.0
+Burger King,USA,multichain_us,Bacon & Cheese Whopper Sandwich,,,790.0,51.0,17.0,2.0,125.0,1560.0,50.0,2.0,11.0,35.0
+Burger King,USA,multichain_us,Double Whopper Sandwich,,,900.0,58.0,20.0,3.0,175.0,1050.0,49.0,2.0,11.0,48.0
+Burger King,USA,multichain_us,Double Whopper Sandwich with Cheese,,,980.0,64.0,24.0,3.0,195.0,1410.0,50.0,2.0,11.0,52.0
+Burger King,USA,multichain_us,Triple Whopper Sandwich,,,1130.0,75.0,28.0,4.0,255.0,1120.0,49.0,2.0,11.0,67.0
+Burger King,USA,multichain_us,Triple Whopper Sandwich with Cheese,,,1220.0,82.0,32.0,4.5,280.0,1470.0,50.0,2.0,11.0,71.0
+Burger King,USA,multichain_us,Whopper JR. Sandwich,,,310.0,18.0,5.0,0.5,40.0,390.0,27.0,1.0,7.0,13.0
+Burger King,USA,multichain_us,Bacon King Sandwich,,,1150.0,79.0,31.0,3.5,240.0,2150.0,49.0,2.0,10.0,61.0
+Burger King,USA,multichain_us,Cheddar Bacon King Sandwich,,,1190.0,84.0,33.0,3.5,235.0,1930.0,50.0,2.0,11.0,64.0
+Burger King,USA,multichain_us,Single Quarter Pound King Sandwich,,,580.0,29.0,13.0,1.5,105.0,1310.0,49.0,2.0,10.0,32.0
+Burger King,USA,multichain_us,Double Quarter Pound King Sandwich,,,900.0,54.0,25.0,3.0,210.0,1740.0,50.0,2.0,11.0,56.0
+Burger King,USA,multichain_us,Single Stacker King,,,700.0,42.0,16.0,2.0,125.0,1360.0,48.0,1.0,10.0,35.0
+Burger King,USA,multichain_us,Double Stacker King,,,1050.0,68.0,28.0,3.5,235.0,1870.0,49.0,1.0,11.0,61.0
+Burger King,USA,multichain_us,IMPOSSIBLE Whopper Sandwich,,,630.0,34.0,11.0,0.0,10.0,1080.0,58.0,4.0,12.0,25.0
+Burger King,USA,multichain_us,Hamburger,,,240.0,10.0,3.5,0.5,35.0,380.0,26.0,1.0,6.0,13.0
+Burger King,USA,multichain_us,Cheeseburger,,,280.0,13.0,6.0,0.5,45.0,560.0,27.0,1.0,7.0,15.0
+Burger King,USA,multichain_us,Double Hamburger,,,350.0,18.0,7.0,1.0,70.0,410.0,26.0,1.0,6.0,21.0
+Burger King,USA,multichain_us,Double Cheeseburger,,,390.0,21.0,9.0,1.5,85.0,590.0,27.0,1.0,7.0,23.0
+Burger King,USA,multichain_us,Extra Long Cheeseburger,,,630.0,37.0,14.0,1.5,100.0,1050.0,45.0,2.0,9.0,29.0
+Burger King,USA,multichain_us,Bacon Cheeseburger,,,320.0,16.0,7.0,0.5,55.0,710.0,27.0,1.0,7.0,17.0
+Burger King,USA,multichain_us,Bacon Double Cheeseburger,,,420.0,24.0,10.0,1.5,90.0,740.0,27.0,1.0,7.0,25.0
+Burger King,USA,multichain_us,Crispy Chicken Sandwich,,,670.0,41.0,7.0,0.0,60.0,1080.0,54.0,2.0,8.0,23.0
+Burger King,USA,multichain_us,Spicy Crispy Chicken Sandwich,,,700.0,42.0,7.0,0.0,65.0,1140.0,57.0,3.0,8.0,25.0
+Burger King,USA,multichain_us,Original Chicken Sandwich,,,660.0,40.0,7.0,0.0,75.0,1170.0,48.0,2.0,5.0,28.0
+Burger King,USA,multichain_us,Bacon & Cheese Crispy Chicken Sandwich,,,800.0,52.0,13.0,1.0,95.0,1650.0,55.0,2.0,8.0,30.0
+Burger King,USA,multichain_us,BBQ Bacon Crispy Chicken Sandwich,,,790.0,49.0,10.0,0.5,80.0,1630.0,60.0,2.0,13.0,28.0
+Burger King,USA,multichain_us,Crispy Chicken Jr.,,,450.0,30.0,5.0,0.0,30.0,780.0,34.0,2.0,5.0,12.0
+Burger King,USA,multichain_us,Spicy Crispy Chicken Jr.,,,390.0,21.0,3.5,0.0,30.0,740.0,37.0,2.0,6.0,12.0
+Burger King,USA,multichain_us,Chicken Nuggets- 4pc,,,170.0,11.0,1.5,0.0,25.0,310.0,11.0,1.0,0.0,8.0
+Burger King,USA,multichain_us,Chicken Nuggets- 6pc,,,260.0,16.0,2.5,0.0,35.0,470.0,16.0,1.0,0.0,12.0
+Burger King,USA,multichain_us,Chicken Nuggets- 10pc,,,430.0,27.0,4.5,0.0,55.0,780.0,27.0,2.0,0.0,20.0
+Burger King,USA,multichain_us,Chicken Nuggets- 20pc,,,860.0,54.0,9.0,0.0,115.0,1570.0,53.0,3.0,1.0,39.0
+Burger King,USA,multichain_us,Spicy Chicken Nuggets- 4pc,,,210.0,15.0,3.0,0.0,20.0,570.0,11.0,2.0,0.0,8.0
+Burger King,USA,multichain_us,Spicy Chicken Nuggets- 6pc,,,320.0,22.0,4.5,0.0,35.0,850.0,17.0,3.0,0.0,12.0
+Burger King,USA,multichain_us,Spicy Chicken Nuggets- 10 pc,,,530.0,37.0,7.0,0.0,55.0,1420.0,28.0,4.0,1.0,20.0
+Burger King,USA,multichain_us,Spicy Chicken Nuggets- 20 pc,,,1050.0,74.0,15.0,0.0,110.0,2840.0,56.0,9.0,1.0,40.0
+Burger King,USA,multichain_us,Chicken Fries – 9 pc.,,,280.0,17.0,2.5,0.0,35.0,850.0,20.0,1.0,1.0,13.0
+Burger King,USA,multichain_us,Crispy Taco,,,170.0,9.0,3.0,0.0,10.0,410.0,19.0,2.0,1.0,5.0
+Burger King,USA,multichain_us,BIG FISH Sandwich,,,510.0,28.0,4.5,0.0,30.0,1180.0,51.0,2.0,7.0,16.0
+Burger King,USA,multichain_us,Garden Chicken Salad with Crispy Chicken – no dressing,,,440.0,25.0,7.0,0.0,75.0,930.0,31.0,3.0,4.0,25.0
+Burger King,USA,multichain_us,Club Salad with Crispy Chicken – no dressing,,,540.0,33.0,10.0,0.0,95.0,1380.0,31.0,3.0,5.0,31.0
+Burger King,USA,multichain_us,Garden Side Salad – w/o dressing,,,60.0,4.0,2.5,0.0,10.0,95.0,3.0,1.0,2.0,4.0
+Burger King,USA,multichain_us,Ken’s Ranch Dressing,,,260.0,28.0,4.0,0.0,10.0,240.0,2.0,0.0,2.0,1.0
+Burger King,USA,multichain_us,Ken’s Golden Italian Dressing,,,160.0,17.0,2.5,0.0,0.0,380.0,4.0,0.0,3.0,0.0
+Burger King,USA,multichain_us,Ken’s Lite Honey Balsamic Vinaigrette,,,120.0,8.0,1.0,0.0,0.0,220.0,14.0,0.0,11.0,0.0
+Burger King,USA,multichain_us,Buttery Garlic Croutons- Packet,,,60.0,2.5,0.0,0.0,10.0,180.0,9.0,0.0,1.0,1.0
+Burger King,USA,multichain_us,Onion Rings – value,,,150.0,8.0,1.5,0.0,0.0,400.0,19.0,1.0,2.0,1.0
+Burger King,USA,multichain_us,Onion Rings – small,,,320.0,16.0,3.0,0.0,0.0,840.0,41.0,3.0,4.0,3.0
+Burger King,USA,multichain_us,Onion Rings – medium,,,410.0,21.0,3.5,0.0,0.0,1080.0,53.0,4.0,5.0,4.0
+Burger King,USA,multichain_us,Onion Rings – large,,,500.0,25.0,4.5,0.0,0.0,1310.0,64.0,5.0,7.0,5.0
+Burger King,USA,multichain_us,French Fries – value (unsalted),,,220.0,9.0,1.5,0.0,0.0,210.0,34.0,3.0,1.0,2.0
+Burger King,USA,multichain_us,French Fries – small,,,320.0,13.0,2.0,0.0,0.0,300.0,49.0,5.0,1.0,4.0
+Burger King,USA,multichain_us,French Fries – medium,,,380.0,16.0,2.0,0.0,0.0,360.0,58.0,6.0,1.0,4.0
+Burger King,USA,multichain_us,French Fries – large,,,430.0,18.0,2.5,0.0,0.0,410.0,66.0,7.0,2.0,5.0
+Burger King,USA,multichain_us,Kids Oatmeal,,,170.0,3.0,1.5,0.0,5.0,260.0,32.0,3.0,12.0,4.0
+Burger King,USA,multichain_us,Mott’s Natural Applesauce,,,50.0,0.0,0.0,0.0,0.0,0.0,13.0,1.0,11.0,0.0
+Burger King,USA,multichain_us,Fat FREE Milk (8 fl oz),,236.6,90.0,0.0,0.0,0.0,5.0,125.0,13.0,0.0,12.0,9.0
+Burger King,USA,multichain_us,1% Low Fat Chocolate Milk (8 fl oz),,236.6,160.0,2.5,1.5,0.0,15.0,150.0,26.0,0.0,25.0,8.0
+Burger King,USA,multichain_us,Capri Sun 100% Apple Juice (6 fl oz),,177.4,80.0,0.0,0.0,0.0,0.0,25.0,20.0,0.0,20.0,0.0
+Burger King,USA,multichain_us,PB&J Jamwich,,,300.0,16.0,3.0,0.0,0.0,290.0,33.0,4.0,11.0,11.0
+Burger King,USA,multichain_us,Soft Serve Cone,,,190.0,4.5,3.0,0.0,20.0,150.0,32.0,0.0,24.0,5.0
+Burger King,USA,multichain_us,Dutch Apple Pie,,,340.0,14.0,6.0,0.0,0.0,310.0,51.0,1.0,25.0,3.0
+Burger King,USA,multichain_us,HERSHEY’S Sundae Pie,,,310.0,19.0,12.0,0.0,10.0,220.0,32.0,1.0,22.0,3.0
+Burger King,USA,multichain_us,Pie made with TWIX,,,370.0,20.0,13.0,0.0,10.0,330.0,45.0,1.0,30.0,4.0
+Burger King,USA,multichain_us,OREO Cookie Cheesecake,,,350.0,18.0,8.0,0.0,35.0,310.0,41.0,1.0,25.0,6.0
+Burger King,USA,multichain_us,Soft Serve Cup,,,170.0,4.5,3.0,0.0,20.0,150.0,28.0,0.0,24.0,5.0
+Burger King,USA,multichain_us,HERSHEY’s Chocolate Sundae,,,260.0,5.0,3.0,0.0,20.0,160.0,49.0,1.0,43.0,5.0
+Burger King,USA,multichain_us,Caramel Sundae,,,240.0,5.0,3.5,0.0,20.0,210.0,42.0,0.0,33.0,5.0
+Burger King,USA,multichain_us,Chocolate Chip Cookies (each),,,160.0,8.0,4.0,0.0,10.0,125.0,24.0,1.0,15.0,2.0
+Burger King,USA,multichain_us,CROISSAN’WICH Egg & Cheese,,,340.0,18.0,8.0,0.0,160.0,610.0,29.0,1.0,4.0,12.0
+Burger King,USA,multichain_us,"CROISSAN’WICH Sausage, Egg & Cheese",,,500.0,33.0,13.0,0.0,195.0,930.0,30.0,1.0,4.0,19.0
+Burger King,USA,multichain_us,"CROISSAN’WICH Ham, Egg & Cheese",,,370.0,19.0,8.0,0.0,175.0,1030.0,30.0,1.0,5.0,17.0
+Burger King,USA,multichain_us,"CROISSAN’WICH Bacon, Egg & Cheese",,,370.0,21.0,9.0,0.0,170.0,760.0,30.0,1.0,4.0,14.0
+Burger King,USA,multichain_us,Fully Loaded CROISSAN’WICH,,,610.0,40.0,17.0,0.5,225.0,1680.0,31.0,1.0,5.0,28.0
+Burger King,USA,multichain_us,Double CROISSAN’WICH with Sausage & Bacon,,,580.0,40.0,16.0,0.5,215.0,1260.0,31.0,1.0,5.0,23.0
+Burger King,USA,multichain_us,Double CROISSAN’WICH with Sausage,,,710.0,52.0,20.0,0.5,240.0,1420.0,31.0,1.0,5.0,29.0
+Burger King,USA,multichain_us,Double CROISSAN’WICH with Ham & Sausage,,,580.0,38.0,16.0,0.5,220.0,1530.0,31.0,1.0,5.0,27.0
+Burger King,USA,multichain_us,Fully Loaded Biscuit,,,640.0,45.0,20.0,0.0,225.0,2190.0,31.0,1.0,4.0,28.0
+Burger King,USA,multichain_us,"Ham, Egg, & Cheese Biscuit",,,400.0,24.0,12.0,0.0,175.0,1550.0,29.0,1.0,3.0,17.0
+Burger King,USA,multichain_us,"Sausage, Egg, & Cheese Biscuit",,,530.0,38.0,17.0,0.0,195.0,1440.0,29.0,1.0,3.0,19.0
+Burger King,USA,multichain_us,"Bacon, Egg & Cheese Biscuit",,,400.0,26.0,13.0,0.0,170.0,1270.0,29.0,1.0,3.0,13.0
+Burger King,USA,multichain_us,Sausage Biscuit,,,420.0,28.0,6.0,0.0,35.0,1050.0,28.0,1.0,2.0,12.0
+Burger King,USA,multichain_us,Breakfast Burrito Jr.,,,370.0,23.0,8.0,0.0,150.0,930.0,27.0,3.0,2.0,15.0
+Burger King,USA,multichain_us,EGG-NORMOUS BURRITOΡ,,,780.0,42.0,15.0,0.0,355.0,1960.0,68.0,3.0,4.0,32.0
+Burger King,USA,multichain_us,BK Ultimate Breakfast Platter,,,930.0,44.0,11.0,0.0,390.0,2230.0,110.0,4.0,40.0,24.0
+Burger King,USA,multichain_us,NY Ultimate Platter (Regional menu item),,,900.0,46.0,12.0,0.0,380.0,1760.0,95.0,5.0,31.0,25.0
+Burger King,USA,multichain_us,Pancake and Sausage platter,,,610.0,31.0,9.0,0.0,80.0,1010.0,72.0,1.0,30.0,12.0
+Burger King,USA,multichain_us,Hash Browns – small,,,250.0,16.0,3.5,0.0,0.0,580.0,24.0,3.0,0.0,2.0
+Burger King,USA,multichain_us,Hash Browns – medium,,,500.0,33.0,7.0,0.0,0.0,1140.0,48.0,7.0,0.0,4.0
+Burger King,USA,multichain_us,Hash Browns – large,,,670.0,44.0,9.0,0.0,0.0,1530.0,65.0,9.0,0.0,5.0
+Burger King,USA,multichain_us,French Toast Sticks (3 piece),,,230.0,11.0,2.0,0.0,0.0,260.0,29.0,1.0,8.0,3.0
+Burger King,USA,multichain_us,French Toast Sticks (5 piece),,,380.0,18.0,3.0,0.0,0.0,430.0,49.0,2.0,13.0,5.0
+Burger King,USA,multichain_us,American Cheese (slice),,,40.0,3.5,2.0,0.0,10.0,180.0,1.0,0.0,0.0,2.0
+Burger King,USA,multichain_us,Ketchup (Packet),,,10.0,0.0,0.0,0.0,0.0,125.0,3.0,0.0,2.0,0.0
+Burger King,USA,multichain_us,Mayonnaise (Packet),,,80.0,9.0,0.5,0.0,10.0,75.0,1.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Strawberry or Grape Jam (packet),,,30.0,0.0,0.0,0.0,0.0,0.0,7.0,0.0,6.0,0.0
+Burger King,USA,multichain_us,Breakfast Syrup (1 oz),,,120.0,0.0,0.0,0.0,0.0,15.0,30.0,0.0,18.0,0.0
+Burger King,USA,multichain_us,Barbecue Dipping Sauce (1 oz),,,40.0,0.0,0.0,0.0,0.0,310.0,11.0,0.0,10.0,0.0
+Burger King,USA,multichain_us,Ranch Dipping Sauce (1 oz),,,140.0,15.0,2.5,0.0,10.0,85.0,1.0,0.0,1.0,1.0
+Burger King,USA,multichain_us,Buffalo Dipping Sauce (1 oz),,,80.0,8.0,1.5,0.0,5.0,360.0,2.0,0.0,1.0,0.0
+Burger King,USA,multichain_us,Zesty Onion Ring Dipping Sauce (1 oz),,,150.0,15.0,2.5,0.0,20.0,240.0,3.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Honey Mustard Dipping Sauce (1oz),,,90.0,6.0,1.0,0.0,10.0,180.0,8.0,0.0,7.0,0.0
+Burger King,USA,multichain_us,Smoothie: Strawberry Banana 16 fl oz,,473.2,310.0,1.0,0.0,0.0,0.0,55.0,71.0,3.0,50.0,4.0
+Burger King,USA,multichain_us,Oreo Shake,,,720.0,20.0,12.0,0.5,65.0,540.0,118.0,1.0,98.0,16.0
+Burger King,USA,multichain_us,Chocolate Oreo Shake,,,740.0,22.0,13.0,0.5,70.0,680.0,121.0,1.0,101.0,17.0
+Burger King,USA,multichain_us,Vanilla Milk Shake,,,580.0,15.0,10.0,0.0,60.0,420.0,98.0,0.0,85.0,14.0
+Burger King,USA,multichain_us,HERSHEY’S Chocolate Milk Shake,,,610.0,16.0,10.0,0.0,60.0,500.0,103.0,1.0,88.0,14.0
+Burger King,USA,multichain_us,Strawberry Milk Shake,,,640.0,15.0,10.0,0.0,60.0,440.0,113.0,0.0,99.0,14.0
+Burger King,USA,multichain_us,Coca Cola classic 16 fl oz,,473.2,210.0,0.0,0.0,0.0,0.0,50.0,58.0,0.0,58.0,0.0
+Burger King,USA,multichain_us,Coca Cola classic 20 fl oz,,591.5,270.0,0.0,0.0,0.0,0.0,60.0,73.0,0.0,73.0,0.0
+Burger King,USA,multichain_us,Coca Cola classic 29 fl oz,,857.6,290.0,0.0,0.0,0.0,0.0,85.0,105.0,0.0,105.0,0.0
+Burger King,USA,multichain_us,Coca Cola classic 38 fl oz,,1123.8,510.0,0.0,0.0,0.0,0.0,115.0,138.0,0.0,138.0,0.0
+Burger King,USA,multichain_us,Diet Coke 16 fl oz,,473.2,0.0,0.0,0.0,0.0,0.0,70.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Diet Coke 20 fl oz,,591.5,0.0,0.0,0.0,0.0,0.0,85.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Diet Coke 29 fl oz,,857.6,0.0,0.0,0.0,0.0,0.0,120.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Diet Coke 38 fl oz,,1123.8,0.0,0.0,0.0,0.0,0.0,160.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Sprite 16 fl oz,,473.2,210.0,0.0,0.0,0.0,0.0,95.0,56.0,0.0,56.0,0.0
+Burger King,USA,multichain_us,Sprite 20 fl oz,,591.5,260.0,0.0,0.0,0.0,0.0,120.0,70.0,0.0,70.0,0.0
+Burger King,USA,multichain_us,Sprite 29 fl oz,,857.6,380.0,0.0,0.0,0.0,0.0,170.0,102.0,0.0,102.0,0.0
+Burger King,USA,multichain_us,Sprite 38 fl oz,,1123.8,500.0,0.0,0.0,0.0,0.0,230.0,133.0,0.0,133.0,0.0
+Burger King,USA,multichain_us,Dr. Pepper 16 fl oz,,473.2,190.0,0.0,0.0,0.0,0.0,60.0,52.0,0.0,51.0,0.0
+Burger King,USA,multichain_us,Dr. Pepper 20 fl oz,,591.5,240.0,0.0,0.0,0.0,0.0,75.0,65.0,0.0,64.0,0.0
+Burger King,USA,multichain_us,Dr. Pepper 29 fl oz,,857.6,350.0,0.0,0.0,0.0,0.0,105.0,94.0,0.0,93.0,0.0
+Burger King,USA,multichain_us,Dr. Pepper 38 fl oz,,1123.8,450.0,0.0,0.0,0.0,0.0,140.0,124.0,0.0,121.0,0.0
+Burger King,USA,multichain_us,Barq’s Root Beer 16 fl oz,,473.2,240.0,0.0,0.0,0.0,0.0,100.0,65.0,0.0,65.0,0.0
+Burger King,USA,multichain_us,Barq’s Root Beer 20 fl oz,,591.5,300.0,0.0,0.0,0.0,0.0,120.0,81.0,0.0,81.0,0.0
+Burger King,USA,multichain_us,Barq’s Root Beer 29 fl oz,,857.6,350.0,0.0,0.0,0.0,0.0,180.0,118.0,0.0,118.0,0.0
+Burger King,USA,multichain_us,Barq’s Root Beer 38 fl oz,,1123.8,450.0,0.0,0.0,0.0,0.0,230.0,155.0,0.0,155.0,0.0
+Burger King,USA,multichain_us,Cherry Coke 16 fl oz,,473.2,220.0,0.0,0.0,0.0,0.0,55.0,61.0,0.0,61.0,0.0
+Burger King,USA,multichain_us,Cherry Coke 20 fl oz,,591.5,280.0,0.0,0.0,0.0,0.0,70.0,76.0,0.0,76.0,0.0
+Burger King,USA,multichain_us,Cherry Coke 29 fl oz,,857.6,410.0,0.0,0.0,0.0,0.0,100.0,110.0,0.0,110.0,0.0
+Burger King,USA,multichain_us,Cherry Coke 38 fl oz,,1123.8,450.0,0.0,0.0,0.0,0.0,130.0,145.0,0.0,145.0,0.0
+Burger King,USA,multichain_us,Fanta Orange 16 fl oz,,473.2,230.0,0.0,0.0,0.0,0.0,60.0,62.0,0.0,61.0,0.0
+Burger King,USA,multichain_us,Fanta Orange 20 fl oz,,591.5,280.0,0.0,0.0,0.0,0.0,70.0,78.0,0.0,77.0,0.0
+Burger King,USA,multichain_us,Fanta Orange 29 fl oz,,857.6,410.0,0.0,0.0,0.0,0.0,105.0,113.0,0.0,111.0,0.0
+Burger King,USA,multichain_us,Fanta Orange 38 fl oz,,1123.8,530.0,0.0,0.0,0.0,0.0,135.0,148.0,0.0,146.0,0.0
+Burger King,USA,multichain_us,Hi-C Fruit Punch 16 fl oz,,473.2,220.0,0.0,0.0,0.0,0.0,75.0,62.0,0.0,60.0,0.0
+Burger King,USA,multichain_us,Hi-C Fruit Punch 20 fl oz,,591.5,280.0,0.0,0.0,0.0,0.0,95.0,77.0,0.0,75.0,0.0
+Burger King,USA,multichain_us,Hi-C Fruit Punch 29 fl oz,,857.6,410.0,0.0,0.0,0.0,0.0,135.0,111.0,0.0,109.0,0.0
+Burger King,USA,multichain_us,Hi-C Fruit Punch 38 fl oz,,1123.8,450.0,0.0,0.0,0.0,0.0,180.0,146.0,0.0,143.0,0.0
+Burger King,USA,multichain_us,MINUTE MAID Light Lemonade 16 fl oz,,473.2,10.0,0.0,0.0,0.0,0.0,60.0,3.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,MINUTE MAID Light Lemonade 20 fl oz,,591.5,10.0,0.0,0.0,0.0,0.0,70.0,4.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,MINUTE MAID Light Lemonade 29 fl oz,,857.6,15.0,0.0,0.0,0.0,0.0,105.0,5.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,MINUTE MAID Light Lemonade 38 fl oz,,1123.8,20.0,0.0,0.0,0.0,0.0,135.0,7.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Sweet Tea 20 fl oz,,591.5,120.0,0.0,0.0,0.0,0.0,0.0,35.0,0.0,35.0,0.0
+Burger King,USA,multichain_us,Sweet Tea 29 fl oz,,857.6,160.0,0.0,0.0,0.0,0.0,0.0,49.0,0.0,49.0,0.0
+Burger King,USA,multichain_us,Sweet Tea 40 fl oz,,1182.9,240.0,0.0,0.0,0.0,0.0,0.0,71.0,0.0,71.0,0.0
+Burger King,USA,multichain_us,Unsweetened Tea 20 fl oz,,591.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Unsweetened Tea 29 fl oz,,857.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Unsweetened Tea 40 fl oz,,1182.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,Capri Sun 100% Apple Juice,,,80.0,0.0,0.0,0.0,0.0,25.0,20.0,0.0,20.0,0.0
+Burger King,USA,multichain_us,Minute Maid Orange Juice,,,140.0,0.0,0.0,0.0,0.0,20.0,33.0,0.0,30.0,2.0
+Burger King,USA,multichain_us,Frozen Coke – 16 oz,,,130.0,0.0,0.0,0.0,0.0,50.0,35.0,0.0,35.0,0.0
+Burger King,USA,multichain_us,BK Café Coffee- 12 fl oz,,354.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,BK Café Coffee- 16 fl oz,,473.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,BK Café Coffee- 20 fl oz,,591.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,BK Café Decaf Coffee- 12 fl oz,,354.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,BK Café Decaf Coffee- 16 fl oz,,473.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,BK Café Decaf Coffee- 20 fl oz,,591.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Burger King,USA,multichain_us,BK Café Iced Vanilla Coffee- 12 fl oz,,354.9,150.0,8.0,4.0,0.0,25.0,30.0,21.0,0.0,21.0,1.0
+Burger King,USA,multichain_us,BK Café Iced Vanilla Coffee- 16 fl oz,,473.2,200.0,10.0,5.0,0.0,30.0,40.0,27.0,0.0,27.0,2.0
+Burger King,USA,multichain_us,BK Café Iced Vanilla Coffee- 20 fl oz,,591.5,260.0,13.0,7.0,0.0,40.0,50.0,34.0,0.0,34.0,2.0
+Burger King,USA,multichain_us,BK Café Iced Mocha Coffee- 12 fl oz,,354.9,180.0,8.0,4.0,0.0,25.0,40.0,27.0,1.0,25.0,2.0
+Burger King,USA,multichain_us,BK Café Iced Mocha Coffee- 16 fl oz,,473.2,240.0,10.0,6.0,0.0,30.0,55.0,35.0,1.0,32.0,2.0
+Burger King,USA,multichain_us,BK Café Iced Mocha Coffee- 20 fl oz,,591.5,300.0,13.0,7.0,0.0,40.0,70.0,45.0,2.0,41.0,3.0
+Burger King,USA,multichain_us,BK Café Mocha Frappe- 12 fl oz,,354.9,300.0,8.0,5.0,0.0,30.0,200.0,50.0,1.0,41.0,7.0
+Burger King,USA,multichain_us,BK Café Mocha Frappe- 16 fl oz,,473.2,400.0,10.0,7.0,0.0,40.0,270.0,68.0,1.0,58.0,9.0
+Burger King,USA,multichain_us,BK Café Mocha Frappe- 20 fl oz,,591.5,510.0,13.0,8.0,0.0,50.0,350.0,87.0,1.0,71.0,12.0
+Burger King,USA,multichain_us,BK Café Caramel Frappe- 12 fl oz,,354.9,300.0,8.0,5.0,0.0,35.0,210.0,50.0,0.0,41.0,7.0
+Burger King,USA,multichain_us,BK Café Caramel Frappe- 16 fl oz,,473.2,400.0,10.0,7.0,0.0,40.0,280.0,68.0,0.0,56.0,9.0
+Burger King,USA,multichain_us,BK Café Caramel Frappe- 20 fl oz,,591.5,500.0,12.0,8.0,0.0,50.0,350.0,86.0,0.0,71.0,11.0
+KFC,USA,multichain_us,Limited Time Cinnabon Dessert Biscuits,,,290.0,13.0,7.0,0.0,2.5,580.0,40.0,2.0,17.0,4.0
+KFC,USA,multichain_us,Limited Time ORIGINAL RECIPE CHICKEN Chicken Breast,,,390.0,21.0,4.0,0.0,120.0,1190.0,11.0,2.0,0.0,39.0
+KFC,USA,multichain_us,Limited Time ORIGINAL RECIPE CHICKEN Chicken Limited Time Drumstick,,,130.0,8.0,1.5,0.0,55.0,430.0,4.0,1.0,0.0,12.0
+KFC,USA,multichain_us,Limited Time ORIGINAL RECIPE CHICKEN Chicken Thigh,,,280.0,19.0,4.5,0.0,100.0,910.0,8.0,1.0,0.0,19.0
+KFC,USA,multichain_us,Limited Time ORIGINAL RECIPE CHICKEN Chicken Whole Wing,,,130.0,8.0,2.0,0.0,55.0,380.0,3.0,0.0,0.0,10.0
+KFC,USA,multichain_us,Chicken Breast,,,770.0,60.0,10.0,0.0,105.0,1530.0,21.0,1.0,1.0,35.0
+KFC,USA,multichain_us,Chicken Drumstick,,,250.0,21.0,3.5,0.0,50.0,530.0,6.0,1.0,0.0,11.0
+KFC,USA,multichain_us,Chicken Thigh,,,500.0,40.0,7.0,0.0,100.0,970.0,11.0,1.0,1.0,22.0
+KFC,USA,multichain_us,Chicken Whole Wing,,,290.0,25.0,4.0,0.0,45.0,520.0,6.0,1.0,1.0,10.0
+KFC,USA,multichain_us,Breast,,,260.0,12.0,3.0,0.0,130.0,790.0,1.0,0.0,0.0,38.0
+KFC,USA,multichain_us,Drumstick,,,100.0,6.0,1.5,0.0,55.0,260.0,0.0,0.0,0.0,11.0
+KFC,USA,multichain_us,Thigh,,,180.0,12.0,3.5,0.0,90.0,470.0,0.0,0.0,0.0,17.0
+KFC,USA,multichain_us,Whole Wing,,,90.0,6.0,1.5,0.0,45.0,210.0,1.0,0.0,0.0,9.0
+KFC,USA,multichain_us,EXTRA CRISPY Chicken Breast,,,530.0,35.0,6.0,0.0,105.0,1150.0,18.0,0.0,0.0,35.0
+KFC,USA,multichain_us,EXTRA CRISPY Chicken Drumstick,,,170.0,12.0,2.0,0.0,50.0,390.0,5.0,0.0,0.0,10.0
+KFC,USA,multichain_us,EXTRA CRISPY Chicken Thigh,,,330.0,23.0,4.5,0.0,100.0,700.0,9.0,0.0,0.0,22.0
+KFC,USA,multichain_us,EXTRA CRISPY Chicken Whole Wing,,,170.0,13.0,2.0,0.0,45.0,340.0,5.0,0.0,0.0,10.0
+KFC,USA,multichain_us,KENTUCKY GRILLED CHICKEN Breast,,,210.0,7.0,2.0,0.0,130.0,710.0,0.0,0.0,0.0,38.0
+KFC,USA,multichain_us,KENTUCKY GRILLED CHICKEN Drumstick,,,80.0,4.0,1.0,0.0,55.0,220.0,0.0,0.0,0.0,11.0
+KFC,USA,multichain_us,KENTUCKY GRILLED CHICKEN Thigh,,,150.0,9.0,3.0,0.0,90.0,420.0,0.0,0.0,0.0,17.0
+KFC,USA,multichain_us,KENTUCKY GRILLED CHICKEN Whole Wing,,,70.0,3.0,1.0,0.0,45.0,180.0,0.0,0.0,0.0,9.0
+KFC,USA,multichain_us,SPICY CRISPY CHICKEN Breast,,,350.0,20.0,3.5,0.0,100.0,1100.0,11.0,1.0,0.0,30.0
+KFC,USA,multichain_us,SPICY CRISPY CHICKEN Drumstick,,,130.0,8.0,1.5,0.0,40.0,420.0,5.0,1.0,0.0,9.0
+KFC,USA,multichain_us,SPICY CRISPY CHICKEN Thigh,,,270.0,20.0,3.5,0.0,65.0,720.0,10.0,1.0,0.0,13.0
+KFC,USA,multichain_us,SPICY CRISPY CHICKEN Whole Wing,,,120.0,8.0,1.5,0.0,35.0,350.0,5.0,0.0,0.0,7.0
+KFC,USA,multichain_us,EXTRA CRISPY Tender (each),,,260.0,14.0,2.0,0.0,50.0,610.0,15.0,0.5,0.0,19.0
+KFC,USA,multichain_us,KENTUCKY FRIED WINGS Buffalo,,,100.0,7.0,1.5,0.0,20.0,310.0,3.0,0.0,0.0,5.0
+KFC,USA,multichain_us,KENTUCKY FRIED WINGS Honey BBQ,,,100.0,6.0,1.0,0.0,20.0,210.0,8.0,0.0,4.0,5.0
+KFC,USA,multichain_us,KENTUCKY FRIED WINGS Nashville Hot,,,130.0,11.0,2.0,0.0,20.0,230.0,4.0,0.0,0.0,5.0
+KFC,USA,multichain_us,KENTUCKY FRIED WINGS Unsauced,,,80.0,6.0,1.0,0.0,20.0,150.0,3.0,0.0,0.0,5.0
+KFC,USA,multichain_us,POPCORN NUGGETS Kids,,,290.0,19.0,2.5,0.0,30.0,870.0,19.0,1.0,0.0,13.0
+KFC,USA,multichain_us,POPCORN NUGGETS Large,,,620.0,39.0,5.0,0.0,65.0,1820.0,39.0,2.0,0.0,27.0
+KFC,USA,multichain_us,BBQ Baked Beans,,,190.0,1.0,0.0,0.0,0.0,650.0,34.0,7.0,15.0,11.0
+KFC,USA,multichain_us,Biscuit,,,180.0,8.0,4.5,0.0,0.0,520.0,22.0,1.0,1.0,4.0
+KFC,USA,multichain_us,Coleslaw,,,170.0,12.0,2.0,0.0,2.5,180.0,14.0,4.0,10.0,1.0
+KFC,USA,multichain_us,Corn on the Cob,,,70.0,0.5,0.0,0.0,0.0,0.0,17.0,2.0,3.0,2.0
+KFC,USA,multichain_us,Green Beans,,,25.0,0.0,0.0,0.0,0.0,300.0,5.0,3.0,1.0,1.0
+KFC,USA,multichain_us,KFC Cornbread Muffin,,,210.0,9.0,1.5,0.0,35.0,240.0,28.0,0.5,11.0,3.0
+KFC,USA,multichain_us,Macaroni & Cheese,,,140.0,6.0,1.5,0.0,2.5,590.0,17.0,1.0,2.0,5.0
+KFC,USA,multichain_us,Macaroni Salad,,,140.0,8.0,1.0,0.0,15.0,290.0,14.0,0.0,9.0,1.0
+KFC,USA,multichain_us,Mashed Potatoes,,,110.0,3.5,0.5,0.0,0.0,330.0,17.0,1.0,0.0,2.0
+KFC,USA,multichain_us,Mashed Potatoes With Gravy,,,130.0,4.5,1.0,0.0,0.0,520.0,20.0,1.0,0.0,3.0
+KFC,USA,multichain_us,Potato Salad,,,340.0,28.0,4.5,0.0,25.0,290.0,19.0,2.0,3.0,2.0
+KFC,USA,multichain_us,Secret Recipe Fries,,,320.0,15.0,2.0,0.0,0.0,1100.0,41.0,3.0,0.0,5.0
+KFC,USA,multichain_us,Sweet Kernel Corn,,,70.0,0.5,0.0,0.0,0.0,0.0,16.0,2.0,2.0,2.0
+KFC,USA,multichain_us,BBQ Baked Beans (Family),,,830.0,5.0,1.0,0.0,0.0,2810.0,148.0,31.0,63.0,47.0
+KFC,USA,multichain_us,Coleslaw (Family),,,640.0,46.0,7.0,0.0,15.0,670.0,54.0,14.0,37.0,4.0
+KFC,USA,multichain_us,Corn on the Cob (Family),,,280.0,2.0,0.0,0.0,0.0,15.0,67.0,8.0,11.0,9.0
+KFC,USA,multichain_us,Green Beans (Family),,,80.0,0.0,0.0,0.0,0.0,930.0,15.0,9.0,3.0,4.0
+KFC,USA,multichain_us,Macaroni & Cheese (Family),,,540.0,23.0,6.0,0.0,10.0,2220.0,66.0,5.0,8.0,18.0
+KFC,USA,multichain_us,Macaroni Salad (Family),,,480.0,28.0,3.5,0.0,55.0,990.0,50.0,0.0,30.0,3.0
+KFC,USA,multichain_us,Mashed Potatoes (Family),,,460.0,15.0,3.0,0.0,0.0,1410.0,72.0,6.0,0.0,9.0
+KFC,USA,multichain_us,Mashed Potatoes With Gravy (Family),,,590.0,21.0,5.0,0.0,0.0,2590.0,88.0,6.0,1.0,12.0
+KFC,USA,multichain_us,Potato Salad (Family),,,1200.0,98.0,16.0,0.0,80.0,1010.0,65.0,8.0,12.0,8.0
+KFC,USA,multichain_us,Secret Recipe Fries (Family),,,840.0,40.0,5.0,0.0,0.0,2890.0,108.0,9.0,0.0,13.0
+KFC,USA,multichain_us,Sweet Kernel Corn (Family),,,280.0,2.5,0.0,0.0,0.0,10.0,67.0,7.0,8.0,10.0
+KFC,USA,multichain_us,Chicken Littles,,,300.0,15.0,2.5,0.0,30.0,620.0,27.0,1.0,3.0,14.0
+KFC,USA,multichain_us,Chicken Littles – Buffalo,,,310.0,17.0,2.5,0.0,30.0,790.0,27.0,1.0,3.0,14.0
+KFC,USA,multichain_us,Chicken Littles – Honey BBQ,,,320.0,15.0,2.5,0.0,30.0,680.0,31.0,1.0,7.0,14.0
+KFC,USA,multichain_us,Chicken Littles – Nashville Hot,,,340.0,19.0,3.0,0.0,30.0,680.0,27.0,1.0,3.0,14.0
+KFC,USA,multichain_us,Classic Chicken Sandwich,,,650.0,35.0,4.5,0.0,90.0,1260.0,49.0,1.0,6.0,34.0
+KFC,USA,multichain_us,Crispy Colonel’s Sandwich,,,470.0,24.0,3.5,0.0,60.0,1170.0,39.0,0.5,4.0,24.0
+KFC,USA,multichain_us,Crispy Colonel’s Sandwich – Buffalo,,,500.0,27.0,4.0,0.0,60.0,1500.0,39.0,0.5,4.0,24.0
+KFC,USA,multichain_us,Crispy Colonel’s Sandwich – Honey BBQ,,,510.0,25.0,3.5,0.0,60.0,1290.0,48.0,0.5,12.0,24.0
+KFC,USA,multichain_us,Crispy Colonel’s Sandwich – Nashville Hot,,,540.0,32.0,4.5,0.0,60.0,1290.0,40.0,0.5,5.0,24.0
+KFC,USA,multichain_us,Crispy Twister,,,630.0,34.0,7.0,0.0,70.0,1260.0,53.0,4.0,3.0,28.0
+KFC,USA,multichain_us,Honey BBQ Sandwich,,,350.0,3.5,0.5,0.0,55.0,1350.0,55.0,2.0,22.0,24.0
+KFC,USA,multichain_us,Spicy Chicken Sandwich,,,620.0,33.0,4.0,0.0,85.0,2140.0,49.0,1.0,6.0,34.0
+KFC,USA,multichain_us,Chicken Pot Pie,,,720.0,41.0,25.0,0.0,80.0,1750.0,60.0,7.0,5.0,26.0
+KFC,USA,multichain_us,KFC Famous Bowl,,,740.0,35.0,6.0,0.0,45.0,2350.0,81.0,6.0,2.0,26.0
+KFC,USA,multichain_us,KFC Famous Bowl – Snack Size,,,270.0,14.0,3.5,0.0,20.0,850.0,27.0,2.0,1.0,11.0
+KFC,USA,multichain_us,Caesar Side Salad,,,40.0,2.0,1.0,0.0,5.0,90.0,2.0,1.0,1.0,3.0
+KFC,USA,multichain_us,House Side Salad,,,15.0,0.0,0.0,0.0,0.0,10.0,3.0,2.0,2.0,1.0
+KFC,USA,multichain_us,Heinz Buttermilk Dressing,,,160.0,17.0,2.0,0.0,10.0,220.0,1.0,0.0,1.0,0.0
+KFC,USA,multichain_us,Hidden Valley The Original Ranch Fat Free Dressing,,,35.0,0.0,0.0,0.0,0.0,410.0,8.0,0.0,2.0,1.0
+KFC,USA,multichain_us,KFC Creamy Parmesan Caesar Dressing,,,260.0,26.0,5.0,0.0,15.0,540.0,4.0,0.0,2.0,2.0
+KFC,USA,multichain_us,Marzetti Light Italian Dressing,,,15.0,0.5,0.0,0.0,0.0,510.0,2.0,0.0,1.0,0.0
+KFC,USA,multichain_us,Parmesan Garlic Croutons,,,60.0,3.0,0.0,0.0,0.0,135.0,8.0,0.5,0.0,2.0
+KFC,USA,multichain_us,Apple Turnover,,,230.0,10.0,2.5,0.0,0.0,140.0,32.0,0.5,12.0,2.0
+KFC,USA,multichain_us,Café Valley Chocolate Chip Cake (1 Slice),,,300.0,15.0,3.0,0.0,50.0,260.0,39.0,1.0,27.0,4.0
+KFC,USA,multichain_us,Café Valley Lemon Cake (1 Slice),,,220.0,10.0,2.0,0.0,30.0,170.0,30.0,0.0,20.0,2.0
+KFC,USA,multichain_us,Café Valley Mini Chocolate Chip Cake,,,300.0,12.0,2.5,0.0,40.0,190.0,49.0,1.0,35.0,3.0
+KFC,USA,multichain_us,Café Valley Mini Lemon Cake,,,300.0,13.0,2.5,0.0,50.0,230.0,43.0,0.0,31.0,3.0
+KFC,USA,multichain_us,Chocolate Chip Cookie,,,120.0,6.0,3.0,0.0,2.5,70.0,18.0,1.0,12.0,1.0
+KFC,USA,multichain_us,Oreo Cookies and Crème Pie,,,270.0,13.0,8.0,0.0,2.5,210.0,35.0,1.0,24.0,3.0
+KFC,USA,multichain_us,Reese’s Peanut Butter Pie,,,300.0,17.0,9.0,0.0,2.5,270.0,33.0,1.0,22.0,5.0
+KFC,USA,multichain_us,BBQ – Dipping Sauce Cup,,,45.0,0.0,0.0,0.0,0.0,150.0,11.0,0.0,11.0,0.0
+KFC,USA,multichain_us,Colonel’s Buttery Spread,,,35.0,4.0,1.5,0.0,0.0,35.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Grape Jelly Packet,,,35.0,0.0,0.0,0.0,0.0,10.0,9.0,0.0,7.0,0.0
+KFC,USA,multichain_us,Honey Mustard – Dipping Sauce Cup,,,110.0,9.0,1.5,0.0,2.5,120.0,6.0,0.0,6.0,0.0
+KFC,USA,multichain_us,Honey Sauce Packet,,,30.0,0.0,0.0,0.0,0.0,0.0,8.0,0.0,5.0,0.0
+KFC,USA,multichain_us,Ketchup,,,30.0,0.0,0.0,0.0,0.0,250.0,8.0,0.0,6.0,0.0
+KFC,USA,multichain_us,KFC Sauce – Dipping Sauce Cup,,,90.0,8.0,1.5,0.0,10.0,170.0,5.0,0.0,5.0,0.0
+KFC,USA,multichain_us,Lemon Juice Packet,,,5.0,0.0,0.0,0.0,0.0,20.0,1.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Ranch – Dipping Sauce Cup,,,130.0,14.0,2.5,0.0,10.0,240.0,2.0,0.0,1.0,0.0
+KFC,USA,multichain_us,Strawberry Jam Packet,,,35.0,0.0,0.0,0.0,0.0,0.0,9.0,0.0,6.0,0.0
+KFC,USA,multichain_us,Capri Sun 100% Juice Fruit Punch,,,80.0,0.0,0.0,0.0,0.0,25.0,21.0,0.0,20.0,0.0
+KFC,USA,multichain_us,Chocolate Milk 1%,,,150.0,2.5,1.5,0.0,10.0,170.0,26.0,0.0,23.0,7.0
+KFC,USA,multichain_us,Milk 1%,,,90.0,2.0,1.5,0.0,10.0,105.0,10.0,0.0,10.0,7.0
+KFC,USA,multichain_us,Musselman’s Applesauce,,,45.0,0.0,0.0,0.0,0.0,0.0,12.0,1.0,8.0,0.0
+KFC,USA,multichain_us,7UP (12 fl oz),,354.9,140.0,0.0,0.0,0.0,0.0,50.0,35.0,0.0,35.0,0.0
+KFC,USA,multichain_us,7UP (16 fl oz),,473.2,190.0,0.0,0.0,0.0,0.0,70.0,46.0,0.0,46.0,0.0
+KFC,USA,multichain_us,7UP (20 fl oz),,591.5,240.0,0.0,0.0,0.0,0.0,85.0,58.0,0.0,58.0,0.0
+KFC,USA,multichain_us,7UP (30 fl oz),,887.2,350.0,0.0,0.0,0.0,0.0,125.0,87.0,0.0,87.0,0.0
+KFC,USA,multichain_us,Classic Lemonade (1/2 Gallon),,,880.0,0.0,0.0,0.0,0.0,780.0,234.0,0.0,228.0,0.0
+KFC,USA,multichain_us,Classic Lemonade (20 fl oz),,591.5,140.0,0.0,0.0,0.0,0.0,130.0,39.0,0.0,38.0,0.0
+KFC,USA,multichain_us,Code Red Mountain Dew (12 fl oz),,354.9,170.0,0.0,0.0,0.0,0.0,50.0,46.0,0.0,46.0,0.0
+KFC,USA,multichain_us,Code Red Mountain Dew (16 fl oz),,473.2,230.0,0.0,0.0,0.0,0.0,65.0,62.0,0.0,62.0,0.0
+KFC,USA,multichain_us,Code Red Mountain Dew (20 fl oz),,591.5,290.0,0.0,0.0,0.0,0.0,85.0,77.0,0.0,77.0,0.0
+KFC,USA,multichain_us,Code Red Mountain Dew (30 fl oz),,887.2,430.0,0.0,0.0,0.0,0.0,125.0,116.0,0.0,115.0,0.0
+KFC,USA,multichain_us,Diet Dr Pepper (12 fl oz),,354.9,0.0,0.0,0.0,0.0,0.0,70.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Dr Pepper (16 fl oz),,473.2,0.0,0.0,0.0,0.0,0.0,95.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Dr Pepper (20 fl oz),,591.5,0.0,0.0,0.0,0.0,0.0,120.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Dr Pepper (30 fl oz),,887.2,0.0,0.0,0.0,0.0,0.0,180.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Mist Twst (12 fl oz),,354.9,0.0,0.0,0.0,0.0,0.0,35.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Mist Twst (16 fl oz),,473.2,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Mist Twst (20 fl oz),,591.5,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Mist Twst (30 fl oz),,887.2,5.0,0.0,0.0,0.0,0.0,95.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Mountain Dew (12 fl oz),,354.9,0.0,0.0,0.0,0.0,0.0,55.0,1.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Mountain Dew (16 fl oz),,473.2,5.0,0.0,0.0,0.0,0.0,75.0,1.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Mountain Dew (20 fl oz),,591.5,10.0,0.0,0.0,0.0,0.0,90.0,1.0,0.0,1.0,0.0
+KFC,USA,multichain_us,Diet Mountain Dew (30 fl oz),,887.2,10.0,0.0,0.0,0.0,0.0,140.0,1.0,0.0,1.0,0.0
+KFC,USA,multichain_us,Diet Pepsi (12 fl oz),,354.9,0.0,0.0,0.0,0.0,0.0,55.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Pepsi (16 fl oz),,473.2,0.0,0.0,0.0,0.0,0.0,75.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Pepsi (20 fl oz),,591.5,0.0,0.0,0.0,0.0,0.0,95.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Pepsi (30 fl oz),,887.2,0.0,0.0,0.0,0.0,0.0,140.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Pepsi Wild Cherry Pepsi (12 fl oz),,354.9,0.0,0.0,0.0,0.0,0.0,35.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Pepsi Wild Cherry Pepsi (16 fl oz),,473.2,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Pepsi Wild Cherry Pepsi (20 fl oz),,591.5,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Diet Pepsi Wild Cherry Pepsi (30 fl oz),,887.2,0.0,0.0,0.0,0.0,0.0,95.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Dr Pepper (12 fl oz),,354.9,140.0,0.0,0.0,0.0,0.0,45.0,39.0,0.0,38.0,0.0
+KFC,USA,multichain_us,Dr Pepper (16 fl oz),,473.2,190.0,0.0,0.0,0.0,0.0,60.0,52.0,0.0,51.0,0.0
+KFC,USA,multichain_us,Dr Pepper (20 fl oz),,591.5,240.0,0.0,0.0,0.0,0.0,75.0,65.0,0.0,64.0,0.0
+KFC,USA,multichain_us,Dr Pepper (30 fl oz),,887.2,360.0,0.0,0.0,0.0,0.0,110.0,98.0,0.0,96.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Lemon Tea (12 fl oz),,354.9,80.0,0.0,0.0,0.0,0.0,40.0,22.0,0.0,22.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Lemon Tea (16 fl oz),,473.2,110.0,0.0,0.0,0.0,0.0,55.0,29.0,0.0,29.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Lemon Tea (20 fl oz),,591.5,140.0,0.0,0.0,0.0,0.0,70.0,36.0,0.0,36.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Lemon Tea (30 fl oz),,887.2,210.0,0.0,0.0,0.0,0.0,105.0,55.0,0.0,54.0,0.0
+KFC,USA,multichain_us,Lipton Brisk No Calorie Peach Iced Green Tea (12 fl oz),,354.9,0.0,0.0,0.0,0.0,0.0,105.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Lipton Brisk No Calorie Peach Iced Green Tea (16 fl oz),,473.2,0.0,0.0,0.0,0.0,0.0,140.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Lipton Brisk No Calorie Peach Iced Green Tea (20 fl oz),,591.5,5.0,0.0,0.0,0.0,0.0,180.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Lipton Brisk No Calorie Peach Iced Green Tea (30 fl oz),,887.2,10.0,0.0,0.0,0.0,0.0,270.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Raspberry Tea (12 fl oz),,354.9,80.0,0.0,0.0,0.0,0.0,45.0,20.0,0.0,20.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Raspberry Tea (16 fl oz),,473.2,100.0,0.0,0.0,0.0,0.0,55.0,26.0,0.0,26.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Raspberry Tea (20 fl oz),,591.5,130.0,0.0,0.0,0.0,0.0,70.0,33.0,0.0,33.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Raspberry Tea (30 fl oz),,887.2,190.0,0.0,0.0,0.0,0.0,110.0,49.0,0.0,49.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Sweet Iced Tea (12 fl oz),,354.9,80.0,0.0,0.0,0.0,0.0,45.0,22.0,0.0,21.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Sweet Iced Tea (16 fl oz),,473.2,110.0,0.0,0.0,0.0,0.0,65.0,29.0,0.0,29.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Sweet Iced Tea (20 fl oz),,591.5,130.0,0.0,0.0,0.0,0.0,80.0,36.0,0.0,36.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Sweet Iced Tea (30 fl oz),,887.2,200.0,0.0,0.0,0.0,0.0,120.0,54.0,0.0,54.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Unsweetened No Lemon Iced Tea (12 fl oz),,354.9,0.0,0.0,0.0,0.0,0.0,45.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Unsweetened No Lemon Iced Tea (16 fl oz),,473.2,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Unsweetened No Lemon Iced Tea (20 fl oz),,591.5,0.0,0.0,0.0,0.0,0.0,75.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Lipton Brisk Unsweetened No Lemon Iced Tea (30 fl oz),,887.2,0.0,0.0,0.0,0.0,0.0,115.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Manzanita Sol (12 fl oz),,354.9,160.0,0.0,0.0,0.0,0.0,35.0,42.0,0.0,42.0,0.0
+KFC,USA,multichain_us,Manzanita Sol (16 fl oz),,473.2,210.0,0.0,0.0,0.0,0.0,45.0,57.0,0.0,57.0,0.0
+KFC,USA,multichain_us,Manzanita Sol (20 fl oz),,591.5,260.0,0.0,0.0,0.0,0.0,55.0,71.0,0.0,71.0,0.0
+KFC,USA,multichain_us,Manzanita Sol (30 fl oz),,887.2,400.0,0.0,0.0,0.0,0.0,80.0,106.0,0.0,106.0,0.0
+KFC,USA,multichain_us,Miranda Strawberry (12 fl oz),,354.9,160.0,0.0,0.0,0.0,0.0,70.0,44.0,0.0,44.0,0.0
+KFC,USA,multichain_us,Miranda Strawberry (16 fl oz),,473.2,220.0,0.0,0.0,0.0,0.0,95.0,58.0,0.0,58.0,0.0
+KFC,USA,multichain_us,Miranda Strawberry (20 fl oz),,591.5,270.0,0.0,0.0,0.0,0.0,120.0,73.0,0.0,73.0,0.0
+KFC,USA,multichain_us,Miranda Strawberry (30 fl oz),,887.2,410.0,0.0,0.0,0.0,0.0,180.0,109.0,0.0,109.0,0.0
+KFC,USA,multichain_us,Mist Twst (12 fl oz),,354.9,150.0,0.0,0.0,0.0,0.0,35.0,41.0,0.0,41.0,0.0
+KFC,USA,multichain_us,Mist Twst (16 fl oz),,473.2,200.0,0.0,0.0,0.0,0.0,45.0,54.0,0.0,54.0,0.0
+KFC,USA,multichain_us,Mist Twst (20 fl oz),,591.5,260.0,0.0,0.0,0.0,0.0,55.0,68.0,0.0,68.0,0.0
+KFC,USA,multichain_us,Mist Twst (30 fl oz),,887.2,380.0,0.0,0.0,0.0,0.0,80.0,101.0,0.0,101.0,0.0
+KFC,USA,multichain_us,MNT DEW Sweet Lightning (20 fl oz),,591.5,120.0,0.0,0.0,0.0,0.0,190.0,32.0,0.0,25.0,0.0
+KFC,USA,multichain_us,Mountain Dew (12 fl oz),,354.9,160.0,0.0,0.0,0.0,0.0,50.0,44.0,0.0,44.0,0.0
+KFC,USA,multichain_us,Mountain Dew (16 fl oz),,473.2,220.0,0.0,0.0,0.0,0.0,70.0,59.0,0.0,58.0,0.0
+KFC,USA,multichain_us,Mountain Dew (20 fl oz),,591.5,270.0,0.0,0.0,0.0,0.0,85.0,73.0,0.0,73.0,0.0
+KFC,USA,multichain_us,Mountain Dew (30 fl oz),,887.2,410.0,0.0,0.0,0.0,0.0,125.0,110.0,0.0,109.0,0.0
+KFC,USA,multichain_us,Mug Root Beer (12 fl oz),,354.9,140.0,0.0,0.0,0.0,0.0,45.0,39.0,0.0,39.0,0.0
+KFC,USA,multichain_us,Mug Root Beer (16 fl oz),,473.2,190.0,0.0,0.0,0.0,0.0,60.0,52.0,0.0,52.0,0.0
+KFC,USA,multichain_us,Mug Root Beer (20 fl oz),,591.5,240.0,0.0,0.0,0.0,0.0,75.0,65.0,0.0,65.0,0.0
+KFC,USA,multichain_us,Mug Root Beer (30 fl oz),,887.2,360.0,0.0,0.0,0.0,0.0,110.0,98.0,0.0,98.0,0.0
+KFC,USA,multichain_us,Pepsi Zero Sugar (12 fl oz),,354.9,0.0,0.0,0.0,0.0,0.0,35.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Pepsi Zero Sugar (16 fl oz),,473.2,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Pepsi Zero Sugar (20 fl oz),,591.5,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Pepsi Zero Sugar (30 fl oz),,887.2,0.0,0.0,0.0,0.0,0.0,95.0,1.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Pepsi (12 fl oz),,354.9,150.0,0.0,0.0,0.0,0.0,30.0,41.0,0.0,41.0,0.0
+KFC,USA,multichain_us,Pepsi (16 fl oz),,473.2,200.0,0.0,0.0,0.0,0.0,45.0,55.0,0.0,55.0,0.0
+KFC,USA,multichain_us,Pepsi (20 fl oz),,591.5,250.0,0.0,0.0,0.0,0.0,55.0,69.0,0.0,69.0,0.0
+KFC,USA,multichain_us,Pepsi (30 fl oz),,887.2,380.0,0.0,0.0,0.0,0.0,80.0,104.0,0.0,103.0,0.0
+KFC,USA,multichain_us,Sobe Lifewater Yumberry Pomegranate (12 fl oz),,354.9,0.0,0.0,0.0,0.0,0.0,45.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Sobe Lifewater Yumberry Pomegranate (16 fl oz),,473.2,0.0,0.0,0.0,0.0,0.0,65.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Sobe Lifewater Yumberry Pomegranate (20 fl oz),,591.5,0.0,0.0,0.0,0.0,0.0,80.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Sobe Lifewater Yumberry Pomegranate (30 fl oz),,887.2,5.0,0.0,0.0,0.0,0.0,120.0,1.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Strawberry Lemonade (1/2 Gallon),,,950.0,0.0,0.0,0.0,0.0,790.0,270.0,0.0,264.0,0.0
+KFC,USA,multichain_us,Strawberry Lemonade (20 fl oz),,591.5,170.0,0.0,0.0,0.0,0.0,130.0,45.0,0.0,44.0,0.0
+KFC,USA,multichain_us,Tropicana Fruit Punch (12 fl oz),,354.9,170.0,0.0,0.0,0.0,0.0,35.0,45.0,0.0,45.0,0.0
+KFC,USA,multichain_us,Tropicana Fruit Punch (16 fl oz),,473.2,230.0,0.0,0.0,0.0,0.0,45.0,60.0,0.0,60.0,0.0
+KFC,USA,multichain_us,Tropicana Fruit Punch (20 fl oz),,591.5,280.0,0.0,0.0,0.0,0.0,60.0,75.0,0.0,75.0,0.0
+KFC,USA,multichain_us,Tropicana Fruit Punch (30 fl oz),,887.2,420.0,0.0,0.0,0.0,0.0,90.0,113.0,0.0,112.0,0.0
+KFC,USA,multichain_us,Tropicana Light Lemonade (12 fl oz),,354.9,5.0,0.0,0.0,0.0,0.0,140.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Tropicana Light Lemonade (16 fl oz),,473.2,10.0,0.0,0.0,0.0,0.0,190.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Tropicana Light Lemonade (20 fl oz),,591.5,10.0,0.0,0.0,0.0,0.0,240.0,0.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Tropicana Light Lemonade (30 fl oz),,887.2,15.0,0.0,0.0,0.0,0.0,350.0,1.0,0.0,0.0,0.0
+KFC,USA,multichain_us,Tropicana Pink Lemonade (12 fl oz),,354.9,150.0,0.0,0.0,0.0,0.0,160.0,40.0,0.0,40.0,0.0
+KFC,USA,multichain_us,Tropicana Pink Lemonade (16 fl oz),,473.2,210.0,0.0,0.0,0.0,0.0,210.0,53.0,0.0,53.0,0.0
+KFC,USA,multichain_us,Tropicana Pink Lemonade (20 fl oz),,591.5,260.0,0.0,0.0,0.0,0.0,260.0,67.0,0.0,67.0,0.0
+KFC,USA,multichain_us,Tropicana Pink Lemonade (30 fl oz),,887.2,390.0,0.0,0.0,0.0,0.0,390.0,100.0,0.0,100.0,0.0
+KFC,USA,multichain_us,Tropicana Twister Orange (12 fl oz),,354.9,170.0,0.0,0.0,0.0,0.0,35.0,46.0,0.0,46.0,0.0
+KFC,USA,multichain_us,Tropicana Twister Orange (16 fl oz),,473.2,230.0,0.0,0.0,0.0,0.0,50.0,61.0,0.0,61.0,0.0
+KFC,USA,multichain_us,Tropicana Twister Orange (20 fl oz),,591.5,290.0,0.0,0.0,0.0,0.0,60.0,76.0,0.0,76.0,0.0
+KFC,USA,multichain_us,Tropicana Twister Orange (30 fl oz),,887.2,430.0,0.0,0.0,0.0,0.0,90.0,115.0,0.0,114.0,0.0
+KFC,USA,multichain_us,Wild Cherry Pepsi (12 fl oz),,354.9,160.0,0.0,0.0,0.0,0.0,30.0,42.0,0.0,42.0,0.0
+KFC,USA,multichain_us,Wild Cherry Pepsi (16 fl oz),,473.2,210.0,0.0,0.0,0.0,0.0,40.0,56.0,0.0,56.0,0.0
+KFC,USA,multichain_us,Wild Cherry Pepsi (20 fl oz),,591.5,260.0,0.0,0.0,0.0,0.0,50.0,70.0,0.0,70.0,0.0
+KFC,USA,multichain_us,Wild Cherry Pepsi (30 fl oz),,887.2,390.0,0.0,0.0,0.0,0.0,80.0,105.0,0.0,105.0,0.0
+KFC,USA,multichain_us,Country Fried Steak without Peppered White Gravy,,,360.0,24.0,7.0,1.0,35.0,750.0,22.0,2.0,0.0,13.0
+KFC,USA,multichain_us,Country Fried Steak with Peppered White Gravy,,,390.0,26.0,7.0,1.0,35.0,910.0,26.0,2.0,0.0,13.0
+KFC,USA,multichain_us,KFC Gizzards,,,300.0,16.0,2.0,0.0,210.0,770.0,18.0,0.5,0.0,20.0
+KFC,USA,multichain_us,KFC Livers,,,230.0,13.0,2.5,0.0,285.0,750.0,12.0,0.0,0.0,17.0
+Taco Bell,USA,multichain_us,Bacon Club Chalupa,,,440.0,27.0,5.0,0.0,50.0,840.0,31.0,2.0,3.0,20.0
+Taco Bell,USA,multichain_us,Blue Raspberry Freeze (16 oz),,,120.0,0.0,0.0,0.0,0.0,35.0,30.0,0.0,30.0,0.0
+Taco Bell,USA,multichain_us,Blue Raspberry Freeze (20 oz),,,150.0,0.0,0.0,0.0,0.0,40.0,38.0,0.0,38.0,0.0
+Taco Bell,USA,multichain_us,Loaded Nacho Taco,,,250.0,12.0,4.5,0.0,25.0,610.0,24.0,3.0,2.0,10.0
+Taco Bell,USA,multichain_us,Midnight Berry Freeze (16 oz),,,140.0,0.0,0.0,0.0,0.0,35.0,35.0,0.0,34.0,0.0
+Taco Bell,USA,multichain_us,Midnight Berry Freeze (20 oz),,,170.0,0.0,0.0,0.0,0.0,40.0,43.0,0.0,42.0,0.0
+Taco Bell,USA,multichain_us,Nacho Fries,,,320.0,18.0,1.5,0.0,2.5,630.0,35.0,4.0,2.0,4.0
+Taco Bell,USA,multichain_us,Nacho Fries BellGrande,,,710.0,40.0,6.0,0.0,30.0,1440.0,73.0,10.0,4.0,13.0
+Taco Bell,USA,multichain_us,Black Bean Chalupa – Online Exclusive,,,330.0,15.0,3.0,0.0,10.0,430.0,39.0,5.0,3.0,10.0
+Taco Bell,USA,multichain_us,Black Bean Quesarito – Online Exclusive,,,630.0,29.0,10.0,0.0,35.0,1260.0,73.0,7.0,5.0,19.0
+Taco Bell,USA,multichain_us,Quesarito – Online Exclusive,,,650.0,33.0,12.0,0.5,55.0,1390.0,67.0,6.0,5.0,22.0
+Taco Bell,USA,multichain_us,Chalupa Supreme – Beef,,,350.0,18.0,5.0,0.0,25.0,560.0,33.0,4.0,3.0,13.0
+Taco Bell,USA,multichain_us,Chalupa Supreme – Chicken,,,330.0,15.0,3.5,0.0,35.0,560.0,31.0,2.0,3.0,16.0
+Taco Bell,USA,multichain_us,Chalupa Supreme – Steak,,,330.0,16.0,4.0,0.0,30.0,530.0,32.0,2.0,3.0,15.0
+Taco Bell,USA,multichain_us,Cheesy Gordita Crunch,,,500.0,28.0,10.0,0.5,55.0,850.0,41.0,5.0,4.0,20.0
+Taco Bell,USA,multichain_us,Crunchy Taco,,,170.0,9.0,3.5,0.0,25.0,310.0,13.0,3.0,0.5,8.0
+Taco Bell,USA,multichain_us,Crunchy Taco Supreme,,,190.0,11.0,4.5,0.0,25.0,340.0,15.0,3.0,2.0,8.0
+Taco Bell,USA,multichain_us,Loaded Nacho Taco (New),,,250.0,12.0,4.5,0.0,25.0,610.0,24.0,3.0,2.0,10.0
+Taco Bell,USA,multichain_us,Nacho Cheese Doritos Locos Taco,,,170.0,9.0,3.5,0.0,25.0,360.0,13.0,3.0,0.5,8.0
+Taco Bell,USA,multichain_us,Nacho Cheese Doritos Locos Taco Supreme,,,190.0,11.0,4.5,0.0,30.0,380.0,15.0,3.0,2.0,8.0
+Taco Bell,USA,multichain_us,Soft Taco – Beef,,,180.0,9.0,4.0,0.0,25.0,500.0,17.0,3.0,1.0,9.0
+Taco Bell,USA,multichain_us,Soft Taco – Chicken,,,160.0,5.0,2.5,0.0,30.0,500.0,16.0,1.0,1.0,12.0
+Taco Bell,USA,multichain_us,Bean Burrito (V),,,350.0,9.0,3.5,0.0,5.0,1000.0,54.0,11.0,3.0,13.0
+Taco Bell,USA,multichain_us,Beefy 5-Layer Burrito,,,490.0,18.0,7.0,0.0,30.0,1250.0,63.0,9.0,5.0,18.0
+Taco Bell,USA,multichain_us,Burrito Supreme – Beef,,,390.0,14.0,6.0,0.0,25.0,1110.0,51.0,9.0,4.0,16.0
+Taco Bell,USA,multichain_us,Burrito Supreme – Chicken,,,370.0,11.0,4.5,0.0,35.0,1110.0,49.0,8.0,4.0,19.0
+Taco Bell,USA,multichain_us,Burrito Supreme – Steak,,,370.0,12.0,5.0,0.0,30.0,1090.0,49.0,7.0,4.0,18.0
+Taco Bell,USA,multichain_us,Chili Cheese Burrito (regional),,,370.0,17.0,8.0,0.0,35.0,970.0,40.0,4.0,2.0,16.0
+Taco Bell,USA,multichain_us,Quesarito – Beef,,,650.0,33.0,12.0,0.5,55.0,1390.0,67.0,6.0,5.0,22.0
+Taco Bell,USA,multichain_us,Quesarito – Chicken,,,620.0,29.0,11.0,0.0,65.0,1390.0,66.0,4.0,4.0,25.0
+Taco Bell,USA,multichain_us,Quesarito – Steak,,,630.0,30.0,11.0,0.0,60.0,1370.0,66.0,4.0,4.0,24.0
+Taco Bell,USA,multichain_us,Chips and Nacho Cheese Sauce (V),,,220.0,13.0,1.5,0.0,2.5,250.0,24.0,2.0,2.0,2.0
+Taco Bell,USA,multichain_us,Nacho Fries (V) (New),,,320.0,18.0,1.5,0.0,2.5,630.0,35.0,4.0,2.0,4.0
+Taco Bell,USA,multichain_us,Nacho Fries BellGrande (New),,,710.0,40.0,6.0,0.0,30.0,1440.0,73.0,10.0,4.0,13.0
+Taco Bell,USA,multichain_us,Nachos BellGrande – Beef,,,740.0,38.0,7.0,0.0,25.0,1050.0,82.0,15.0,5.0,16.0
+Taco Bell,USA,multichain_us,Nachos BellGrande – Chicken,,,720.0,35.0,6.0,0.0,35.0,1050.0,81.0,14.0,5.0,20.0
+Taco Bell,USA,multichain_us,Nachos BellGrande – Steak,,,720.0,36.0,6.0,0.0,30.0,1030.0,81.0,14.0,5.0,19.0
+Taco Bell,USA,multichain_us,Beef Quesarito,,,650.0,33.0,12.0,0.5,55.0,1390.0,67.0,6.0,5.0,22.0
+Taco Bell,USA,multichain_us,Black Bean Quesarito (V),,,630.0,29.0,10.0,0.0,35.0,1260.0,73.0,7.0,5.0,19.0
+Taco Bell,USA,multichain_us,Quesadilla – Cheese (V),,,470.0,25.0,12.0,0.5,50.0,990.0,37.0,4.0,2.0,19.0
+Taco Bell,USA,multichain_us,Quesadilla – Chicken,,,510.0,26.0,12.0,0.5,75.0,1250.0,38.0,4.0,2.0,27.0
+Taco Bell,USA,multichain_us,Quesadilla – Steak,,,520.0,27.0,12.0,0.5,70.0,1230.0,38.0,4.0,2.0,27.0
+Taco Bell,USA,multichain_us,Bacon Club Chalupa – Specialties,,,440.0,27.0,5.0,0.0,50.0,840.0,31.0,2.0,3.0,20.0
+Taco Bell,USA,multichain_us,Black Bean Chalupa – Specialties,,,330.0,15.0,3.0,0.0,10.0,430.0,39.0,5.0,3.0,10.0
+Taco Bell,USA,multichain_us,Black Bean Crunchwrap Supreme – Specialties,,,510.0,17.0,4.5,0.0,5.0,1080.0,77.0,8.0,6.0,13.0
+Taco Bell,USA,multichain_us,Black Bean Quesarito – Specialties,,,630.0,29.0,10.0,0.0,35.0,1260.0,73.0,7.0,5.0,19.0
+Taco Bell,USA,multichain_us,Chalupa Supreme – Specialties,,,350.0,18.0,5.0,0.0,25.0,560.0,33.0,4.0,3.0,13.0
+Taco Bell,USA,multichain_us,Cheesy Gordita Crunch – Specialties,,,500.0,28.0,10.0,0.5,55.0,850.0,41.0,5.0,4.0,20.0
+Taco Bell,USA,multichain_us,Cheesy Roll Up – Specialties,,,180.0,9.0,5.0,0.0,20.0,430.0,15.0,2.0,0.5,9.0
+Taco Bell,USA,multichain_us,Crunchwrap Supreme – Specialties,,,530.0,21.0,6.0,0.0,25.0,1200.0,71.0,6.0,6.0,16.0
+Taco Bell,USA,multichain_us,Crunchy Taco – Specialties,,,170.0,9.0,3.5,0.0,25.0,310.0,13.0,3.0,0.5,8.0
+Taco Bell,USA,multichain_us,Nacho Cheese Doritos Locos Taco – Specialties,,,170.0,9.0,3.5,0.0,25.0,360.0,13.0,3.0,0.5,8.0
+Taco Bell,USA,multichain_us,Nachos BellGrande – Specialties,,,740.0,38.0,7.0,0.0,25.0,1050.0,82.0,15.0,5.0,16.0
+Taco Bell,USA,multichain_us,Power Menu Bowl – Specialties,,,470.0,19.0,6.0,0.0,70.0,1200.0,50.0,7.0,2.0,26.0
+Taco Bell,USA,multichain_us,Quesadilla – Specialties,,,510.0,26.0,12.0,0.5,75.0,1250.0,38.0,4.0,2.0,27.0
+Taco Bell,USA,multichain_us,Quesarito – Specialties,,,650.0,33.0,12.0,0.5,55.0,1390.0,67.0,6.0,5.0,22.0
+Taco Bell,USA,multichain_us,Soft Taco – Specialties,,,180.0,9.0,4.0,0.0,25.0,500.0,17.0,3.0,1.0,9.0
+Taco Bell,USA,multichain_us,Soft Taco Supreme – Specialties,,,210.0,10.0,5.0,0.0,25.0,520.0,20.0,3.0,2.0,10.0
+Taco Bell,USA,multichain_us,Veggie Power Menu Bowl – Specialties,,,430.0,17.0,5.0,0.0,20.0,810.0,57.0,10.0,2.0,12.0
+Taco Bell,USA,multichain_us,Black Beans & Rice (V),,,170.0,3.5,0.0,0.0,0.0,320.0,31.0,4.0,0.0,4.0
+Taco Bell,USA,multichain_us,Black Beans (V),,,50.0,1.0,0.0,0.0,0.0,135.0,8.0,3.0,0.0,2.0
+Taco Bell,USA,multichain_us,Cinnabon Delights (2 Pk) (V),,,160.0,9.0,2.0,0.0,5.0,80.0,17.0,0.0,10.0,2.0
+Taco Bell,USA,multichain_us,Cinnabon Delights (12 Pk – Serves 4) (V),,,930.0,53.0,13.0,2.0,40.0,480.0,104.0,3.0,59.0,9.0
+Taco Bell,USA,multichain_us,Cinnamon Twists (V),,,170.0,6.0,0.0,0.0,0.0,210.0,27.0,0.5,13.0,1.0
+Taco Bell,USA,multichain_us,Diablo Sauce Packet (V),,,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0.0,0.0
+Taco Bell,USA,multichain_us,Fire Sauce Packet (V),,,0.0,0.0,0.0,0.0,0.0,55.0,0.0,0.0,0.0,0.0
+Taco Bell,USA,multichain_us,Hot Sauce Packet (V),,,0.0,0.0,0.0,0.0,0.0,45.0,0.0,0.0,0.0,0.0
+Taco Bell,USA,multichain_us,Mild Sauce Packet (V),,,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0.0,0.0
+Taco Bell,USA,multichain_us,Blue Raspberry Freeze (16 oz) (New),,,120.0,0.0,0.0,0.0,0.0,35.0,30.0,0.0,30.0,0.0
+Taco Bell,USA,multichain_us,Blue Raspberry Freeze (20 oz) (New),,,150.0,0.0,0.0,0.0,0.0,40.0,38.0,0.0,38.0,0.0
+Taco Bell,USA,multichain_us,Dragon Fruit Freeze (16 oz),,,190.0,0.0,0.0,0.0,0.0,50.0,49.0,0.0,47.0,0.0
+Taco Bell,USA,multichain_us,Dragon Fruit Freeze (20 oz),,,230.0,0.0,0.0,0.0,0.0,60.0,59.0,0.0,57.0,0.0
+Taco Bell,USA,multichain_us,Lowfat Milk – CA (Regional),,,100.0,2.0,1.5,0.0,10.0,130.0,13.0,0.0,12.0,9.0
+Taco Bell,USA,multichain_us,Lowfat Milk – Federal (Regional),,,80.0,2.0,1.5,0.0,10.0,100.0,10.0,0.0,9.0,7.0
+Taco Bell,USA,multichain_us,Midnight Berry Freeze (16 oz) (New),,,140.0,0.0,0.0,0.0,0.0,35.0,35.0,0.0,34.0,0.0
+Taco Bell,USA,multichain_us,Midnight Berry Freeze (20 oz) (New),,,170.0,0.0,0.0,0.0,0.0,40.0,43.0,0.0,42.0,0.0
+Taco Bell,USA,multichain_us,Mtn Dew Baja Blast Freeze (16 oz),,,150.0,0.0,0.0,0.0,0.0,45.0,41.0,0.0,41.0,0.0
+Taco Bell,USA,multichain_us,Mtn Dew Baja Blast Freeze (20 oz),,,190.0,0.0,0.0,0.0,0.0,55.0,51.0,0.0,51.0,0.0
+Taco Bell,USA,multichain_us,Orange Juice,,,140.0,0.0,0.0,0.0,0.0,20.0,33.0,0.5,28.0,2.0
+Taco Bell,USA,multichain_us,Premium Hot Coffee,,,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0
+Taco Bell,USA,multichain_us,Regular Iced Coffee,,,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0
+Taco Bell,USA,multichain_us,Water,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Taco Bell,USA,multichain_us,Wild Strawberry Freeze (16 oz),,,150.0,0.0,0.0,0.0,0.0,40.0,41.0,0.0,41.0,0.0
+Taco Bell,USA,multichain_us,Wild Strawberry Freeze (20 oz),,,190.0,0.0,0.0,0.0,0.0,55.0,51.0,0.0,51.0,0.0
+Taco Bell,USA,multichain_us,Beef Burrito – Value Menu,,,430.0,19.0,5.0,0.0,20.0,970.0,51.0,4.0,3.0,12.0
+Taco Bell,USA,multichain_us,Cheesy Bean & Rice Burrito – Value Menu,,,420.0,16.0,4.0,0.0,2.5,880.0,56.0,7.0,3.0,10.0
+Taco Bell,USA,multichain_us,Cheesy Roll Up – Value Menu,,,180.0,9.0,5.0,0.0,20.0,430.0,15.0,2.0,0.5,9.0
+Taco Bell,USA,multichain_us,Chicken Chipotle Melt – Value Menu,,,190.0,9.0,3.0,0.0,35.0,530.0,15.0,1.0,0.5,12.0
+Taco Bell,USA,multichain_us,Chips and Nacho Cheese Sauce – Value Menu,,,220.0,13.0,1.5,0.0,2.5,250.0,24.0,2.0,2.0,2.0
+Taco Bell,USA,multichain_us,Cinnamon Twists – Value Menu,,,170.0,6.0,0.0,0.0,0.0,210.0,27.0,0.5,13.0,1.0
+Taco Bell,USA,multichain_us,Loaded Nacho Taco – Value Menu,,,250.0,12.0,4.5,0.0,25.0,610.0,24.0,3.0,2.0,10.0
+Taco Bell,USA,multichain_us,Bean Burrito,,,350.0,9.0,3.5,0.0,5.0,1000.0,54.0,11.0,3.0,13.0
+Taco Bell,USA,multichain_us,Black Bean Chalupa,,,330.0,15.0,3.0,0.0,10.0,430.0,39.0,5.0,3.0,10.0
+Taco Bell,USA,multichain_us,Black Bean Crunchwrap Supreme,,,510.0,17.0,4.5,0.0,5.0,1080.0,77.0,8.0,6.0,13.0
+Taco Bell,USA,multichain_us,Black Bean Quesarito,,,630.0,29.0,10.0,0.0,35.0,1260.0,73.0,7.0,5.0,19.0
+Taco Bell,USA,multichain_us,Black Beans & Rice,,,170.0,3.5,0.0,0.0,0.0,320.0,31.0,4.0,0.0,4.0
+Taco Bell,USA,multichain_us,Cheese Quesadilla,,,470.0,25.0,12.0,0.5,50.0,990.0,37.0,4.0,2.0,19.0
+Taco Bell,USA,multichain_us,Cheesy Bean & Rice Burrito,,,420.0,16.0,4.0,0.0,2.5,880.0,56.0,7.0,3.0,10.0
+Taco Bell,USA,multichain_us,Cheesy Roll Up,,,180.0,9.0,5.0,0.0,20.0,430.0,15.0,2.0,0.5,9.0
+Taco Bell,USA,multichain_us,Chips and Nacho Cheese Sauce,,,220.0,13.0,1.5,0.0,2.5,250.0,24.0,2.0,2.0,2.0
+Taco Bell,USA,multichain_us,Cinnabon Delights (2 Pack),,,160.0,9.0,2.0,0.0,5.0,80.0,17.0,0.0,10.0,2.0
+Taco Bell,USA,multichain_us,Cinnabon Delights (12 Pack – Serves 4),,,930.0,53.0,13.0,2.0,40.0,480.0,104.0,3.0,59.0,9.0
+Taco Bell,USA,multichain_us,Cinnamon Twists,,,170.0,6.0,0.0,0.0,0.0,210.0,27.0,0.5,13.0,1.0
+Taco Bell,USA,multichain_us,Hash Brown,,,160.0,12.0,1.0,0.0,0.0,270.0,13.0,2.0,0.0,1.0
+Taco Bell,USA,multichain_us,Power Menu Bowl – Veggie,,,430.0,17.0,5.0,0.0,20.0,810.0,57.0,10.0,2.0,12.0
+Taco Bell,USA,multichain_us,Power Menu Bowl – Chicken,,,470.0,19.0,6.0,0.0,70.0,1200.0,50.0,7.0,2.0,26.0
+Taco Bell,USA,multichain_us,Power Menu Bowl – Steak,,,480.0,20.0,7.0,0.0,60.0,1150.0,51.0,7.0,2.0,25.0
+Taco Bell,USA,multichain_us,Power Menu Bowl – Veggie (V),,,430.0,17.0,5.0,0.0,20.0,810.0,57.0,10.0,2.0,12.0
+Taco Bell,USA,multichain_us,Breakfast Crunchwrap – Bacon,,,670.0,41.0,12.0,0.0,140.0,1270.0,50.0,4.0,3.0,21.0
+Taco Bell,USA,multichain_us,Breakfast Crunchwrap – Sausage,,,720.0,47.0,15.0,0.0,145.0,1210.0,51.0,4.0,3.0,21.0
+Taco Bell,USA,multichain_us,Breakfast Crunchwrap – Steak,,,660.0,38.0,12.0,0.0,145.0,1300.0,51.0,4.0,3.0,24.0
+Taco Bell,USA,multichain_us,Breakfast Salsa Packet (V),,,0.0,0.0,0.0,0.0,0.0,50.0,0.5,0.0,0.0,0.0
+Taco Bell,USA,multichain_us,Cheesy Toasted Breakfast Burrito – Bacon,,,350.0,16.0,4.5,0.0,115.0,870.0,36.0,2.0,3.0,13.0
+Taco Bell,USA,multichain_us,Cheesy Toasted Breakfast Burrito – Fiesta Potato (V),,,340.0,14.0,3.5,0.0,100.0,750.0,43.0,3.0,3.0,10.0
+Taco Bell,USA,multichain_us,Cheesy Toasted Breakfast Burrito – Sausage,,,340.0,17.0,5.0,0.0,110.0,730.0,36.0,2.0,3.0,11.0
+Taco Bell,USA,multichain_us,Cinnabon Delights (2 Pack) (V),,,160.0,9.0,2.0,0.0,5.0,80.0,17.0,0.0,10.0,2.0
+Taco Bell,USA,multichain_us,Cinnabon Delights (12 Pack – Serves 4) (V),,,930.0,53.0,13.0,2.0,40.0,480.0,104.0,3.0,59.0,9.0
+Taco Bell,USA,multichain_us,Grande Toasted Breakfast Burrito – Bacon,,,560.0,30.0,10.0,0.0,230.0,1290.0,49.0,4.0,3.0,24.0
+Taco Bell,USA,multichain_us,Grande Toasted Breakfast Burrito – Sausage,,,560.0,31.0,10.0,0.0,230.0,1150.0,49.0,4.0,3.0,22.0
+Taco Bell,USA,multichain_us,Grande Toasted Breakfast Burrito – Steak,,,560.0,28.0,9.0,0.0,240.0,1310.0,50.0,4.0,3.0,27.0
+Taco Bell,USA,multichain_us,Hash Brown (V),,,160.0,12.0,1.0,0.0,0.0,270.0,13.0,2.0,0.0,1.0
+Taco Bell,USA,multichain_us,Hash Brown Toasted Breakfast Burrito – Bacon,,,570.0,33.0,10.0,0.0,135.0,1270.0,49.0,4.0,2.0,21.0
+Taco Bell,USA,multichain_us,Hash Brown Toasted Breakfast Burrito – Sausage,,,570.0,34.0,10.0,0.0,130.0,1130.0,49.0,4.0,2.0,18.0
+Taco Bell,USA,multichain_us,Hash Brown Toasted Breakfast Burrito – Steak,,,570.0,30.0,9.0,0.0,140.0,1290.0,50.0,4.0,2.0,24.0
+Taco Bell,USA,multichain_us,7-Up (16 fl oz),,473.2,190.0,,,,70.0,46.0,,,46.0,
+Taco Bell,USA,multichain_us,Brisk Mango Iced Tea (16 fl oz),,473.2,100.0,,,,50.0,26.0,,,26.0,
+Taco Bell,USA,multichain_us,Brisk Unsweetened No Lemon Iced Tea (16 fl oz),,473.2,0.0,,,,60.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Diet Dr Pepper (16 fl oz),,473.2,0.0,,,,95.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Diet Mtn Dew (16 fl oz),,473.2,5.0,,,,75.0,1.0,,,1.0,
+Taco Bell,USA,multichain_us,Diet Pepsi (16 fl oz),,473.2,0.0,,,,75.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Dr Pepper (16 fl oz),,473.2,190.0,,,,60.0,52.0,,,51.0,
+Taco Bell,USA,multichain_us,G2 – Fruit Punch (16 fl oz),,473.2,30.0,,,,140.0,7.0,,,6.0,
+Taco Bell,USA,multichain_us,Mtn Dew (16 fl oz),,473.2,220.0,,,,70.0,59.0,,,58.0,
+Taco Bell,USA,multichain_us,Mtn Dew Baja Blast (16 fl oz),,473.2,220.0,,,,65.0,59.0,,,59.0,
+Taco Bell,USA,multichain_us,Mtn Dew Baja Blast Zero Sugar (16 fl oz),,473.2,5.0,,,,70.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Mtn Dew Kickstart Orange Citrus (16 fl oz),,473.2,70.0,,,,75.0,18.0,,,18.0,
+Taco Bell,USA,multichain_us,Mug Root Beer (16 fl oz),,473.2,190.0,,,,60.0,52.0,,,52.0,
+Taco Bell,USA,multichain_us,Pepsi (16 fl oz),,473.2,200.0,,,,45.0,55.0,,,55.0,
+Taco Bell,USA,multichain_us,Pepsi Wild Cherry (16 fl oz),,473.2,210.0,,,,40.0,56.0,,,56.0,
+Taco Bell,USA,multichain_us,Pepsi Zero Sugar (16 fl oz),,473.2,0.0,,,,85.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Sierra Mist (16 fl oz),,473.2,200.0,,,,45.0,54.0,,,54.0,
+Taco Bell,USA,multichain_us,Tropicana Pink Lemonade (16 fl oz),,473.2,210.0,,,,210.0,53.0,,,53.0,
+Taco Bell,USA,multichain_us,7-Up (20 fl oz),,591.5,240.0,,,,85.0,58.0,,,58.0,
+Taco Bell,USA,multichain_us,Brisk Mango Iced Tea (20 fl oz),,591.5,120.0,,,,60.0,32.0,,,32.0,
+Taco Bell,USA,multichain_us,Brisk Unsweetened No Lemon Iced Tea (20 fl oz),,591.5,0.0,,,,75.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Diet Dr Pepper (20 fl oz),,591.5,0.0,,,,120.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Diet Mtn Dew (20 fl oz),,591.5,10.0,,,,90.0,1.0,,,1.0,
+Taco Bell,USA,multichain_us,Diet Pepsi (20 fl oz),,591.5,0.0,,,,95.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Dr Pepper (20 fl oz),,591.5,240.0,,,,75.0,65.0,,,64.0,
+Taco Bell,USA,multichain_us,G2 – Fruit Punch (20 fl oz),,591.5,35.0,,,,180.0,9.0,,,8.0,
+Taco Bell,USA,multichain_us,Mtn Dew (20 fl oz),,591.5,270.0,,,,85.0,73.0,,,73.0,
+Taco Bell,USA,multichain_us,Mtn Dew Baja Blast (20 fl oz),,591.5,280.0,,,,80.0,74.0,,,73.0,
+Taco Bell,USA,multichain_us,Mtn Dew Baja Blast Zero Sugar (20 fl oz),,591.5,10.0,,,,85.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Mtn Dew Kickstart Orange Citrus (20 fl oz),,591.5,90.0,,,,90.0,23.0,,,22.0,
+Taco Bell,USA,multichain_us,Mug Root Beer (20 fl oz),,591.5,240.0,,,,75.0,65.0,,,65.0,
+Taco Bell,USA,multichain_us,Pepsi (20 fl oz),,591.5,250.0,,,,55.0,69.0,,,69.0,
+Taco Bell,USA,multichain_us,Pepsi Wild Cherry (20 fl oz),,591.5,260.0,,,,50.0,70.0,,,70.0,
+Taco Bell,USA,multichain_us,Pepsi Zero Sugar (20 fl oz),,591.5,0.0,,,,105.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Sierra Mist (20 fl oz),,591.5,260.0,,,,55.0,68.0,,,68.0,
+Taco Bell,USA,multichain_us,Tropicana Pink Lemonade (20 fl oz),,591.5,260.0,,,,260.0,67.0,,,67.0,
+Taco Bell,USA,multichain_us,7-Up (30 fl oz),,887.2,350.0,,,,125.0,87.0,,,87.0,
+Taco Bell,USA,multichain_us,Brisk Mango Iced Tea (30 fl oz),,887.2,180.0,,,,90.0,48.0,,,48.0,
+Taco Bell,USA,multichain_us,Brisk Unsweetened No Lemon Iced Tea (30 fl oz),,887.2,0.0,,,,115.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Diet Dr Pepper (30 fl oz),,887.2,0.0,,,,180.0,1.0,,,0.0,
+Taco Bell,USA,multichain_us,Diet Mtn Dew (30 fl oz),,887.2,10.0,,,,140.0,1.0,,,1.0,
+Taco Bell,USA,multichain_us,Diet Pepsi (30 fl oz),,887.2,0.0,,,,140.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Dr Pepper (30 fl oz),,887.2,360.0,,,,110.0,98.0,,,96.0,
+Taco Bell,USA,multichain_us,G2 – Fruit Punch (30 fl oz),,887.2,50.0,,,,270.0,13.0,,,12.0,
+Taco Bell,USA,multichain_us,Mtn Dew (30 fl oz),,887.2,410.0,,,,125.0,110.0,,,109.0,
+Taco Bell,USA,multichain_us,Mtn Dew Baja Blast (30 fl oz),,887.2,420.0,,,,120.0,110.0,,,110.0,
+Taco Bell,USA,multichain_us,Mtn Dew Baja Blast Zero Sugar (30 fl oz),,887.2,15.0,,,,125.0,0.0,,,0.0,
+Taco Bell,USA,multichain_us,Mtn Dew Kickstart Orange Citrus (30 fl oz),,887.2,130.0,,,,140.0,34.0,,,33.0,
+Taco Bell,USA,multichain_us,Mug Root Beer (30 fl oz),,887.2,360.0,,,,110.0,98.0,,,98.0,
+Taco Bell,USA,multichain_us,Pepsi (30 fl oz),,887.2,380.0,,,,80.0,104.0,,,103.0,
+Taco Bell,USA,multichain_us,Pepsi Wild Cherry (30 fl oz),,887.2,390.0,,,,80.0,105.0,,,105.0,
+Taco Bell,USA,multichain_us,Pepsi Zero Sugar (30 fl oz),,887.2,0.0,,,,160.0,0.5,,,0.0,
+Taco Bell,USA,multichain_us,Sierra Mist (30 fl oz),,887.2,380.0,,,,80.0,101.0,,,101.0,
+Taco Bell,USA,multichain_us,Tropicana Pink Lemonade (30 fl oz),,887.2,390.0,,,,390.0,100.0,,,100.0,
+Wendy's,USA,multichain_us,Baconator,,,950.0,62.0,24.0,3.0,205.0,1630.0,40.0,2.0,8.0,59.0
+Wendy's,USA,multichain_us,Dave’s Double,,,810.0,51.0,20.0,3.0,175.0,1280.0,41.0,3.0,8.0,49.0
+Wendy's,USA,multichain_us,Dave’s Single,,,570.0,34.0,13.0,1.5,100.0,1110.0,40.0,3.0,9.0,30.0
+Wendy's,USA,multichain_us,Dave’s Triple,,,1090.0,72.0,30.0,4.0,260.0,1650.0,43.0,3.0,9.0,71.0
+Wendy's,USA,multichain_us,Double Stack,,,390.0,21.0,9.0,1.5,90.0,740.0,26.0,1.0,6.0,25.0
+Wendy's,USA,multichain_us,Jr. Bacon Cheeseburger,,,380.0,22.0,8.0,1.0,65.0,680.0,25.0,1.0,5.0,19.0
+Wendy's,USA,multichain_us,Jr. Cheeseburger,,,280.0,13.0,6.0,1.0,50.0,660.0,26.0,1.0,6.0,16.0
+Wendy's,USA,multichain_us,Jr. Cheeseburger Deluxe,,,340.0,19.0,7.0,1.0,55.0,660.0,27.0,2.0,7.0,16.0
+Wendy's,USA,multichain_us,Son of Baconator,,,630.0,39.0,15.0,1.5,125.0,1280.0,37.0,2.0,7.0,34.0
+Wendy's,USA,multichain_us,3 Piece Chicken Tenders,,,330.0,16.0,2.5,0.0,75.0,1010.0,22.0,0.0,0.0,24.0
+Wendy's,USA,multichain_us,4 Piece Chicken Nuggets,,,170.0,11.0,2.0,0.0,35.0,340.0,10.0,0.0,0.0,9.0
+Wendy's,USA,multichain_us,4 Piece Chicken Tenders,,,430.0,21.0,3.5,0.0,100.0,1350.0,29.0,0.0,1.0,32.0
+Wendy's,USA,multichain_us,6 Picece Chicken Nuggets,,,250.0,16.0,3.5,0.0,50.0,510.0,14.0,1.0,0.0,13.0
+Wendy's,USA,multichain_us,6 Piece Chicken Tenders,,,650.0,32.0,5.0,0.0,150.0,2020.0,43.0,0.0,1.0,48.0
+Wendy's,USA,multichain_us,10 Piece Chicken Nuggets,,,420.0,27.0,5.0,0.0,80.0,850.0,24.0,1.0,0.0,22.0
+Wendy's,USA,multichain_us,Crispy Chicken BLT,,,420.0,23.0,6.0,0.0,50.0,950.0,35.0,2.0,5.0,20.0
+Wendy's,USA,multichain_us,Crispy Chicken Sandwich,,,330.0,16.0,3.0,0.0,30.0,600.0,33.0,2.0,4.0,14.0
+Wendy's,USA,multichain_us,Grilled Asiago Ranch Club,,,530.0,23.0,7.0,0.0,120.0,1220.0,36.0,3.0,6.0,43.0
+Wendy's,USA,multichain_us,Grilled Chicken Sandwich,,,370.0,10.0,2.0,0.0,90.0,830.0,38.0,3.0,8.0,34.0
+Wendy's,USA,multichain_us,Grilled Chicken Wrap,,,270.0,10.0,3.5,0.0,55.0,640.0,24.0,2.0,3.0,20.0
+Wendy's,USA,multichain_us,Homestyle Asiago Ranch Chicken Club,,,660.0,34.0,9.0,0.0,100.0,1650.0,52.0,3.0,7.0,38.0
+Wendy's,USA,multichain_us,Homestyle Chicken Sandwich,,,510.0,22.0,4.0,0.0,70.0,1150.0,51.0,3.0,6.0,28.0
+Wendy's,USA,multichain_us,S’Awesome Sauce,,,120.0,12.0,2.0,0.0,0.0,170.0,4.0,1.0,3.0,1.0
+Wendy's,USA,multichain_us,Spicy Asiago Ranch Club,,,670.0,32.0,9.0,0.0,100.0,1530.0,55.0,4.0,6.0,38.0
+Wendy's,USA,multichain_us,Spicy Chicken Sandwich,,,510.0,20.0,3.5,0.0,65.0,1030.0,54.0,4.0,6.0,29.0
+Wendy's,USA,multichain_us,Spicy Chicken Wrap,,,370.0,20.0,5.0,0.0,50.0,850.0,30.0,2.0,2.0,18.0
+Wendy's,USA,multichain_us,"Apple Pecan Chicken Salad, Full Size",,,560.0,24.0,7.0,0.0,115.0,1020.0,52.0,7.0,40.0,38.0
+Wendy's,USA,multichain_us,"Apple Pecan Chicken Salad, Half Size",,,340.0,17.0,4.0,0.0,55.0,550.0,29.0,4.0,22.0,20.0
+Wendy's,USA,multichain_us,"Berry Burst Chicken Salad, Full Size",,,460.0,17.0,4.5,0.0,105.0,1090.0,41.0,7.0,29.0,41.0
+Wendy's,USA,multichain_us,"Berry Burst Chicken Salad, Half Size",,,290.0,13.0,2.5,0.0,50.0,570.0,23.0,5.0,15.0,23.0
+Wendy's,USA,multichain_us,Caesar Side Salad,,,240.0,15.0,4.0,0.0,30.0,500.0,19.0,3.0,4.0,8.0
+Wendy's,USA,multichain_us,Garden Side Salad,,,250.0,18.0,4.0,0.0,20.0,460.0,18.0,2.0,4.0,7.0
+Wendy's,USA,multichain_us,"Southwest Avocado Chicken Salad, Full Size",,,600.0,41.0,11.0,0.0,135.0,1220.0,18.0,7.0,7.0,42.0
+Wendy's,USA,multichain_us,"Southwest Avocado Chicken Salad, Half Size",,,300.0,20.0,6.0,0.0,70.0,620.0,10.0,4.0,4.0,21.0
+Wendy's,USA,multichain_us,"Spicy Caesar Chicken Salad, Full Size",,,720.0,42.0,12.0,1.0,150.0,1680.0,44.0,8.0,6.0,42.0
+Wendy's,USA,multichain_us,"Spicy Caesar Chicken Salad, Half Size",,,410.0,23.0,6.0,0.5,75.0,930.0,30.0,5.0,4.0,23.0
+Wendy's,USA,multichain_us,"Taco Salad, Full Size",,,660.0,32.0,13.0,1.0,85.0,1820.0,63.0,10.0,18.0,32.0
+Wendy's,USA,multichain_us,"Taco Salad, Half Size",,,470.0,23.0,8.0,0.5,45.0,1320.0,49.0,7.0,12.0,19.0
+Wendy's,USA,multichain_us,Apple Bites,,,35.0,0.0,0.0,0.0,0.0,0.0,9.0,2.0,7.0,0.0
+Wendy's,USA,multichain_us,Baconator Fries,,,490.0,28.0,9.0,0.0,35.0,550.0,45.0,4.0,2.0,14.0
+Wendy's,USA,multichain_us,Bacon Cheese Baked Potato,,,440.0,14.0,6.0,0.0,35.0,550.0,64.0,7.0,4.0,17.0
+Wendy's,USA,multichain_us,Cheese Baked Potato,,,430.0,13.0,7.0,0.0,30.0,560.0,65.0,7.0,5.0,14.0
+Wendy's,USA,multichain_us,Chili & Cheese Baked Potato,,,460.0,11.0,5.0,0.0,35.0,710.0,71.0,8.0,7.0,19.0
+Wendy's,USA,multichain_us,"Chili, Large",,,250.0,7.0,3.0,0.5,50.0,1170.0,23.0,5.0,9.0,23.0
+Wendy's,USA,multichain_us,"Chili, Small",,,170.0,5.0,2.0,0.0,35.0,780.0,16.0,4.0,6.0,15.0
+Wendy's,USA,multichain_us,Chili Cheese Fries,,,500.0,25.0,8.0,0.5,35.0,710.0,53.0,6.0,4.0,16.0
+Wendy's,USA,multichain_us,"Natural-Cut Fries, Junior",,,230.0,10.0,2.0,0.0,0.0,15.0,30.0,3.0,0.0,3.0
+Wendy's,USA,multichain_us,"Natural-Cut Fries, Large",,,530.0,24.0,4.5,0.0,0.0,520.0,70.0,6.0,0.0,7.0
+Wendy's,USA,multichain_us,"Natural-Cut Fries, Medium",,,420.0,19.0,3.5,0.0,0.0,420.0,56.0,5.0,0.0,6.0
+Wendy's,USA,multichain_us,"Natural-Cut Fries, Small",,,320.0,15.0,2.5,0.0,0.0,320.0,43.0,4.0,0.0,5.0
+Wendy's,USA,multichain_us,Plain Baked Potato,,,270.0,0.0,0.0,0.0,0.0,25.0,61.0,7.0,3.0,7.0
+Wendy's,USA,multichain_us,Sour Cream and Chive Baked Potato,,,310.0,2.5,2.5,0.0,10.0,35.0,63.0,7.0,4.0,8.0
+Wendy's,USA,multichain_us,Summer Berry Burst Fruit Cup,,,20.0,0.0,0.0,0.0,0.0,0.0,5.0,1.0,3.0,0.0
+Wendy's,USA,multichain_us,1% Chocolate Milk,,,150.0,2.5,1.5,0.0,10.0,170.0,26.0,0.0,23.0,7.0
+Wendy's,USA,multichain_us,1% White Milk,,,90.0,2.0,1.5,0.0,10.0,105.0,10.0,0.0,10.0,7.0
+Wendy's,USA,multichain_us,"All-Natural Lemonade, Large",,,380.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,93.0,0.0
+Wendy's,USA,multichain_us,"All-Natural Lemonade, Medium",,,330.0,0.0,0.0,0.0,0.0,0.0,86.0,0.0,81.0,0.0
+Wendy's,USA,multichain_us,"All-Natural Lemonade, Small",,,190.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0,47.0,0.0
+Wendy's,USA,multichain_us,"Apple Kiwi Fruit Tea, Large",,,330.0,0.0,0.0,0.0,0.0,60.0,83.0,0.0,80.0,0.0
+Wendy's,USA,multichain_us,"Apple Kiwi Fruit Tea, Medium",,,300.0,0.0,0.0,0.0,0.0,50.0,76.0,0.0,73.0,0.0
+Wendy's,USA,multichain_us,"Apple Kiwi Fruit Tea, Small",,,170.0,0.0,0.0,0.0,0.0,30.0,44.0,0.0,42.0,0.0
+Wendy's,USA,multichain_us,"Barq’s Root Beer, Large",,,450.0,0.0,0.0,0.0,0.0,180.0,122.0,0.0,122.0,0.0
+Wendy's,USA,multichain_us,"Barq’s Root Beer, Medium",,,360.0,0.0,0.0,0.0,0.0,150.0,98.0,0.0,98.0,0.0
+Wendy's,USA,multichain_us,"Barq’s Root Beer, Small",,,220.0,0.0,0.0,0.0,0.0,90.0,61.0,0.0,61.0,0.0
+Wendy's,USA,multichain_us,"Brewed Unsweetened Iced Tea, Large",,,5.0,0.0,0.0,0.0,0.0,25.0,2.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Brewed Unsweetened Iced Tea, Medium",,,0.0,0.0,0.0,0.0,0.0,15.0,1.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Brewed Unsweetened Iced Tea, Small",,,0.0,0.0,0.0,0.0,0.0,10.0,1.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Caramel Iced Coffee, Medium",,,240.0,8.0,5.0,0.0,25.0,45.0,40.0,0.0,36.0,3.0
+Wendy's,USA,multichain_us,"Caramel Iced Coffee, Small",,,160.0,6.0,3.5,0.0,20.0,30.0,26.0,0.0,24.0,2.0
+Wendy's,USA,multichain_us,"Coca-Cola, Large",,,400.0,0.0,0.0,0.0,0.0,90.0,109.0,0.0,109.0,0.0
+Wendy's,USA,multichain_us,"Coca-Cola, Medium",,,320.0,0.0,0.0,0.0,0.0,70.0,87.0,0.0,87.0,0.0
+Wendy's,USA,multichain_us,"Coca-Cola, Small",,,200.0,0.0,0.0,0.0,0.0,45.0,54.0,0.0,54.0,0.0
+Wendy's,USA,multichain_us,"Coca-Cola Zero Sugar, Large",,,0.0,0.0,0.0,0.0,0.0,100.0,1.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Coca-Cola Zero Sugar, Medium",,,0.0,0.0,0.0,0.0,0.0,80.0,1.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Coca-Cola Zero Sugar, Small",,,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Diet Coke, Large",,,0.0,0.0,0.0,0.0,0.0,125.0,1.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Diet Coke, Medium",,,0.0,0.0,0.0,0.0,0.0,100.0,1.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Diet Coke, Small",,,0.0,0.0,0.0,0.0,0.0,45.0,0.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Dr Pepper, Large",,,240.0,0.0,0.0,0.0,0.0,70.0,66.0,0.0,64.0,0.0
+Wendy's,USA,multichain_us,"Dr Pepper, Medium",,,190.0,0.0,0.0,0.0,0.0,55.0,53.0,0.0,51.0,0.0
+Wendy's,USA,multichain_us,"Dr Pepper, Small",,,120.0,0.0,0.0,0.0,0.0,35.0,33.0,0.0,32.0,0.0
+Wendy's,USA,multichain_us,"Fanta Orange, Large",,,430.0,0.0,0.0,0.0,0.0,110.0,117.0,0.0,115.0,0.0
+Wendy's,USA,multichain_us,"Fanta Orange, Medium",,,340.0,0.0,0.0,0.0,0.0,85.0,94.0,0.0,92.0,0.0
+Wendy's,USA,multichain_us,"Fanta Orange, Small",,,210.0,0.0,0.0,0.0,0.0,55.0,59.0,0.0,58.0,0.0
+Wendy's,USA,multichain_us,"Hi-C Flashin’ Fruit Punch, Large",,,420.0,0.0,0.0,0.0,0.0,140.0,115.0,0.0,113.0,0.0
+Wendy's,USA,multichain_us,"Hi-C Flashin’ Fruit Punch, Medium",,,340.0,0.0,0.0,0.0,0.0,115.0,92.0,0.0,90.0,0.0
+Wendy's,USA,multichain_us,"Hi-C Flashin’ Fruit Punch, Small",,,210.0,0.0,0.0,0.0,0.0,70.0,58.0,0.0,56.0,0.0
+Wendy's,USA,multichain_us,"Honest Tropical Green Tea, Large",,,110.0,0.0,0.0,0.0,0.0,55.0,29.0,0.0,29.0,0.0
+Wendy's,USA,multichain_us,"Honest Tropical Green Tea, Medium",,,90.0,0.0,0.0,0.0,0.0,40.0,22.0,0.0,22.0,0.0
+Wendy's,USA,multichain_us,"Honest Tropical Green Tea, Small",,,60.0,0.0,0.0,0.0,0.0,25.0,14.0,0.0,14.0,0.0
+Wendy's,USA,multichain_us,Hot Tea,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Limeade, Large",,,460.0,0.0,0.0,0.0,0.0,55.0,117.0,0.0,111.0,0.0
+Wendy's,USA,multichain_us,"Limeade, Medium",,,380.0,0.0,0.0,0.0,0.0,45.0,98.0,0.0,93.0,0.0
+Wendy's,USA,multichain_us,"Limeade, Small",,,230.0,0.0,0.0,0.0,0.0,30.0,59.0,0.0,56.0,0.0
+Wendy's,USA,multichain_us,"Minute Maid Light Lemonade, Large",,,15.0,0.0,0.0,0.0,0.0,10.0,2.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Minute Maid Light Lemonade, Medium",,,10.0,0.0,0.0,0.0,0.0,10.0,1.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Minute Maid Light Lemonade, Small",,,5.0,0.0,0.0,0.0,0.0,5.0,1.0,0.0,0.0,0.0
+Wendy's,USA,multichain_us,"Mocha Iced Coffee, Medium",,,210.0,8.0,5.0,0.0,25.0,40.0,32.0,0.0,28.0,3.0
+Wendy's,USA,multichain_us,"Mocha Iced Coffee, Small",,,170.0,6.0,3.5,0.0,20.0,30.0,28.0,0.0,25.0,2.0
+Wendy's,USA,multichain_us,"Pear Berry Fruit Tea, Large",,,320.0,0.0,0.0,0.0,0.0,60.0,82.0,0.0,76.0,0.0
+Wendy's,USA,multichain_us,"Pear Berry Fruit Tea, Medium",,,300.0,0.0,0.0,0.0,0.0,50.0,76.0,0.0,70.0,0.0
+Wendy's,USA,multichain_us,"Pear Berry Fruit Tea, Small",,,170.0,0.0,0.0,0.0,0.0,30.0,44.0,0.0,40.0,0.0
+Wendy's,USA,multichain_us,"Skinny Vanilla Iced Coffee, Medium",,,100.0,8.0,5.0,0.0,25.0,45.0,14.0,0.0,0.0,3.0
+Wendy's,USA,multichain_us,"Skinny Vanilla Iced Coffee, Small",,,70.0,5.0,3.5,0.0,15.0,30.0,6.0,0.0,0.0,2.0
+Wendy's,USA,multichain_us,"Small Sprite, Small",,,200.0,0.0,0.0,0.0,0.0,90.0,53.0,0.0,53.0,0.0
+Wendy's,USA,multichain_us,"Sprite, Large",,,390.0,0.0,0.0,0.0,0.0,180.0,105.0,0.0,105.0,0.0
+Wendy's,USA,multichain_us,"Sprite, Medium",,,310.0,0.0,0.0,0.0,0.0,140.0,84.0,0.0,84.0,0.0
+Wendy's,USA,multichain_us,"Strawberry Lemonade, Large",,,480.0,0.0,0.0,0.0,0.0,55.0,121.0,0.0,114.0,0.0
+Wendy's,USA,multichain_us,"Strawberry Lemonade, Medium",,,380.0,0.0,0.0,0.0,0.0,45.0,98.0,0.0,92.0,0.0
+Wendy's,USA,multichain_us,"Strawberry Lemonade, Small",,,230.0,0.0,0.0,0.0,0.0,30.0,58.0,0.0,54.0,0.0
+Wendy's,USA,multichain_us,"Strawberry Sweet Tea, Large",,,270.0,0.0,0.0,0.0,0.0,15.0,69.0,0.0,67.0,0.0
+Wendy's,USA,multichain_us,"Strawberry Sweet Tea, Medium",,,240.0,0.0,0.0,0.0,0.0,15.0,60.0,0.0,59.0,0.0
+Wendy's,USA,multichain_us,"Strawberry Sweet Tea, Small",,,140.0,0.0,0.0,0.0,0.0,10.0,36.0,0.0,35.0,0.0
+Wendy's,USA,multichain_us,"Strawberry Tea, Large",,,90.0,0.0,0.0,0.0,0.0,20.0,22.0,0.0,20.0,0.0
+Wendy's,USA,multichain_us,"Strawberry Tea, Medium",,,60.0,0.0,0.0,0.0,0.0,15.0,16.0,0.0,14.0,0.0
+Wendy's,USA,multichain_us,"Strawberry Tea, Small",,,45.0,0.0,0.0,0.0,0.0,10.0,11.0,0.0,10.0,0.0
+Wendy's,USA,multichain_us,"Sweetened Iced Tea, Large",,,300.0,0.0,0.0,0.0,0.0,25.0,77.0,0.0,75.0,0.0
+Wendy's,USA,multichain_us,"Sweetened Iced Tea, Medium",,,220.0,0.0,0.0,0.0,0.0,20.0,58.0,0.0,56.0,0.0
+Wendy's,USA,multichain_us,"Sweetened Iced Tea, Small",,,160.0,0.0,0.0,0.0,0.0,10.0,41.0,0.0,40.0,0.0
+Wendy's,USA,multichain_us,"Vanilla Iced Coffee, Medium",,,250.0,8.0,5.0,0.0,25.0,40.0,42.0,0.0,39.0,3.0
+Wendy's,USA,multichain_us,"Vanilla Iced Coffee, Small",,,170.0,6.0,3.5,0.0,20.0,30.0,28.0,0.0,26.0,2.0
+Wendy's,USA,multichain_us,"Classic Chocolate Frosty, Junior",,,200.0,5.0,3.0,0.0,20.0,90.0,33.0,0.0,27.0,6.0
+Wendy's,USA,multichain_us,"Classic Chocolate Frosty, Large",,,590.0,15.0,10.0,0.5,60.0,260.0,99.0,0.0,81.0,17.0
+Wendy's,USA,multichain_us,"Classic Chocolate Frosty, Medium",,,470.0,12.0,8.0,0.5,50.0,210.0,79.0,0.0,65.0,13.0
+Wendy's,USA,multichain_us,"Classic Chocolate Frosty, Small",,,350.0,9.0,6.0,0.0,35.0,150.0,58.0,0.0,47.0,10.0
+Wendy's,USA,multichain_us,"Vanilla Frosty, Junior",,,190.0,5.0,3.5,0.0,25.0,90.0,32.0,0.0,27.0,5.0
+Wendy's,USA,multichain_us,"Vanilla Frosty, Large",,,570.0,15.0,10.0,0.5,70.0,260.0,94.0,0.0,78.0,15.0
+Wendy's,USA,multichain_us,"Vanilla Frosty, Medium",,,450.0,12.0,8.0,0.5,55.0,210.0,75.0,0.0,63.0,12.0
+Wendy's,USA,multichain_us,"Vanilla Frosty, Small",,,340.0,9.0,6.0,0.0,45.0,160.0,56.0,0.0,47.0,9.0
+Wendy's,USA,multichain_us,Chocolate Chunk Cookie,,,310.0,16.0,8.0,0.0,20.0,210.0,40.0,2.0,24.0,3.0
+Wendy's,USA,multichain_us,Double Chocolate Chunk Cookie,,,290.0,14.0,7.0,0.0,20.0,230.0,39.0,4.0,21.0,4.0
+Wendy's,USA,multichain_us,Sugar Cookie,,,330.0,16.0,8.0,0.0,25.0,300.0,43.0,1.0,24.0,3.0
+Wendy's,USA,multichain_us,Kids 2 Piece Chicken Tenders,,,200.0,10.0,1.5,0.0,45.0,620.0,13.0,0.0,0.0,15.0
+Wendy's,USA,multichain_us,Kids 4 Piece Chicken Nuggets,,,170.0,11.0,2.0,0.0,35.0,340.0,10.0,0.0,0.0,9.0
+Wendy's,USA,multichain_us,Kids Cheeseburger,,,280.0,13.0,6.0,0.5,50.0,540.0,25.0,1.0,5.0,15.0
+Wendy's,USA,multichain_us,Kids Grilled Chicken Wrap,,,270.0,10.0,3.5,0.0,55.0,640.0,24.0,2.0,3.0,20.0
+Wendy's,USA,multichain_us,Kids Hamburger,,,240.0,9.0,3.5,0.5,40.0,350.0,24.0,1.0,5.0,13.0
+Wendy's,USA,multichain_us,Artisan Egg Sandwich with Bacon,,,320.0,17.0,8.0,0.0,245.0,750.0,25.0,1.0,4.0,18.0
+Wendy's,USA,multichain_us,Artisan Egg Sandwich with Sausage,,,480.0,33.0,13.0,0.0,275.0,980.0,27.0,1.0,4.0,21.0
+Wendy's,USA,multichain_us,Bacon Breakfast Bowl,,,510.0,28.0,9.0,0.0,245.0,1390.0,44.0,4.0,2.0,19.0
+Wendy's,USA,multichain_us,Biggie Breakfast Sandwich,,,610.0,40.0,15.0,0.0,290.0,1400.0,37.0,2.0,7.0,27.0
+Wendy's,USA,multichain_us,Fresh-Baked Biscuit with Applewood Smoked Bacon,,,410.0,24.0,13.0,0.0,235.0,970.0,34.0,1.0,5.0,15.0
+Wendy's,USA,multichain_us,Fresh Baked Biscuit with Natural Sausage,,,590.0,41.0,19.0,0.0,270.0,1270.0,36.0,1.0,6.0,20.0
+Wendy's,USA,multichain_us,Gravy and Sausage Bowl,,,450.0,22.0,6.0,0.0,220.0,1260.0,50.0,4.0,2.0,12.0
+Wendy's,USA,multichain_us,Honey Butter Chicken Biscuit,,,500.0,26.0,12.0,0.0,50.0,1120.0,48.0,1.0,9.0,19.0
+Wendy's,USA,multichain_us,Sausage and Egg Burrito,,,360.0,20.0,8.0,0.0,210.0,920.0,29.0,1.0,2.0,17.0
+Wendy's,USA,multichain_us,Sausage and Gravy Biscuit,,,490.0,29.0,14.0,0.0,20.0,1400.0,49.0,2.0,6.0,8.0
+Wendy's,USA,multichain_us,Sausage Biscuit,,,480.0,33.0,15.0,0.0,50.0,1010.0,35.0,1.0,5.0,12.0
+Wendy's,USA,multichain_us,Sausage Breakfast Bowl,,,640.0,42.0,14.0,0.0,270.0,1540.0,46.0,4.0,3.0,21.0
+Wendy's,USA,multichain_us,"Seasoned Home-Style Potatoes, Large",,,360.0,13.0,2.5,0.0,0.0,1080.0,57.0,6.0,1.0,5.0
+Wendy's,USA,multichain_us,"Seasoned Home-Style Potatoes, Medium",,,250.0,9.0,1.5,0.0,0.0,750.0,39.0,4.0,1.0,4.0
+Wendy's,USA,multichain_us,"Seasoned Home-Style Potatoes, Small",,,230.0,8.0,1.5,0.0,0.0,680.0,35.0,4.0,0.0,3.0
+Wendy's,USA,multichain_us,Two Sausage and Egg Burritos,,,720.0,41.0,16.0,0.0,420.0,1830.0,59.0,2.0,5.0,34.0
+Wendy's,USA,multichain_us,Two Sausage Biscuits,,,960.0,65.0,31.0,0.0,95.0,2020.0,70.0,3.0,10.0,23.0
+Pizza Hut,USA,multichain_us,Detroit Double Cheesy Pizza Slice,,,280.0,12.0,6.0,0.0,30.0,560.0,31.0,2.0,2.0,13.0
+Pizza Hut,USA,multichain_us,Detroit Double Pepperoni Pizza Slice,,,330.0,17.0,7.0,0.0,40.0,720.0,30.0,2.0,2.0,14.0
+Pizza Hut,USA,multichain_us,Detroit Meaty Pizza Slice,,,320.0,16.0,6.0,0.0,35.0,640.0,31.0,2.0,2.0,14.0
+Pizza Hut,USA,multichain_us,Detroit Supremo Pizza Slice,,,290.0,13.0,6.0,0.0,30.0,570.0,31.0,2.0,2.0,13.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Backyard BBQ Chicken Personal Pan,,,180.0,6.0,2.0,0.0,15.0,370.0,25.0,1.0,8.0,8.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Backyard BBQ Chicken Medium,,,270.0,10.0,4.0,0.0,25.0,450.0,33.0,2.0,6.0,11.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Backyard BBQ Chicken Large,,,380.0,16.0,6.0,0.0,35.0,650.0,43.0,2.0,7.0,16.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Beyond Meat Pepperoni Medium,,,240.0,10.0,4.5,0.0,15.0,470.0,29.0,2.0,1.0,10.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Beyond Meat Pepperoni Large,,,350.0,16.0,6.0,0.0,25.0,680.0,38.0,3.0,2.0,14.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Buffalo Chicken Personal Pan,,,160.0,5.0,2.0,0.0,15.0,570.0,22.0,1.0,2.0,7.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Buffalo Chicken Medium,,,240.0,9.0,3.5,0.0,20.0,680.0,31.0,2.0,2.0,11.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Buffalo Chicken Large,,,350.0,14.0,5.0,0.0,30.0,850.0,40.0,2.0,2.0,15.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Cheese Personal Pan,,,150.0,6.0,2.5,0.0,15.0,310.0,17.0,1.0,2.0,7.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Cheese Medium,,,250.0,10.0,4.5,0.0,25.0,450.0,28.0,2.0,1.0,11.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Cheese Large,,,360.0,17.0,7.0,0.0,35.0,660.0,37.0,2.0,2.0,16.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Chicken Bacon Parmesan Personal Pan,,,180.0,8.0,3.0,0.0,20.0,350.0,17.0,1.0,2.0,9.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Chicken Bacon Parmesan Medium,,,270.0,13.0,4.5,0.0,30.0,470.0,27.0,2.0,1.0,12.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Chicken Bacon Parmesan Large,,,390.0,20.0,7.0,0.0,40.0,680.0,35.0,2.0,2.0,18.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Hawaiian Chicken Personal Pan,,,150.0,5.0,2.0,0.0,15.0,330.0,18.0,1.0,3.0,8.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Hawaiian Chicken Medium,,,240.0,9.0,3.5,0.0,20.0,480.0,29.0,2.0,2.0,12.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Hawaiian Chicken Large,,,350.0,15.0,5.0,0.0,30.0,690.0,38.0,2.0,3.0,17.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Meat Lover’s Personal Pan,,,210.0,12.0,4.5,0.0,25.0,460.0,18.0,1.0,2.0,9.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Meat Lover’s Medium,,,320.0,17.0,6.0,0.0,35.0,640.0,28.0,2.0,1.0,13.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Meat Lover’s Large,,,470.0,27.0,10.0,0.0,50.0,940.0,37.0,2.0,2.0,19.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Pepperoni Personal Pan,,,150.0,7.0,2.5,0.0,15.0,310.0,17.0,1.0,2.0,6.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Pepperoni Medium,,,250.0,11.0,4.5,0.0,25.0,470.0,28.0,2.0,1.0,10.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Pepperoni Large,,,370.0,18.0,6.0,0.0,35.0,680.0,36.0,2.0,2.0,15.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Pepperoni Lover’s Personal Pan,,,180.0,9.0,3.5,0.0,20.0,370.0,17.0,1.0,2.0,8.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Pepperoni Lover’s Medium,,,300.0,15.0,6.0,0.0,35.0,580.0,28.0,2.0,1.0,13.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Pepperoni Lover’s Large,,,440.0,24.0,9.0,0.5,50.0,850.0,37.0,3.0,2.0,19.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Supreme Personal Pan,,,170.0,8.0,3.0,0.0,15.0,360.0,18.0,1.0,2.0,7.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Supreme Medium,,,270.0,13.0,5.0,0.0,25.0,500.0,29.0,2.0,2.0,11.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Supreme Large,,,390.0,20.0,7.0,0.0,40.0,740.0,37.0,2.0,2.0,16.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Ultimate Cheese Lover’s Personal Pan,,,170.0,8.0,3.5,0.0,15.0,330.0,17.0,1.0,2.0,8.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Ultimate Cheese Lover’s Medium,,,270.0,13.0,5.0,0.0,25.0,470.0,27.0,2.0,1.0,12.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Ultimate Cheese Lover’s Large,,,390.0,20.0,8.0,0.0,40.0,670.0,36.0,2.0,2.0,17.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Veggie Lover’s Personal Pan,,,140.0,5.0,2.0,0.0,10.0,290.0,18.0,1.0,2.0,6.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Veggie Lover’s Medium,,,230.0,9.0,3.5,0.0,15.0,420.0,29.0,2.0,2.0,9.0
+Pizza Hut,USA,multichain_us,Pan Pizza Slices Veggie Lover’s Large,,,330.0,15.0,5.0,0.0,25.0,620.0,38.0,3.0,3.0,14.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Backyard BBQ Chicken Small,,,140.0,4.0,2.0,0.0,15.0,250.0,20.0,1.0,4.0,6.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Backyard BBQ Chicken Medium,,,220.0,7.0,3.0,0.0,20.0,390.0,31.0,2.0,6.0,10.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Backyard BBQ Chicken Large,,,300.0,10.0,4.5,0.0,30.0,530.0,40.0,2.0,7.0,14.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Beyond Meat Pepperoni Medium,,,200.0,7.0,3.5,0.0,15.0,410.0,26.0,2.0,1.0,9.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Beyond Meat Pepperoni Large,,,280.0,10.0,5.0,0.0,20.0,560.0,35.0,3.0,2.0,12.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Buffalo Chicken Small,,,130.0,3.5,1.5,0.0,10.0,380.0,19.0,0.5,0.5,6.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Buffalo Chicken Medium,,,200.0,5.0,2.5,0.0,20.0,560.0,28.0,2.0,1.0,9.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Buffalo Chicken Large,,,270.0,8.0,4.0,0.0,30.0,740.0,37.0,2.0,2.0,13.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Cheese Small,,,130.0,4.5,2.0,0.0,10.0,250.0,17.0,1.0,0.5,6.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Cheese Medium,,,210.0,8.0,3.5,0.0,20.0,390.0,26.0,2.0,1.0,10.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Cheese Large,,,290.0,10.0,5.0,0.0,30.0,540.0,34.0,3.0,2.0,13.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Chicken Bacon Parmesan Small,,,150.0,6.0,2.5,0.0,15.0,270.0,16.0,1.0,0.5,7.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Chicken Bacon Parmesan Medium,,,230.0,9.0,4.0,0.0,25.0,410.0,25.0,2.0,1.0,11.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Chicken Bacon Parmesan Large,,,310.0,13.0,5.0,0.0,35.0,560.0,33.0,2.0,1.0,16.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Hawaiian Chicken Small,,,130.0,4.0,1.5,0.0,10.0,270.0,17.0,1.0,1.0,7.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Hawaiian Chicken Medium,,,210.0,6.0,3.0,0.0,20.0,420.0,27.0,2.0,2.0,10.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Hawaiian Chicken Large,,,280.0,9.0,4.0,0.0,30.0,580.0,36.0,3.0,3.0,15.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Meat Lover’s Small,,,180.0,9.0,3.5,0.0,20.0,370.0,17.0,1.0,0.5,7.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Meat Lover’s Medium,,,290.0,15.0,6.0,0.0,30.0,590.0,26.0,2.0,1.0,12.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Meat Lover’s Large,,,390.0,21.0,8.0,0.0,45.0,830.0,34.0,3.0,2.0,17.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Pepperoni Small,,,130.0,5.0,2.0,0.0,10.0,260.0,16.0,1.0,0.5,6.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Pepperoni Medium,,,220.0,9.0,4.0,0.0,20.0,420.0,25.0,2.0,1.0,9.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Pepperoni Large,,,300.0,13.0,6.0,0.0,30.0,590.0,34.0,3.0,2.0,13.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Pepperoni Lover’s Small,,,160.0,7.0,3.0,0.0,20.0,310.0,17.0,1.0,0.5,7.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Pepperoni Lover’s Medium,,,270.0,13.0,6.0,0.0,35.0,530.0,26.0,2.0,1.0,12.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Pepperoni Lover’s Large,,,370.0,18.0,8.0,0.0,50.0,740.0,35.0,3.0,2.0,17.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Supreme Small,,,150.0,6.0,2.5,0.0,15.0,280.0,17.0,1.0,1.0,6.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Supreme Medium,,,240.0,10.0,4.0,0.0,25.0,450.0,26.0,2.0,2.0,10.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Supreme Large,,,320.0,14.0,6.0,0.0,35.0,630.0,35.0,3.0,2.0,14.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Ultimate Cheese Lover’s Small,,,150.0,6.0,2.5,0.0,15.0,250.0,16.0,1.0,0.5,6.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Ultimate Cheese Lover’s Medium,,,230.0,10.0,4.5,0.0,25.0,390.0,25.0,2.0,1.0,11.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Ultimate Cheese Lover’s Large,,,310.0,13.0,6.0,0.0,35.0,540.0,33.0,2.0,1.0,15.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Veggie Lover’s Small,,,120.0,4.0,1.5,0.0,10.0,230.0,17.0,1.0,1.0,5.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Veggie Lover’s Medium,,,200.0,6.0,2.5,0.0,15.0,370.0,27.0,2.0,2.0,8.0
+Pizza Hut,USA,multichain_us,Hand Tossed Slices Veggie Lover’s Large,,,260.0,9.0,4.0,0.0,20.0,510.0,36.0,3.0,3.0,11.0
+Subway,USA,tidytuesday_us,"6"" B.L.T.",,,320.0,9.0,4.0,0.0,20.0,680.0,43.0,5.0,6.0,15.0
+Subway,USA,tidytuesday_us,Footlong B.L.T.,,,640.0,18.0,8.0,0.0,40.0,1360.0,86.0,10.0,12.0,30.0
+Subway,USA,tidytuesday_us,"6"" BBQ Rib Sandwich",,,430.0,18.0,6.0,0.0,50.0,590.0,47.0,5.0,8.0,19.0
+Subway,USA,tidytuesday_us,Footlong BBQ Rib Sandwich,,,860.0,36.0,12.0,0.0,100.0,1180.0,94.0,10.0,16.0,38.0
+Subway,USA,tidytuesday_us,"6"" Big Hot Pastrami",,,580.0,31.0,11.0,0.0,85.0,1470.0,47.0,5.0,7.0,29.0
+Subway,USA,tidytuesday_us,Footlong Big Hot Pastrami,,,1160.0,62.0,22.0,0.0,170.0,2940.0,94.0,10.0,14.0,58.0
+Subway,USA,tidytuesday_us,"6"" Big Philly Cheesesteak",,,500.0,17.0,9.0,1.0,85.0,1310.0,51.0,6.0,8.0,38.0
+Subway,USA,tidytuesday_us,Footlong Big Philly Cheesesteak,,,1000.0,34.0,18.0,2.0,170.0,2620.0,102.0,12.0,16.0,76.0
+Subway,USA,tidytuesday_us,Kids Mini Sub Black Forest Ham,,,180.0,3.0,0.5,0.0,10.0,450.0,30.0,3.0,5.0,10.0
+Subway,USA,tidytuesday_us,"6"" Black Forest Ham",,,290.0,5.0,1.0,0.0,20.0,830.0,46.0,5.0,8.0,18.0
+Subway,USA,tidytuesday_us,Footlong Black Forest Ham,,,580.0,10.0,2.0,0.0,40.0,1660.0,92.0,10.0,16.0,36.0
+Subway,USA,tidytuesday_us,"6"" Carved Turkey",,,330.0,5.0,1.0,0.0,45.0,890.0,45.0,5.0,7.0,25.0
+Subway,USA,tidytuesday_us,Footlong Carved Turkey,,,660.0,10.0,2.0,0.0,90.0,1780.0,90.0,10.0,14.0,50.0
+Subway,USA,tidytuesday_us,"6"" Carved Turkey & Bacon w/ Cheese",,,570.0,26.0,7.0,0.0,70.0,1600.0,46.0,5.0,8.0,33.0
+Subway,USA,tidytuesday_us,Footlong Carved Turkey & Bacon w/ Cheese,,,1140.0,52.0,14.0,0.0,140.0,3200.0,92.0,10.0,16.0,66.0
+Subway,USA,tidytuesday_us,"6"" Chicken & Bacon Ranch Melt",,,570.0,28.0,10.0,1.0,95.0,1080.0,47.0,5.0,8.0,35.0
+Subway,USA,tidytuesday_us,Footlong Chicken & Bacon Ranch Melt,,,1140.0,56.0,20.0,2.0,190.0,2160.0,94.0,10.0,16.0,70.0
+Subway,USA,tidytuesday_us,"6"" Chicken Pizziola Melt",,,460.0,16.0,6.0,0.0,80.0,1140.0,49.0,6.0,9.0,32.0
+Subway,USA,tidytuesday_us,Footlong Chicken Pizziola Melt,,,920.0,32.0,12.0,0.0,160.0,2280.0,98.0,12.0,18.0,64.0
+Subway,USA,tidytuesday_us,"6"" Cold Cut Combo",,,370.0,13.0,4.0,0.0,50.0,1140.0,46.0,5.0,7.0,18.0
+Subway,USA,tidytuesday_us,Footlong Cold Cut Combo,,,740.0,26.0,8.0,0.0,100.0,2280.0,92.0,10.0,14.0,36.0
+Subway,USA,tidytuesday_us,"6"" Corned Beef Reuben",,,470.0,15.0,4.5,0.0,85.0,1770.0,45.0,7.0,12.0,39.0
+Subway,USA,tidytuesday_us,Footlong Corned Beef Reuben,,,940.0,30.0,9.0,0.0,170.0,3540.0,90.0,14.0,24.0,78.0
+Subway,USA,tidytuesday_us,"6"" Italian B.M.T.",,,410.0,16.0,6.0,0.0,45.0,1300.0,46.0,5.0,8.0,20.0
+Subway,USA,tidytuesday_us,Footlong Italian B.M.T.,,,820.0,32.0,12.0,0.0,90.0,2600.0,92.0,10.0,16.0,40.0
+Subway,USA,tidytuesday_us,"6"" Italian Hero",,,550.0,29.0,10.0,0.0,75.0,1470.0,47.0,5.0,9.0,26.0
+Subway,USA,tidytuesday_us,Footlong Italian Hero,,,1100.0,58.0,20.0,0.0,150.0,2940.0,94.0,10.0,18.0,52.0
+Subway,USA,tidytuesday_us,"6"" Meatball Marinara",,,480.0,18.0,7.0,1.0,30.0,950.0,59.0,8.0,12.0,21.0
+Subway,USA,tidytuesday_us,Footlong Meatball Marinara,,,960.0,36.0,14.0,2.0,60.0,1900.0,118.0,16.0,24.0,42.0
+Subway,USA,tidytuesday_us,"6"" Oven Roasted Chicken",,,320.0,5.0,2.0,0.0,25.0,640.0,47.0,5.0,8.0,23.0
+Subway,USA,tidytuesday_us,Footlong Oven Roasted Chicken,,,640.0,10.0,4.0,0.0,50.0,1280.0,44.0,10.0,16.0,46.0
+Subway,USA,tidytuesday_us,Kids Mini Sub Roast Beef,,,200.0,3.0,1.0,0.0,25.0,390.0,30.0,4.0,5.0,14.0
+Subway,USA,tidytuesday_us,"6"" Roast Beef",,,320.0,5.0,2.0,0.0,40.0,700.0,45.0,5.0,7.0,24.0
+Subway,USA,tidytuesday_us,Footlong Roast Beef,,,640.0,10.0,4.0,0.0,80.0,1400.0,90.0,10.0,14.0,48.0
+Subway,USA,tidytuesday_us,"6"" Rotisserie Style Chicken",,,350.0,6.0,1.5,0.0,50.0,540.0,44.0,5.0,7.0,29.0
+Subway,USA,tidytuesday_us,Footlong Rotisserie Style Chicken,,,700.0,12.0,3.0,0.0,100.0,1080.0,88.0,10.0,14.0,58.0
+Subway,USA,tidytuesday_us,"6"" Spicy Italian",,,480.0,24.0,9.0,1.0,50.0,1520.0,46.0,5.0,8.0,20.0
+Subway,USA,tidytuesday_us,Footlong Spicy Italian,,,960.0,48.0,18.0,2.0,100.0,3040.0,92.0,10.0,16.0,40.0
+Subway,USA,tidytuesday_us,"6"" Steak and Cheese",,,380.0,10.0,5.0,0.0,50.0,1060.0,48.0,5.0,8.0,26.0
+Subway,USA,tidytuesday_us,Footlong Steak and Cheese,,,760.0,20.0,10.0,0.0,100.0,2120.0,96.0,10.0,16.0,52.0
+Subway,USA,tidytuesday_us,"6"" Subway Club",,,310.0,5.0,2.0,0.0,40.0,880.0,46.0,5.0,7.0,23.0
+Subway,USA,tidytuesday_us,Footlong Subway Club,,,620.0,10.0,4.0,0.0,80.0,1760.0,92.0,10.0,14.0,46.0
+Subway,USA,tidytuesday_us,"6"" Subway Melt (includes cheese)",,,370.0,11.0,5.0,0.0,45.0,1210.0,47.0,5.0,8.0,23.0
+Subway,USA,tidytuesday_us,Footlong Subway Melt (includes cheese),,,740.0,22.0,10.0,0.0,90.0,1420.0,94.0,10.0,16.0,46.0
+Subway,USA,tidytuesday_us,"6"" Subway Seafood Sensation",,,420.0,19.0,3.0,0.0,20.0,690.0,51.0,5.0,8.0,13.0
+Subway,USA,tidytuesday_us,Footlong Subway Seafood Sensation,,,840.0,38.0,6.0,0.0,40.0,1380.0,102.0,10.0,16.0,26.0
+Subway,USA,tidytuesday_us,"6"" Sweet Onion Chicken Teriyaki",,,380.0,5.0,1.0,0.0,50.0,900.0,59.0,5.0,18.0,26.0
+Subway,USA,tidytuesday_us,Footlong Sweet Onion Chicken Teriyaki,,,760.0,10.0,2.0,0.0,100.0,1800.0,118.0,10.0,36.0,52.0
+Subway,USA,tidytuesday_us,"6"" Tuna",,,470.0,24.0,4.0,0.0,30.0,620.0,44.0,5.0,6.0,20.0
+Subway,USA,tidytuesday_us,Footlong Tuna,,,940.0,48.0,8.0,0.0,60.0,1240.0,88.0,10.0,12.0,40.0
+Subway,USA,tidytuesday_us,"6"" Turkey & Bacon Avocado",,,390.0,13.0,3.5,0.0,30.0,860.0,49.0,8.0,7.0,22.0
+Subway,USA,tidytuesday_us,Footlong Turkey & Bacon Avocado,,,780.0,26.0,7.0,0.0,60.0,1720.0,98.0,16.0,14.0,44.0
+Subway,USA,tidytuesday_us,Kids Mini Sub Turkey Breast,,,180.0,2.0,0.5,0.0,10.0,380.0,30.0,3.0,5.0,10.0
+Subway,USA,tidytuesday_us,"6"" Turkey Breast",,,280.0,4.0,1.0,0.0,20.0,810.0,46.0,5.0,7.0,18.0
+Subway,USA,tidytuesday_us,Footlong Turkey Breast,,,560.0,8.0,2.0,0.0,40.0,1620.0,92.0,10.0,14.0,36.0
+Subway,USA,tidytuesday_us,"6"" Turkey Breast & Ham",,,280.0,4.0,1.0,0.0,20.0,820.0,46.0,5.0,8.0,18.0
+Subway,USA,tidytuesday_us,Footlong Turkey Breast & Ham,,,560.0,8.0,2.0,0.0,40.0,1640.0,92.0,10.0,16.0,36.0
+Subway,USA,tidytuesday_us,"6"" Turkey Italiano Melt (with Provolone)",,,490.0,24.0,9.0,1.0,50.0,1480.0,47.0,5.0,8.0,24.0
+Subway,USA,tidytuesday_us,Footlong Turkey Italiano Melt (with Provolone),,,980.0,48.0,18.0,2.0,100.0,2960.0,94.0,10.0,16.0,48.0
+Subway,USA,tidytuesday_us,Kids Mini Sub Veggie Delite,,,150.0,2.0,0.0,0.0,0.0,190.0,29.0,3.0,4.0,6.0
+Subway,USA,tidytuesday_us,"6"" Veggie Delite",,,230.0,3.0,1.0,0.0,0.0,310.0,44.0,5.0,6.0,8.0
+Subway,USA,tidytuesday_us,Footlong Veggie Delite,,,460.0,6.0,2.0,0.0,0.0,620.0,88.0,10.0,12.0,16.0
+Subway,USA,tidytuesday_us,"6"" Veggie Patty",,,390.0,7.0,1.0,0.0,10.0,800.0,56.0,8.0,8.0,23.0
+Subway,USA,tidytuesday_us,Footlong Veggie Patty,,,780.0,14.0,2.0,0.0,20.0,1600.0,112.0,16.0,16.0,46.0
+Subway,USA,tidytuesday_us,Autumn Carved Turkey Salad,,,300.0,9.0,3.0,0.0,60.0,1120.0,26.0,3.0,22.0,25.0
+Subway,USA,tidytuesday_us,B.L.T. Salad,,,150.0,8.0,4.0,0.0,20.0,420.0,10.0,4.0,5.0,10.0
+Subway,USA,tidytuesday_us,Big Hot Pastrami Melt Salad,,,400.0,29.0,11.0,0.0,85.0,1250.0,12.0,4.0,4.0,23.0
+Subway,USA,tidytuesday_us,Big Philly Cheesesteak Salad,,,330.0,16.0,8.0,1.0,85.0,1080.0,17.0,5.0,6.0,32.0
+Subway,USA,tidytuesday_us,Black Forest Ham Salad,,,110.0,3.0,1.0,0.0,20.0,590.0,11.0,4.0,6.0,12.0
+Subway,USA,tidytuesday_us,Buffalo Chicken Salad (with Ranch dressing),,,360.0,26.0,4.0,0.0,60.0,1100.0,13.0,4.0,6.0,20.0
+Subway,USA,tidytuesday_us,Carved Turkey & Bacon w/ Cheese Salad,,,280.0,12.0,4.5,0.0,65.0,1320.0,11.0,4.0,5.0,28.0
+Subway,USA,tidytuesday_us,Carved Turkey Salad,,,150.0,4.0,0.0,0.0,45.0,680.0,8.0,3.0,3.0,19.0
+Subway,USA,tidytuesday_us,Chicken & Bacon Ranch Melt Salad (includes Ranch dressing),,,510.0,38.0,12.0,1.0,100.0,1040.0,14.0,4.0,7.0,30.0
+Subway,USA,tidytuesday_us,Cold Cut Combo Salad,,,180.0,11.0,4.0,0.0,45.0,820.0,12.0,4.0,5.0,12.0
+Subway,USA,tidytuesday_us,Double Chicken Salad,,,220.0,5.0,1.5,0.0,100.0,490.0,10.0,4.0,4.0,36.0
+Subway,USA,tidytuesday_us,Italian B.M.T. Salad,,,230.0,15.0,6.0,0.0,45.0,1060.0,12.0,4.0,6.0,14.0
+Subway,USA,tidytuesday_us,Italian Hero Salad,,,230.0,15.0,5.0,0.0,45.0,1060.0,13.0,4.0,8.0,14.0
+Subway,USA,tidytuesday_us,Meatball Marinara Salad,,,310.0,17.0,7.0,1.0,30.0,720.0,25.0,6.0,10.0,16.0
+Subway,USA,tidytuesday_us,Oven Roasted Chicken Salad,,,140.0,3.0,0.5,0.0,50.0,280.0,10.0,4.0,4.0,19.0
+Subway,USA,tidytuesday_us,Roast Beef Salad,,,140.0,4.0,1.0,0.0,40.0,450.0,10.0,4.0,5.0,18.0
+Subway,USA,tidytuesday_us,Spicy Italian Salad,,,310.0,23.0,9.0,1.0,50.0,1280.0,11.0,4.0,6.0,15.0
+Subway,USA,tidytuesday_us,Steak & Cheese Salad,,,210.0,8.0,4.0,0.0,50.0,830.0,14.0,4.0,6.0,20.0
+Subway,USA,tidytuesday_us,Subway Club Salad,,,140.0,4.0,1.0,0.0,40.0,640.0,11.0,4.0,5.0,17.0
+Subway,USA,tidytuesday_us,Subway Melt Salad,,,200.0,10.0,5.0,0.0,45.0,910.0,13.0,4.0,6.0,18.0
+Subway,USA,tidytuesday_us,Sweet Onion Chicken Teriyaki Salad,,,200.0,3.0,1.0,0.0,50.0,660.0,24.0,4.0,16.0,20.0
+Subway,USA,tidytuesday_us,Tuna Salad,,,310.0,24.0,4.0,0.0,40.0,370.0,10.0,4.0,4.0,15.0
+Subway,USA,tidytuesday_us,Turkey Breast & Ham Salad,,,110.0,3.0,1.0,0.0,25.0,580.0,11.0,4.0,5.0,12.0
+Subway,USA,tidytuesday_us,Turkey Breast Salad,,,110.0,2.0,1.0,0.0,20.0,570.0,11.0,4.0,5.0,12.0
+Subway,USA,tidytuesday_us,Veggie Delite Salad,,,50.0,1.0,0.0,0.0,0.0,65.0,9.0,4.0,4.0,3.0
+Subway,USA,tidytuesday_us,Chipotle Southwest Steak & Cheese Wrap,,,760.0,37.0,12.0,1.0,100.0,2250.0,65.0,4.0,7.0,43.0
+Subway,USA,tidytuesday_us,Rotisserie-Style Chicken Caesar Wrap,,,730.0,34.0,10.0,0.5,135.0,1900.0,53.0,3.0,4.0,55.0
+Subway,USA,tidytuesday_us,"Turkey, Bacon & Guacamole Wrap",,,810.0,42.0,13.0,0.5,75.0,2970.0,62.0,3.0,6.0,43.0
+Subway,USA,tidytuesday_us,Cheese & Veggies Pizza,,,740.0,25.0,11.0,0.0,50.0,1270.0,100.0,5.0,9.0,36.0
+Subway,USA,tidytuesday_us,Cheese Pizza,,,680.0,22.0,9.0,0.0,40.0,1070.0,96.0,4.0,7.0,32.0
+Subway,USA,tidytuesday_us,Pepperoni Pizza,,,790.0,32.0,13.0,0.0,60.0,1350.0,96.0,4.0,8.0,38.0
+Subway,USA,tidytuesday_us,Sausage Pizza,,,820.0,34.0,14.0,0.0,70.0,1420.0,97.0,4.0,8.0,39.0
+Arby's,USA,tidytuesday_us,Arby's Melt,,,330.0,11.0,4.0,0.0,30.0,920.0,40.0,2.0,5.0,18.0
+Arby's,USA,tidytuesday_us,Arby-Q Sandwich,,,400.0,10.0,3.0,0.0,30.0,1230.0,58.0,3.0,23.0,18.0
+Arby's,USA,tidytuesday_us,Beef 'n Cheddar Classic,,,450.0,20.0,6.0,1.0,50.0,1280.0,45.0,2.0,9.0,23.0
+Arby's,USA,tidytuesday_us,Beef 'n Cheddar Mid,,,630.0,32.0,11.0,1.5,100.0,2100.0,48.0,2.0,9.0,39.0
+Arby's,USA,tidytuesday_us,Bourbon BBQ Brisket Sandwich,,,650.0,33.0,12.0,1.0,105.0,1460.0,51.0,2.0,15.0,38.0
+Arby's,USA,tidytuesday_us,Bourbon BBQ Chicken Sandwich,,,690.0,31.0,9.0,0.0,90.0,1990.0,66.0,3.0,16.0,38.0
+Arby's,USA,tidytuesday_us,Bourbon BBQ Steak Sandwich,,,690.0,31.0,9.0,0.0,90.0,1990.0,66.0,3.0,16.0,38.0
+Arby's,USA,tidytuesday_us,Buttermilk Buffalo Chicken Sandwich,,,540.0,24.0,4.5,0.0,60.0,2110.0,53.0,2.0,6.0,29.0
+Arby's,USA,tidytuesday_us,Buttermilk Chicken Bacon & Swiss,,,650.0,31.0,9.0,0.0,90.0,1750.0,56.0,2.0,9.0,39.0
+Arby's,USA,tidytuesday_us,Buttermilk Chicken Cordon Bleu Sandwich,,,690.0,35.0,10.0,0.0,110.0,2000.0,53.0,1.0,7.0,41.0
+Arby's,USA,tidytuesday_us,Buttermilk Crispy Chicken Sandwich,,,550.0,26.0,4.5,0.0,60.0,1480.0,52.0,2.0,6.0,29.0
+Arby's,USA,tidytuesday_us,Classic French Dip & Swiss/Au Jus,,,540.0,23.0,11.0,1.0,85.0,2500.0,50.0,2.0,3.0,35.0
+Arby's,USA,tidytuesday_us,Classic Roast Beef,,,360.0,14.0,5.0,0.5,50.0,970.0,37.0,2.0,5.0,23.0
+Arby's,USA,tidytuesday_us,Double Roast Beef,,,510.0,24.0,9.0,1.5,95.0,1610.0,38.0,2.0,5.0,38.0
+Arby's,USA,tidytuesday_us,Fire-Roasted Philly Steak,,,640.0,32.0,11.0,0.5,105.0,1950.0,46.0,3.0,4.0,42.0
+Arby's,USA,tidytuesday_us,Grand Turkey Club,,,480.0,24.0,7.0,0.0,65.0,1610.0,37.0,2.0,9.0,30.0
+Arby's,USA,tidytuesday_us,Greek Gyro,,,710.0,44.0,13.0,0.0,75.0,1360.0,55.0,4.0,6.0,23.0
+Arby's,USA,tidytuesday_us,Half Pound Beef 'n Cheddar Sandwich,,,740.0,39.0,14.0,2.0,130.0,2530.0,48.0,2.0,9.0,49.0
+Arby's,USA,tidytuesday_us,Half Pound French Dip & Swiss,,,750.0,36.0,17.0,2.0,150.0,3350.0,51.0,2.0,3.0,55.0
+Arby's,USA,tidytuesday_us,Half Pound Roast Beef Sandwich,,,610.0,30.0,12.0,2.0,130.0,2040.0,38.0,2.0,5.0,48.0
+Arby's,USA,tidytuesday_us,Ham & Swiss Melt,,,300.0,9.0,4.0,0.0,35.0,1030.0,37.0,2.0,6.0,18.0
+Arby's,USA,tidytuesday_us,Loaded Italian Sandwich,,,680.0,40.0,14.0,0.5,100.0,2270.0,49.0,3.0,7.0,32.0
+Arby's,USA,tidytuesday_us,Pecan Chicken Salad Flatbread,,,710.0,46.0,7.0,0.5,65.0,980.0,53.0,4.0,9.0,22.0
+Arby's,USA,tidytuesday_us,Pecan Chicken Salad Sandwich,,,840.0,44.0,6.0,0.5,75.0,1210.0,81.0,6.0,20.0,33.0
+Arby's,USA,tidytuesday_us,2 piece Prime-Cut Chicken Tenders,,,240.0,11.0,1.5,0.0,30.0,640.0,19.0,1.0,0.0,16.0
+Arby's,USA,tidytuesday_us,3 piece Prime-Cut Chicken Tenders,,,360.0,17.0,2.5,0.0,45.0,950.0,28.0,2.0,0.0,23.0
+Arby's,USA,tidytuesday_us,5 piece Prime-Cut Chicken Tenders,,,600.0,28.0,4.0,0.0,75.0,1590.0,47.0,3.0,0.0,39.0
+Arby's,USA,tidytuesday_us,Reuben Sandwich,,,680.0,31.0,8.0,0.5,80.0,2420.0,62.0,4.0,5.0,37.0
+Arby's,USA,tidytuesday_us,Roast Beef Gyro,,,550.0,29.0,7.0,1.0,60.0,1290.0,48.0,3.0,5.0,24.0
+Arby's,USA,tidytuesday_us,Roast Turkey & Swiss Sandwich,,,710.0,28.0,7.0,0.0,65.0,1930.0,79.0,5.0,15.0,38.0
+Arby's,USA,tidytuesday_us,Roast Turkey & Swiss Wrap,,,520.0,27.0,9.0,0.0,65.0,1640.0,39.0,4.0,6.0,30.0
+Arby's,USA,tidytuesday_us,"Roast Turkey, Ranch & Bacon Sandwich",,,800.0,34.0,10.0,0.5,80.0,2420.0,79.0,5.0,16.0,45.0
+Arby's,USA,tidytuesday_us,"Roast Turkey, Ranch & Bacon Wrap",,,620.0,34.0,11.0,0.5,85.0,2130.0,39.0,4.0,6.0,37.0
+Arby's,USA,tidytuesday_us,Smoke Mountain w/ Beef Short Rib,,,740.0,35.0,13.0,1.0,125.0,2050.0,62.0,4.0,17.0,43.0
+Arby's,USA,tidytuesday_us,Smokehouse Beef Short Rib Sandwich,,,590.0,59.0,10.0,1.0,75.0,1510.0,59.0,4.0,14.0,26.0
+Arby's,USA,tidytuesday_us,Smokehouse Brisket,,,600.0,35.0,12.0,1.0,110.0,1240.0,42.0,2.0,7.0,33.0
+Arby's,USA,tidytuesday_us,Super Roast Beef,,,430.0,17.0,5.0,1.0,45.0,1060.0,45.0,3.0,11.0,23.0
+Arby's,USA,tidytuesday_us,Three Cheese Steak Sandwich,,,650.0,36.0,15.0,1.0,115.0,1760.0,44.0,2.0,9.0,30.0
+Arby's,USA,tidytuesday_us,Triple Decker Sandwich,,,1030.0,51.0,17.0,1.0,155.0,2940.0,83.0,5.0,19.0,62.0
+Arby's,USA,tidytuesday_us,Turkey Avocado Club,,,730.0,28.0,6.0,0.0,65.0,2140.0,80.0,6.0,16.0,41.0
+Arby's,USA,tidytuesday_us,Turkey Gyro,,,470.0,20.0,3.5,0.0,45.0,1520.0,48.0,3.0,5.0,25.0
+Arby's,USA,tidytuesday_us,Ultimate BLT,,,980.0,55.0,14.0,0.0,85.0,2130.0,80.0,6.0,19.0,43.0
+Arby's,USA,tidytuesday_us,Buffalo Chicken Slider,,,290.0,13.0,2.0,0.0,20.0,860.0,31.0,2.0,2.0,12.0
+Arby's,USA,tidytuesday_us,Chicken Tender 'n Cheese Slider,,,290.0,12.0,3.5,0.0,25.0,720.0,30.0,1.0,1.0,15.0
+Arby's,USA,tidytuesday_us,Corned Beef 'n Cheese Slider,,,220.0,9.0,3.5,0.0,30.0,890.0,21.0,1.0,1.0,14.0
+Arby's,USA,tidytuesday_us,Ham 'n Cheese Slider,,,210.0,8.0,3.0,0.0,25.0,780.0,21.0,1.0,2.0,13.0
+Arby's,USA,tidytuesday_us,Jalapeno Roast Beef 'n Cheese Slider,,,240.0,11.0,4.5,0.0,30.0,670.0,21.0,1.0,1.0,14.0
+Arby's,USA,tidytuesday_us,Pizza Slider,,,300.0,17.0,6.0,0.0,35.0,930.0,23.0,1.0,2.0,13.0
+Arby's,USA,tidytuesday_us,Roast Beef 'n Cheese Slider,,,240.0,11.0,4.5,0.0,30.0,670.0,21.0,1.0,1.0,14.0
+Arby's,USA,tidytuesday_us,Turkey 'n Cheese Slider,,,200.0,7.0,2.5,0.0,25.0,760.0,21.0,1.0,2.0,14.0
+Arby's,USA,tidytuesday_us,Chopped Side Salad,,,70.0,5.0,2.5,0.0,15.0,100.0,4.0,1.0,2.0,5.0
+Arby's,USA,tidytuesday_us,Crispy Chicken Farmhouse Salad,,,430.0,24.0,8.0,0.0,65.0,1000.0,26.0,4.0,4.0,28.0
+Arby's,USA,tidytuesday_us,Greek Gyro Salad,,,420.0,37.0,9.0,0.0,55.0,700.0,11.0,2.0,4.0,10.0
+Arby's,USA,tidytuesday_us,Roast Turkey Farmhouse Salad,,,230.0,13.0,7.0,0.0,55.0,870.0,8.0,2.0,5.0,22.0
+Arby's,USA,tidytuesday_us,Super Greek Salad,,,720.0,53.0,15.0,0.0,85.0,1310.0,39.0,5.0,7.0,22.0
+Sonic,USA,tidytuesday_us,Hatch Green Chile Cheeseburger,,,710.0,43.0,17.0,2.0,120.0,1120.0,44.0,2.0,7.0,35.0
+Sonic,USA,tidytuesday_us,Jalapeno Burger,,,640.0,37.0,14.0,2.0,100.0,930.0,42.0,2.0,6.0,31.0
+Sonic,USA,tidytuesday_us,Jr. Burger,,,340.0,17.0,6.0,1.0,35.0,640.0,34.0,1.0,6.0,15.0
+Sonic,USA,tidytuesday_us,Jr. Chili Cheeseburger,,,410.0,24.0,9.0,0.5,55.0,730.0,32.0,1.0,4.0,20.0
+Sonic,USA,tidytuesday_us,Jr. Deluxe Burger,,,380.0,23.0,6.0,1.0,40.0,470.0,32.0,1.0,4.0,15.0
+Sonic,USA,tidytuesday_us,Jr. Deluxe Cheeseburger,,,450.0,28.0,9.0,1.0,60.0,800.0,33.0,1.0,4.0,19.0
+Sonic,USA,tidytuesday_us,Jr. Double Cheeseburger,,,600.0,38.0,16.0,2.0,110.0,1350.0,35.0,1.0,7.0,31.0
+Sonic,USA,tidytuesday_us,Sonic Bacon Cheeseburger (w/mayo),,,870.0,59.0,20.0,2.0,140.0,1350.0,45.0,2.0,7.0,39.0
+Sonic,USA,tidytuesday_us,Sonic Burger W/ Mustard,,,640.0,37.0,14.0,2.0,100.0,790.0,43.0,2.0,7.0,31.0
+Sonic,USA,tidytuesday_us,Sonic Burger W/ Ketchup,,,650.0,37.0,14.0,2.0,100.0,860.0,46.0,2.0,10.0,32.0
+Sonic,USA,tidytuesday_us,Sonic Burger W/ Mayonnaise,,,740.0,48.0,15.0,2.0,110.0,760.0,44.0,2.0,7.0,31.0
+Sonic,USA,tidytuesday_us,Sonic Cheeseburger W/ Mustard,,,710.0,43.0,17.0,2.0,120.0,1120.0,43.0,2.0,7.0,35.0
+Sonic,USA,tidytuesday_us,Sonic Cheeseburger W/ Ketchup,,,720.0,43.0,17.0,2.0,120.0,1190.0,47.0,2.0,10.0,35.0
+Sonic,USA,tidytuesday_us,Sonic Cheeseburger W/ Mayonnaise,,,800.0,54.0,18.0,2.0,130.0,1090.0,44.0,2.0,7.0,35.0
+Sonic,USA,tidytuesday_us,Super Sonic Bacon Double Cheeseburger (w/mayo),,,1280.0,92.0,36.0,4.0,260.0,1630.0,44.0,2.0,7.0,67.0
+Sonic,USA,tidytuesday_us,Super Sonic Double Cheeseburger W/ Mustard,,,1120.0,76.0,32.0,4.0,235.0,1550.0,44.0,2.0,8.0,63.0
+Sonic,USA,tidytuesday_us,Super Sonic Double Cheeseburger W/ Ketchup,,,1130.0,76.0,32.0,4.0,235.0,1620.0,47.0,2.0,11.0,63.0
+Sonic,USA,tidytuesday_us,Super Sonic Double Cheeseburger W/ Mayo,,,1220.0,87.0,34.0,4.0,245.0,1520.0,45.0,2.0,8.0,63.0
+Sonic,USA,tidytuesday_us,Super Sonic Jalapeno Double Cheeseburger,,,1120.0,76.0,32.0,4.0,235.0,1690.0,43.0,2.0,7.0,63.0
+Sonic,USA,tidytuesday_us,Veggie Burger W/ Ketchup,,,450.0,14.0,4.0,0.0,10.0,1410.0,67.0,5.0,11.0,15.0
+Sonic,USA,tidytuesday_us,Veggie Burger With Mustard,,,450.0,14.0,4.0,0.0,10.0,1350.0,64.0,5.0,8.0,15.0
+Sonic,USA,tidytuesday_us,Veggie Burger W/ Mustard,,,450.0,14.0,4.0,0.0,10.0,1300.0,64.0,5.0,8.0,15.0
+Sonic,USA,tidytuesday_us,Grilled Asiago Caesar Chicken Club Sandwich,,,610.0,30.0,7.0,0.0,110.0,1570.0,44.0,3.0,8.0,40.0
+Sonic,USA,tidytuesday_us,Crispy Asiago Caesar Chicken Club Sandwich,,,680.0,39.0,9.0,0.0,80.0,1120.0,53.0,4.0,7.0,31.0
+Sonic,USA,tidytuesday_us,Grilled Chicken Sandwich,,,430.0,20.0,4.0,0.0,80.0,940.0,33.0,2.0,6.0,28.0
+Sonic,USA,tidytuesday_us,Crispy Chicken Sandwich,,,570.0,33.0,5.0,0.0,45.0,1060.0,47.0,4.0,6.0,23.0
+Sonic,USA,tidytuesday_us,Chicken Strip Sandwich,,,450.0,24.0,4.0,0.0,35.0,740.0,43.0,1.0,4.0,19.0
+Sonic,USA,tidytuesday_us,3 Piece Crispy Chicken Tender Dinner,,,280.0,14.0,2.5,0.0,0.0,800.0,16.0,0.0,0.0,22.0
+Sonic,USA,tidytuesday_us,5 Piece Crispy Chicken Tender Dinner,,,470.0,24.0,4.5,0.0,0.0,1340.0,26.0,0.0,0.0,37.0
+Sonic,USA,tidytuesday_us,Deluxe Ultimate Chicken Sandwich,,,740.0,39.0,8.0,0.0,90.0,1550.0,63.0,4.0,12.0,33.0
+Sonic,USA,tidytuesday_us,Buffalo Dunked Ultimate Chicken Sandwich,,,1000.0,61.0,12.0,0.5,125.0,4520.0,70.0,5.0,12.0,23.0
+Sonic,USA,tidytuesday_us,Garlic Parmesan Dunked Ultimate Chicken Sandwich,,,1350.0,100.0,17.0,0.0,190.0,2180.0,69.0,4.0,10.0,23.0
+Sonic,USA,tidytuesday_us,Small Jumbo Popcorn Chicken,,,380.0,22.0,4.0,0.0,45.0,1250.0,27.0,3.0,1.0,18.0
+Sonic,USA,tidytuesday_us,Large Jumbo Popcorn Chicken,,,560.0,32.0,6.0,1.0,65.0,1890.0,41.0,5.0,2.0,27.0
+Sonic,USA,tidytuesday_us,Small Spicy Jumbo Popcorn Chicken,,,350.0,17.0,3.0,0.0,45.0,860.0,30.0,2.0,0.0,21.0
+Sonic,USA,tidytuesday_us,Large Spicy Jumbo Popcorn Chicken,,,610.0,30.0,5.0,0.0,80.0,1500.0,51.0,3.0,0.0,36.0
+Sonic,USA,tidytuesday_us,3 Piece Super Crunch Chicken Strip Dinner,,,970.0,46.0,8.0,1.0,55.0,2160.0,109.0,7.0,9.0,30.0
+Sonic,USA,tidytuesday_us,4 Piece Super Crunch Chicken Strip Dinner,,,1080.0,51.0,9.0,1.0,75.0,2390.0,118.0,8.0,9.0,37.0
+Sonic,USA,tidytuesday_us,5 Piece Super Crunch Chicken Strip Dinner,,,1190.0,57.0,10.0,1.0,90.0,2610.0,126.0,8.0,9.0,44.0
+Sonic,USA,tidytuesday_us,3 Piece Super Crunch Chicken Strips,,,330.0,16.0,3.0,0.0,55.0,670.0,25.0,2.0,0.0,22.0
+Sonic,USA,tidytuesday_us,4 Piece Super Crunch Chicken Strips,,,440.0,21.0,4.0,0.0,70.0,900.0,34.0,2.0,1.0,29.0
+Sonic,USA,tidytuesday_us,5 Piece Super Crunch Chicken Strips,,,550.0,26.0,5.0,0.0,90.0,1120.0,42.0,3.0,1.0,36.0
+Sonic,USA,tidytuesday_us,Traditional Ultimate Chicken Sandwich,,,730.0,39.0,8.0,0.0,90.0,1540.0,62.0,3.0,11.0,32.0
+Sonic,USA,tidytuesday_us,Ultimate Chicken Club,,,100.0,64.0,15.0,0.5,100.0,2070.0,65.0,4.0,12.0,39.0
+Sonic,USA,tidytuesday_us,"All Beef All-american Style Dog – 6""",,,370.0,18.0,7.0,0.0,40.0,1180.0,40.0,1.0,15.0,12.0
+Sonic,USA,tidytuesday_us,"All Beef Chicago Dog – 6""",,,430.0,20.0,7.0,0.0,40.0,2310.0,49.0,1.0,17.0,14.0
+Sonic,USA,tidytuesday_us,"All Beef Chili Cheese Coney – 6""",,,410.0,26.0,11.0,0.0,65.0,1140.0,30.0,2.0,4.0,17.0
+Sonic,USA,tidytuesday_us,"All Beef New York Dog – 6""",,,340.0,19.0,7.0,0.0,40.0,1250.0,30.0,3.0,4.0,13.0
+Sonic,USA,tidytuesday_us,"All Beef Regular Hot Dog – 6""",,,320.0,18.0,7.0,0.0,40.0,870.0,27.0,1.0,3.0,11.0
+Sonic,USA,tidytuesday_us,Cheesy Bacon Pretzel Dog - 6 In.,,,500.0,26.0,10.0,0.0,50.0,1410.0,46.0,2.0,7.0,15.0
+Sonic,USA,tidytuesday_us,Corn Dog,,,210.0,11.0,4.0,0.0,20.0,530.0,23.0,2.0,4.0,6.0
+Sonic,USA,tidytuesday_us,Footlong Quarter Pound Coney,,,830.0,54.0,22.0,1.0,85.0,1940.0,54.0,3.0,9.0,30.0
+Sonic,USA,tidytuesday_us,The Original Pretzel Dog,,,320.0,18.0,7.0,0.0,35.0,910.0,27.0,1.0,2.0,11.0
+Dairy Queen,USA,tidytuesday_us,1/2 lb. FlameThrower GrillBurger,,,1000.0,74.0,26.0,2.0,170.0,1610.0,40.0,2.0,9.0,46.0
+Dairy Queen,USA,tidytuesday_us,1/2 lb. GrillBurger with Cheese,,,800.0,51.0,20.0,2.0,135.0,1280.0,44.0,3.0,13.0,40.0
+Dairy Queen,USA,tidytuesday_us,1/4 lb. Bacon Cheese GrillBurger,,,630.0,37.0,13.0,1.0,95.0,1250.0,44.0,2.0,13.0,30.0
+Dairy Queen,USA,tidytuesday_us,1/4 lb. GrillBurger with Cheese,,,540.0,30.0,11.0,1.0,70.0,1020.0,44.0,3.0,13.0,23.0
+Dairy Queen,USA,tidytuesday_us,1/4 lb. Mushroom Swiss GrillBurger,,,570.0,35.0,11.0,1.0,75.0,820.0,39.0,2.0,8.0,24.0
+Dairy Queen,USA,tidytuesday_us,Original Cheeseburger,,,400.0,18.0,9.0,1.0,65.0,930.0,34.0,1.0,8.0,19.0
+Dairy Queen,USA,tidytuesday_us,Original Double Cheeseburger,,,630.0,34.0,18.0,2.0,125.0,1240.0,34.0,1.0,9.0,34.0
+Dairy Queen,USA,tidytuesday_us,4 Piece Chicken Strip Basket w/ Country Gravy,,,1030.0,53.0,9.0,1.0,80.0,2780.0,105.0,9.0,4.0,35.0
+Dairy Queen,USA,tidytuesday_us,6 Piece Chicken Strip Basket w/ Country Gravy,,,1260.0,66.0,11.0,1.0,120.0,3500.0,121.0,12.0,4.0,49.0
+Dairy Queen,USA,tidytuesday_us,Bacon Cheese Dog,,,420.0,26.0,11.0,1.0,60.0,1140.0,26.0,1.0,3.0,19.0
+Dairy Queen,USA,tidytuesday_us,Cheese Dog,,,390.0,24.0,11.0,1.0,50.0,1000.0,26.0,1.0,3.0,16.0
+Dairy Queen,USA,tidytuesday_us,Chili Cheese Dog,,,380.0,24.0,11.0,1.0,55.0,900.0,23.0,1.0,3.0,16.0
+Dairy Queen,USA,tidytuesday_us,Chili Dog,,,330.0,20.0,8.0,1.0,40.0,1050.0,24.0,1.0,5.0,13.0
+Dairy Queen,USA,tidytuesday_us,Hot Dog,,,290.0,17.0,7.0,1.0,35.0,900.0,22.0,1.0,4.0,11.0
+Dairy Queen,USA,tidytuesday_us,Relish Dog,,,350.0,20.0,8.0,1.0,35.0,1000.0,30.0,1.0,6.0,13.0
+Dairy Queen,USA,tidytuesday_us,Barbecue Pork Sandwich,,,310.0,9.0,3.0,0.0,50.0,830.0,41.0,2.0,9.0,17.0
+Dairy Queen,USA,tidytuesday_us,Breaded Mushrooms,,,250.0,9.0,1.0,0.0,0.0,500.0,36.0,2.0,1.0,7.0
+Dairy Queen,USA,tidytuesday_us,Regular Cheese Curds,,,550.0,45.0,25.0,0.0,150.0,900.0,0.0,0.0,0.0,35.0
+Dairy Queen,USA,tidytuesday_us,Large Cheese Curds,,,1050.0,75.0,43.0,1.0,180.0,2210.0,52.0,0.0,30.0,43.0
+Dairy Queen,USA,tidytuesday_us,Chili Cheese Mega Dog,,,760.0,49.0,21.0,2.0,100.0,1570.0,48.0,2.0,6.0,32.0
+Dairy Queen,USA,tidytuesday_us,Corn Dog,,,260.0,15.0,4.0,0.0,20.0,450.0,26.0,1.0,7.0,6.0
+Dairy Queen,USA,tidytuesday_us,Crispy Fish Sandwich,,,470.0,22.0,3.0,0.0,20.0,1210.0,53.0,2.0,7.0,17.0
+Dairy Queen,USA,tidytuesday_us,Deluxe Cheeseburger,,,400.0,18.0,9.0,1.0,65.0,930.0,35.0,1.0,9.0,20.0
+Dairy Queen,USA,tidytuesday_us,Deluxe Double Cheeseburger,,,640.0,34.0,18.0,2.0,125.0,1240.0,35.0,1.0,9.0,34.0
+Dairy Queen,USA,tidytuesday_us,Deluxe Double Hamburger,,,540.0,26.0,13.0,1.0,100.0,750.0,34.0,1.0,9.0,29.0
+Dairy Queen,USA,tidytuesday_us,Deluxe Hamburger,,,350.0,14.0,7.0,1.0,50.0,680.0,34.0,1.0,9.0,17.0
+Dairy Queen,USA,tidytuesday_us,DQ Ultimate Burger,,,780.0,48.0,22.0,2.0,150.0,1390.0,34.0,1.0,7.0,41.0
+Dairy Queen,USA,tidytuesday_us,Pork Tenderloin Sandwich,,,580.0,34.0,7.0,0.0,45.0,910.0,48.0,2.0,6.0,19.0
+Dairy Queen,USA,tidytuesday_us,Steak Finger Basket,,,910.0,48.0,13.0,0.5,45.0,2210.0,95.0,5.0,2.0,23.0
+Dairy Queen,USA,tidytuesday_us,3 chicken strips Chicken Strips,,,350.0,20.0,3.0,0.0,60.0,960.0,22.0,10.0,0.0,22.0
+Dairy Queen,USA,tidytuesday_us,Chicken Bacon Ranch Sandwich,,,500.0,20.0,8.0,0.0,65.0,1190.0,45.0,3.0,3.0,33.0
+Dairy Queen,USA,tidytuesday_us,Chicken Mozzarella Sandwich,,,640.0,25.0,8.0,0.0,60.0,1530.0,68.0,4.0,3.0,34.0
+Dairy Queen,USA,tidytuesday_us,Crispy Chicken BLT Salad,,,520.0,31.0,10.0,0.0,100.0,1470.0,25.0,9.0,6.0,37.0
+Dairy Queen,USA,tidytuesday_us,Crispy Chicken Garden Greens Salad,,,280.0,13.0,2.0,0.0,40.0,670.0,24.0,9.0,6.0,17.0
+Dairy Queen,USA,tidytuesday_us,Crispy Chicken Sandwich,,,600.0,30.0,5.0,0.0,55.0,1250.0,59.0,7.0,8.0,24.0
+Dairy Queen,USA,tidytuesday_us,Crispy Chicken Wrap,,,350.0,21.0,5.0,0.0,35.0,820.0,30.0,2.0,1.0,12.0
+Dairy Queen,USA,tidytuesday_us,Grilled Chicken BLT Salad,,,380.0,19.0,9.0,0.0,100.0,1540.0,11.0,3.0,6.0,42.0
+Dairy Queen,USA,tidytuesday_us,Grilled Chicken Garden Greens Salad,,,150.0,2.0,0.5,0.0,40.0,730.0,10.0,3.0,6.0,23.0
+Dairy Queen,USA,tidytuesday_us,Grilled Chicken Sandwich,,,360.0,15.0,3.0,0.0,50.0,1040.0,32.0,1.0,5.0,25.0
+Dairy Queen,USA,tidytuesday_us,Grilled Chicken Wrap,,,280.0,15.0,4.0,0.0,30.0,800.0,22.0,1.0,1.0,15.0
+Dairy Queen,USA,tidytuesday_us,Side Salad,,,20.0,0.0,0.0,0.0,0.0,15.0,5.0,2.0,3.0,1.0
+Dairy Queen,USA,tidytuesday_us,Turkey BLT Sandwich,,,550.0,26.0,8.0,0.0,60.0,1420.0,45.0,3.0,3.0,30.0
+Chick-fil-A,USA,tidytuesday_us,Chargrilled Chicken Club Sandwich,,,430.0,16.0,8.0,0.0,85.0,1120.0,37.0,3.0,7.0,37.0
+Chick-fil-A,USA,tidytuesday_us,Chargrilled Chicken Sandwich,,,310.0,6.0,2.0,0.0,55.0,820.0,36.0,3.0,7.0,29.0
+Chick-fil-A,USA,tidytuesday_us,Chick-n-Slider,,,270.0,11.0,2.5,0.0,45.0,800.0,26.0,1.0,4.0,16.0
+Chick-fil-A,USA,tidytuesday_us,1 Piece Chick-n-Strips,,,120.0,6.0,3.0,0.0,25.0,320.0,6.0,0.0,1.0,11.0
+Chick-fil-A,USA,tidytuesday_us,2 Piece Chick-n-Strips,,,230.0,12.0,3.0,0.0,55.0,630.0,13.0,1.0,1.0,22.0
+Chick-fil-A,USA,tidytuesday_us,3 Piece Chick-n-Strips,,,350.0,17.0,3.0,0.0,70.0,940.0,22.0,1.0,3.0,28.0
+Chick-fil-A,USA,tidytuesday_us,4 piece Chick-n-Strips,,,470.0,23.0,3.0,0.0,90.0,1250.0,29.0,1.0,4.0,37.0
+Chick-fil-A,USA,tidytuesday_us,Chicken Deluxe,,,500.0,23.0,7.0,0.0,75.0,1590.0,42.0,3.0,6.0,31.0
+Chick-fil-A,USA,tidytuesday_us,4 piece Chicken Nuggets,,,130.0,6.0,1.5,0.0,40.0,490.0,5.0,1.0,0.0,14.0
+Chick-fil-A,USA,tidytuesday_us,6 piece Chicken Nuggets,,,190.0,9.0,1.5,0.0,55.0,730.0,7.0,1.0,0.0,21.0
+Chick-fil-A,USA,tidytuesday_us,8 piece Chicken Nuggets,,,260.0,12.0,3.0,0.0,70.0,990.0,9.0,1.0,1.0,28.0
+Chick-fil-A,USA,tidytuesday_us,12 piece Chicken Nuggets,,,390.0,18.0,1.5,0.0,115.0,1460.0,14.0,2.0,1.0,41.0
+Chick-fil-A,USA,tidytuesday_us,30 piece Chicken Nuggets,,,970.0,46.0,2.5,0.0,285.0,3660.0,35.0,4.0,1.0,103.0
+Chick-fil-A,USA,tidytuesday_us,Chicken Salad Sandwich,,,490.0,19.0,3.0,0.0,80.0,1130.0,55.0,5.0,12.0,28.0
+Chick-fil-A,USA,tidytuesday_us,Chicken Sandwich,,,440.0,19.0,4.0,0.0,60.0,1350.0,40.0,2.0,5.0,28.0
+Chick-fil-A,USA,tidytuesday_us,4 Piece Grilled Chicken Nuggets,,,70.0,2.0,1.0,0.0,35.0,220.0,1.0,0.0,0.0,13.0
+Chick-fil-A,USA,tidytuesday_us,6 Piece Grilled Chicken Nuggets,,,110.0,3.0,1.0,0.0,50.0,330.0,2.0,0.0,0.0,19.0
+Chick-fil-A,USA,tidytuesday_us,8 piece Grilled Chicken Nuggets,,,140.0,4.0,1.0,0.0,70.0,440.0,2.0,0.0,0.0,25.0
+Chick-fil-A,USA,tidytuesday_us,12 Piece Grilled Chicken Nuggets,,,210.0,5.0,1.0,0.0,100.0,670.0,3.0,0.0,1.0,38.0
+Chick-fil-A,USA,tidytuesday_us,Spicy Grilled Chicken Sub Sandwich,,,430.0,12.0,4.5,0.0,85.0,1310.0,47.0,5.0,9.0,33.0
+Chick-fil-A,USA,tidytuesday_us,Regular Grilled Chicken Sub Sandwich,,,450.0,13.0,6.0,0.0,75.0,1000.0,48.0,4.0,10.0,34.0
+Chick-fil-A,USA,tidytuesday_us,Smokehouse BBQ Bacon Sandwich,,,500.0,18.0,0.0,0.0,95.0,1200.0,46.0,2.0,10.0,33.0
+Chick-fil-A,USA,tidytuesday_us,Spicy Chicken Sandwich,,,450.0,19.0,4.0,0.0,60.0,1620.0,41.0,1.0,5.0,29.0
+Chick-fil-A,USA,tidytuesday_us,Spicy Deluxe,,,540.0,25.0,8.0,0.0,80.0,1760.0,43.0,2.0,6.0,34.0
+Chick-fil-A,USA,tidytuesday_us,Chargrilled Chicken Cool Wrap,,,350.0,14.0,5.0,0.0,60.0,960.0,29.0,15.0,3.0,37.0
+Chick-fil-A,USA,tidytuesday_us,Chicken Enchiladas Meal Kit,,,860.0,47.0,16.0,1.0,100.0,2520.0,70.0,,8.0,39.0
+Chick-fil-A,USA,tidytuesday_us,Chicken Parmesan Meal Kit,,,720.0,31.0,15.0,0.0,120.0,1780.0,65.0,,7.0,48.0
